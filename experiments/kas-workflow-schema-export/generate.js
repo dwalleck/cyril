@@ -1,16 +1,23 @@
 // Reconstructs the KAS workflow-recipe zod schemas carved from the @kiro/agent
-// bundle (kiro-cli 2.26.0 / KAS 0.66.15) and emits JSON Schema (draft 2020-12)
+// bundle (kiro-cli 3.12.0 / KAS 0.66.176) and emits JSON Schema (draft 2020-12)
 // via zod v4's native z.toJSONSchema.
 //
 // Source (acp-server.js is MINIFIED from 2.20.1 on, so these are transcribed from
 // minified zod; the minified binding names are given so a refresh can re-find them):
-//   uy   top-level WorkflowDefinition     NH   node discriminatedUnion("type")
-//   t0s  step        r0s sequence          n0s  repeat      i0s parallel     o0s watch
-//   Fue  StopCondition                     wHt  fileCheck (.strict())
-//   vHt  onMaxIterations enum              yHt  joinPolicy enum              nT = 1000
-//   Dvn  step `input` tombstone (refine: must be undefined)
-//   I9i  common watch config (passthrough)
-//   OKi  github-pr handler configSchema    VKi  command handler configSchema
+// (names below are 0.66.176's; the zod alias is `E`)
+//   oh   top-level WorkflowDefinition     zI   node discriminatedUnion("type") (lazy)
+//   Q_c  step        eEc sequence          tEc  repeat      nEc parallel     rEc watch
+//   iJ   StopCondition                     PHn  fileCheck (.strict())
+//   xKe  onMaxIterations enum              kKe  joinPolicy enum              o1 = 1000
+//   XOi  step `input` tombstone (refine: must be undefined)
+//   pIe  includedFrom {name, path}         QDd  include node (.strict(), id regex NZs)
+//   Qfn  common watch config (passthrough)
+//   ipa  github-pr handler configSchema    o9s  command handler configSchema
+//   GWd  background-process handler configSchema (Qfn.extend)
+//
+// `include` is NOT in the engine's node union: expandIncludes (tYr) rewrites the raw
+// recipe before the zod parse, replacing each include with a `sequence` stamped
+// `includedFrom`. This schema describes the AUTHORING form, so include is in the union.
 //
 // zod refinements do not survive z.toJSONSchema. Each one the runtime enforces is
 // re-added below as a JSON Schema keyword in REFINEMENTS, keyed by $defs id, with
@@ -22,8 +29,8 @@
 const { z } = require('zod');
 const fs = require('fs');
 
-const VERSION = '2.26.0';
-const KAS = '0.66.15';
+const VERSION = '3.12.0';
+const KAS = '0.66.176';
 
 // ---- leaf enums ---------------------------------------------------------------
 const onMaxIterations = z.enum(['abort', 'continue', 'pause']).describe(
@@ -102,6 +109,10 @@ const stepNode = z.object({
     'waits for another message in its session. Not allowed inside `parallel` (load-time check).'),
   modelId: modelId.optional(),
   effortLevel: effortLevel.optional(),
+  onModelNotOffered: z.literal('inherit').optional().describe(
+    'What to do when this step\'s `modelId` is not offered to the account. The only accepted value ' +
+    'is `inherit`: fall back to the inherited model (workflow -> parent session -> agent default) ' +
+    'instead of failing the step at its first model call. Omit for the default (no fallback).'),
   input: z.never().optional().describe(
     'REMOVED. Runtime error: "The step-level `input` field was removed; embed the data in `prompt` via ' +
     '{{...}} template references". (On 2.16.0 it was an alternative to prompt that took precedence.)'),
@@ -110,10 +121,39 @@ const stepNode = z.object({
   '`send_message` (success completes, warning pauses for user input, error fails); a turn that ends ' +
   'with no signal and no unmet `completion` completes the step.');
 
+const includedFrom = z.object({
+  name: z.string().describe('`name` of the recipe the steps came from.'),
+  path: z.string().describe('The include `path` as authored.'),
+}).meta({ id: 'IncludedFrom' }).describe(
+  'Engine bookkeeping: stamped on the `sequence` an include expands to. Accepted, but do not author it.');
+
+const includeNode = z.object({
+  type: z.literal('include'),
+  id: z.string().regex(/^[A-Za-z0-9_-]+$/).describe(
+    'Becomes the id of the resulting sequence and the `<id>/` prefix of every included node id and ' +
+    'artifact name (reference them as `{{<id>/<stepId>.output}}`, `{{artifacts.<id>/<name>}}`). ' +
+    'Letters, digits, `_` and `-` only.'),
+  path: z.string().min(1).describe(
+    'The recipe to include: an absolute recipe file path, a relative recipe file name ending in ' +
+    '`.workflow.json` / `.workflow.yaml` / `.workflow.yml` (looked for in each workspace folder\'s ' +
+    '`.kiro/workflows/`, then `~/.kiro/workflows/`), `bundled://<name>`, or `generated://<id>`. Bare ' +
+    'recipe names and other URI schemes are rejected.'),
+  inputs: z.record(z.string(), z.string()).optional().default({}).describe(
+    'Values for the included recipe\'s declared inputs. Must name EXACTLY the inputs that recipe ' +
+    'declares (missing or unknown names are errors). Values are templates resolved in this workflow; ' +
+    '`{{previous.output}}` is rejected here: reference the producing step by id.'),
+  includedFrom: includedFrom.optional(),
+}).strict().meta({ id: 'IncludeNode' }).describe(
+  'Puts another recipe\'s steps in place of this node. Expanded at load time into a `sequence` with ' +
+  'this id. STRICT: keys other than type, id, path, inputs, includedFrom are rejected. Load-time rules ' +
+  'not expressible here: at most 50 include nodes per workflow; an included recipe cannot itself ' +
+  'contain include nodes; the included recipe\'s `injectOriginalUserRequest` must equal this workflow\'s.');
+
 const sequenceNode = z.object({
   type: z.literal('sequence'),
   id: nodeId,
   get steps() { return z.array(workflowNode).describe('Child nodes, run in order.'); },
+  includedFrom: includedFrom.optional(),
 }).meta({ id: 'SequenceNode' }).describe(
   'Runs child nodes in order. The root `steps` array is already an implicit sequence.');
 
@@ -151,8 +191,8 @@ const watchNode = z.object({
   type: z.literal('watch'),
   id: nodeId,
   handler: z.string().describe(
-    'Watch handler id. Built in (KAS 0.66.15): `github-pr`, `command`. (`crux-cr` existed on 2.16.0 ' +
-    'and is gone.) Handler availability is checked at run creation, not by validate_workflow.'),
+    'Watch handler id. Built in (KAS 0.66.176): `github-pr`, `command`, `background-process`. ' +
+    '(`crux-cr` existed on 2.16.0 and is gone.) Handler availability is checked at run creation, not by validate_workflow.'),
   config: z.record(z.string(), z.unknown()).optional().describe(
     'Handler configuration, validated at run creation. Common keys: `pollIntervalSec` (positive; ' +
     'default 60; below the handler minimum is rejected) and `commandTimeoutSec` (positive). Top-level ' +
@@ -167,7 +207,7 @@ const watchNode = z.object({
   '`stopWhen: "<id>.terminal"`. Delivery is at-least-once across interruptions.');
 
 const workflowNode = z.discriminatedUnion('type',
-  [stepNode, sequenceNode, repeatNode, parallelNode, watchNode]).meta({ id: 'WorkflowNode' });
+  [stepNode, sequenceNode, repeatNode, parallelNode, watchNode, includeNode]).meta({ id: 'WorkflowNode' });
 
 // ---- top level ------------------------------------------------------------------
 const workflowDefinition = z.object({
@@ -193,25 +233,25 @@ const workflowDefinition = z.object({
 const knownHandler = (id) => ({ properties: { handler: { const: id } }, required: ['handler'] });
 const REFINEMENTS = {
   FileCheck: (d) => {
-    // wHt superRefine: value required; empty array rejected.
+    // PHn superRefine: value required; empty array rejected.
     d.required = [...new Set([...(d.required ?? []), 'path', 'jsonPath', 'value'])];
     d.properties.value = { ...d.properties.value, not: { type: 'array', maxItems: 0 } };
   },
   StopCondition: (d) => {
-    // Fue refine: "StopCondition requires at least one of containsText, fileCheck, or completionSignal".
+    // iJ refine: "StopCondition requires at least one of containsText, fileCheck, or completionSignal".
     d.anyOf = [{ required: ['containsText'] }, { required: ['fileCheck'] }, { required: ['completionSignal'] }];
   },
   RepeatNode: (d) => {
-    // n0s refine: "RepeatNode allows at most one of stopCondition or stopWhen".
+    // tEc refine (also the zI superRefine): "RepeatNode allows at most one of stopCondition or stopWhen".
     d.not = { required: ['stopCondition', 'stopWhen'] };
   },
   WatchNode: (d) => {
     const positive = { type: 'number', exclusiveMinimum: 0 };
     d.allOf = [
-      // I9i: common keys, every handler.
+      // Qfn: common keys, every handler.
       { properties: { config: { properties: { pollIntervalSec: positive, commandTimeoutSec: positive } } } },
       {
-        // OKi refine: "github-pr config requires either `prRef` or `url`."; minPollIntervalSec 30.
+        // ipa refine: "github-pr config requires either `prRef` or `url`."; minPollIntervalSec 30.
         if: knownHandler('github-pr'),
         then: {
           required: ['config'],
@@ -228,7 +268,7 @@ const REFINEMENTS = {
         },
       },
       {
-        // VKi: command min(1); superRefine rejects `{{` in command and any `args` key; minPollIntervalSec 10.
+        // o9s: command min(1); superRefine rejects `{{` in command and any `args` key; minPollIntervalSec 10.
         if: knownHandler('command'),
         then: {
           required: ['config'],
@@ -245,13 +285,33 @@ const REFINEMENTS = {
           } },
         },
       },
+      {
+        // GWd = Qfn.extend({command min(1), cwd, waitSec positive max 3600, outputTailLines int positive
+        // max 1000}); minPollIntervalSec 1 (default 1). No superRefine: unlike `command`, no template or
+        // `args` rule is enforced at validation.
+        if: knownHandler('background-process'),
+        then: {
+          required: ['config'],
+          properties: { config: {
+            required: ['command'],
+            properties: {
+              command: { type: 'string', minLength: 1,
+                description: 'Command run ONCE as a managed background process; the watch completes the moment it exits. The payload carries the exit code and output tail.' },
+              cwd: { type: 'string', description: 'Working directory for the process.' },
+              waitSec: { type: 'number', exclusiveMinimum: 0, maximum: 3600 },
+              outputTailLines: { type: 'integer', exclusiveMinimum: 0, maximum: 1000 },
+              pollIntervalSec: { minimum: 1 },
+            },
+          } },
+        },
+      },
     ];
   },
 };
 
 // ---- emit -----------------------------------------------------------------------------
 const PROVENANCE =
-  `Reconstructed 2026-09-30 from the @kiro/agent (KAS ${KAS}) bundle shipped inside kiro-cli ${VERSION} ` +
+  `Reconstructed 2026-12-18 from the @kiro/agent (KAS ${KAS}) bundle shipped inside kiro-cli ${VERSION} ` +
   '(workflow definition zod + watch-handler configSchemas), cross-checked against the official docs ' +
   '(kiro.dev/docs/workflows/authoring). NOT an official Kiro artifact. Recipe files: ' +
   '`.kiro/workflows/*.workflow.{json,yaml,yml}` (project) and `~/.kiro/workflows/` (user). Runtime ' +
@@ -262,7 +322,8 @@ const PROVENANCE =
   'references; template happens-before (`{{<id>.output}}` / `{{artifacts.x}}` must come from an ' +
   'earlier producer, no `{{previous.output}}` in a container\'s first node or inside a parallel ' +
   'branch); `completion` steps not inside parallel; fileCheck paths inside the workspace roots; agent ' +
-  'and handler registry lookups. The kiro-workflow-authoring skill\'s validate_workflow.py checks the ' +
+  'and handler registry lookups; include rules (at most 50 include nodes, no nested includes, inputs ' +
+  'matching the included recipe exactly, matching injectOriginalUserRequest). The kiro-workflow-authoring skill\'s validate_workflow.py checks the ' +
   'static ones.';
 
 const body = z.toJSONSchema(workflowDefinition, { target: 'draft-2020-12', io: 'input' });
@@ -276,7 +337,7 @@ const doc = {
   $schema: 'https://json-schema.org/draft/2020-12/schema',
   $id: `https://github.com/dwalleck/cyril/docs/kiro-kas-workflow-recipe-schema-${VERSION}.json`,
   title: 'Kiro KAS workflow recipe (.workflow.json / .workflow.yaml)',
-  description: 'A declarative multi-agent workflow: a tree of step, sequence, repeat, parallel and watch nodes.',
+  description: 'A declarative multi-agent workflow: a tree of step, sequence, repeat, parallel, watch and include nodes.',
   $comment: PROVENANCE,
   ...body,
 };

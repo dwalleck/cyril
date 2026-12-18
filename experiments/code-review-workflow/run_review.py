@@ -70,6 +70,8 @@ ap.add_argument("--scope", default=".", help="space-separated git pathspecs")
 ap.add_argument("--validate-only", action="store_true", help="_kiro/workflow/new without invoke: zero credits")
 ap.add_argument("--install", action="store_true", help="copy recipe/agents/crtool from this repo into the workspace")
 ap.add_argument("--recipe", help="alternate recipe JSON, sent inline (e.g. a negative control)")
+ap.add_argument("--recipe-path", help="alternate recipe file, sent as workflowPath (not inline): the only "
+                                      "form in which the engine accepts `include` nodes")
 ap.add_argument("--model", help="whole-run modelId override, replacing the per-step agent pins "
                                 "(sent as an inline recipe)")
 ap.add_argument("--effort", help="whole-run effortLevel override, replacing the per-step agent pins; "
@@ -779,6 +781,8 @@ try:
             if args.effort:
                 build_recipe.apply_override(recipe, "effortLevel", args.effort)
             params["workflow"] = recipe
+        elif args.recipe_path:
+            params["workflowPath"] = os.path.abspath(args.recipe_path)
         else:
             params["workflowPath"] = os.path.join(WS, RECIPE_REL)
         wnew = pump(req("_kiro/workflow/new", params), 120)

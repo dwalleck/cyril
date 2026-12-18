@@ -9,7 +9,7 @@ Regenerates the JSON Schema (draft 2020-12) for **Kiro KAS workflow recipes** co
 the `@kiro/agent` bundle (`kas-carves/<ver>/node_modules/@kiro/agent/dist/server/acp-server.js`
 in the research archive), run through real zod v4 `z.toJSONSchema` (draft 2020-12, input
 mode). The bundle is **minified** from 2.20.1 on, so the transcription works from minified
-zod; `generate.js` lists the minified binding names (`uy`, `NH`, `Fue`, `wHt`, `OKi`, `VKi`, ...)
+zod; `generate.js` lists the minified binding names (0.66.176: `oh`, `zI`, `iJ`, `PHn`, `QDd`, `ipa`, `o9s`, `GWd`, ...)
 so a refresh can re-find each definition.
 
 zod refinements do not survive `z.toJSONSchema`. Every one the runtime enforces is re-added
@@ -27,16 +27,18 @@ watch-handler config rules (checked at run creation, `_kiro/workflow/new`).
 - `engine_diff.py`: live, **zero credits**. Registers each `engine-cases/*.workflow.json`
   with `_kiro/workflow/new` (never `invoke`) via
   `experiments/code-review-workflow/run_review.py --validate-only --recipe`, one at a time,
-  and checks that the engine's verdict matches the file name. It prints each rejection's
+  and checks that the engine's verdict matches the file name. Cases named `-include-` go by
+  file path (`--recipe-path`): the engine rejects `include` in an inline workflow ("an inline
+  workflow cannot contain include nodes; launch the recipe by workflowPath"). It prints each rejection's
   engine message, so you can confirm it failed for the intended reason. Needs a logged-in
   `kiro-cli`. **Never parallelize it:** concurrent token renewals log the user out.
 
-Mutation check (done for 2.26.0): with `REFINEMENTS` disabled, exactly the 13
+Mutation check (done for 2.26.0, not repeated for 3.12.0): with `REFINEMENTS` disabled, exactly the 13
 refinement-backed failing cases flip to MISMATCH.
 
 ## Deliberate tolerances (runtime-faithful, not lint-strict)
 
-- Unknown keys pass everywhere except `fileCheck`. KAS's `z.object` (no `.strict()`)
+- Unknown keys pass everywhere except `fileCheck` and `include` nodes (both `.strict()`). KAS's `z.object` (no `.strict()`)
   silently strips them. Set `additionalProperties: false` locally for typo-linting.
 - An unknown watch `handler` or agent name passes. Those are registry lookups the engine makes
   at run creation (`engine-cases/e13-SCHEMA-PASS-unknown-handler`: "Watch handler 'crux-cr' is
@@ -50,9 +52,11 @@ refinement-backed failing cases flip to MISMATCH.
 
 ## Per-release refresh
 
-1. Carve the new KAS bundle; find `uy=A.object({name:` (top level) and the node union
-   (`A.discriminatedUnion("type",[A.object({type:A.literal("step")`), plus the watch handler
-   `configSchema`s (search `minPollIntervalSec:`). Diff them against `generate.js`.
+1. Carve the new KAS bundle; find the node union (`discriminatedUnion("type",[<z>.object({type:<z>.literal("step")`;
+   the zod alias was `A` in 0.66.15 and `E` in 0.66.176), the top-level object right after it
+   (`<z>.object({name:`), the include node (`literal("include")`, outside the union: it is expanded
+   before the parse), and the watch handler `configSchema`s (search `minPollIntervalSec:`). Diff
+   them against `generate.js`.
 2. Update `generate.js`, bump the version in the output filename (`package.json` scripts) and
    the `VERSION`/`KAS` constants.
 3. `bun install` (or `npm install`), then `node generate.js ...` and `node validate.js ...` via
@@ -70,3 +74,6 @@ both scripts.
 | step `input` removed (now rejected) | ≤ KAS 0.66.15 | on 2.16.0 it took precedence over `prompt` |
 | `crux-cr` handler removed, `command` added | ≤ KAS 0.66.15 | |
 | `injectOriginalUserRequest`, `planRevision` | ≤ KAS 0.66.15 | undocumented on kiro.dev |
+| step `onModelNotOffered: "inherit"` | KAS 0.66.176 (3.12.0) | LIVE: any other value is `invalid_literal` |
+| `include` node (strict; id `^[A-Za-z0-9_-]+$`); sequence `includedFrom` | ≤ KAS 0.66.91, schema'd at 0.66.176 | file-path launches only; inline is rejected (LIVE) |
+| `background-process` watch handler (`command`, `cwd`, `waitSec` ≤ 3600, `outputTailLines` ≤ 1000) | ≤ KAS 0.66.91, schema'd at 0.66.176 | LIVE: accept + two rejections |

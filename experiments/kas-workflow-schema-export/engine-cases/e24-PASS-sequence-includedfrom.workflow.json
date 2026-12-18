@@ -1,0 +1,21 @@
+{
+  "name": "engine-diff",
+  "steps": [
+    {
+      "type": "sequence",
+      "id": "s",
+      "includedFrom": {
+        "name": "n",
+        "path": "p"
+      },
+      "steps": [
+        {
+          "type": "step",
+          "id": "a",
+          "agent": "wf-coder",
+          "prompt": "p"
+        }
+      ]
+    }
+  ]
+}

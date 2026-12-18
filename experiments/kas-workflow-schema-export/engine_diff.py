@@ -2,7 +2,8 @@
 """Differential check: the generated schema's verdicts vs the LIVE engine's.
 
 Each engine-cases/<name>.workflow.json is registered with `_kiro/workflow/new`
-(never invoked: zero credits) through run_review.py --validate-only --recipe, one
+(never invoked: zero credits) through run_review.py --validate-only --recipe (inline; `-include-`
+cases use --recipe-path, since an inline workflow cannot contain include nodes), one
 case at a time. Never run cases in parallel: concurrent kiro-cli token renewals
 race on the single-use refresh token and log the user out.
 
@@ -23,7 +24,9 @@ for case in sorted((HERE / "engine-cases").glob("*.workflow.json")):
     name = case.name.removesuffix(".workflow.json")
     expect = "ACCEPT" if "-PASS-" in name and "-SCHEMA-PASS-" not in name else "REJECT"
     out = subprocess.run(
-        [sys.executable, str(RUNNER), "--workspace", str(REPO), "--validate-only", "--recipe", str(case)],
+        [sys.executable, str(RUNNER), "--workspace", str(REPO), "--validate-only",
+         # The engine refuses `include` in an inline workflow, so those cases go by file path.
+         "--recipe-path" if "-include-" in name else "--recipe", str(case)],
         capture_output=True, text=True, timeout=150,
     ).stdout
     got = "ACCEPT" if "ENGINE ACCEPTED" in out else "REJECT" if "ENGINE REJECTED" in out else "NO-VERDICT"

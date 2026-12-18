@@ -1,0 +1,13 @@
+{
+  "name": "engine-diff",
+  "steps": [
+    {
+      "type": "step",
+      "id": "a",
+      "agent": "wf-coder",
+      "prompt": "p",
+      "modelId": "auto",
+      "onModelNotOffered": "inherit"
+    }
+  ]
+}

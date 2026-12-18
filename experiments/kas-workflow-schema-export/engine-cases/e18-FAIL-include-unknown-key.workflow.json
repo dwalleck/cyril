@@ -1,0 +1,19 @@
+{
+  "name": "engine-diff",
+  "injectOriginalUserRequest": false,
+  "steps": [
+    {
+      "type": "include",
+      "id": "rev",
+      "path": "code-review-max.workflow.json",
+      "inputs": {
+        "rundir": "r",
+        "target": "t",
+        "scope": "s",
+        "context": "c",
+        "crtool": "x"
+      },
+      "agent": "wf-coder"
+    }
+  ]
+}

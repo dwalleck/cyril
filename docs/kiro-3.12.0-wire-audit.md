@@ -399,6 +399,15 @@ compaction facts (STATIC): critical truncation at 95 %; setting schema `{enabled
 excludeMessages, instructions ≤ 4000}`. The `autoCompactionThreshold` literal already exists in 0.66.91; the TUI surfaced it in 3.3.0
 and the relay marshals it from 3.8.1.
 
+**Workflow steps do not inherit the threshold (STATIC, added 2026-12-18).** A step is a server-created session whose settings are
+built by `stepSessionSettings`: `{workflows, memory, sessionTools?, vibeToDefaultV2Routing?}`, with no `compaction` key. The
+threshold resolver (`resolveSessionAutoCompactionThreshold`) reads only the session's own settings and returns nothing unless they
+carry `compaction.enabled: true`, so every step compacts at the model default: 80 %, or the 40/60/80 rollout value on an exactly-1M
+model. The one override path is a per-prompt `__autoCompactionThreshold` relayed into a step on the cloud-sandbox route, which
+cyril's local spawn never takes. The disable switch differs: `resolveSessionDisableAutoCompaction` also takes the connection-level
+`initialize` settings as an argument, so a disable probably reaches steps (signature read only, body not traced). Consequence for
+cyril-a4a9: sending the threshold protects the main session from the 272K knee, not workflow workers. Not live-tested.
+
 ### Rollout registry: what is in rollout right now
 
 The host's registry is compiled into the binary, so it can be read exactly (STATIC, 15 → 26 rows):

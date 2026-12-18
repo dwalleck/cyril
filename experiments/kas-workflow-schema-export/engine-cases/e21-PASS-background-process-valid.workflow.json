@@ -1,0 +1,15 @@
+{
+  "name": "engine-diff",
+  "steps": [
+    {
+      "type": "watch",
+      "id": "w",
+      "handler": "background-process",
+      "config": {
+        "command": "true",
+        "waitSec": 60,
+        "outputTailLines": 50
+      }
+    }
+  ]
+}
