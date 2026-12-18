@@ -408,6 +408,40 @@ cyril's local spawn never takes. The disable switch differs: `resolveSessionDisa
 `initialize` settings as an argument, so a disable probably reaches steps (signature read only, body not traced). Consequence for
 cyril-a4a9: sending the threshold protects the main session from the 272K knee, not workflow workers. Not live-tested.
 
+### Telemetry diversion and streaming speed (LIVE, added 2026-12-18)
+
+Re-test of the [2.19.1](kiro-2.19.1-wire-audit.md) OTLP finding on 3.12.0, plus the first live capture of the ACP `throughput`
+payload (cyril-8aor). Probe `experiments/conductor-spike/probe-kas-otel-3.12.0.py`; numbers in
+`experiments/conductor-spike/otel-capture-summary-3.12.0.json` (raw OTLP bodies not committed: they carry machine and identity fields).
+
+| arm | spawn | result |
+|---|---|---|
+| direct | `node acp-server.js --transport=stdio --auth=acp-callback` (cyril's) | 10 POSTs, 276 metric streams, 84 spans |
+| launcher | `kiro-cli acp --agent-engine v3` | 9 POSTs, 335 streams, 97 spans |
+| chat | `kiro-cli chat --no-interactive --agent-engine v3 <prompt>` | exports, 342 streams |
+| control | launcher, variable unset | 0 POSTs |
+
+- **`OTEL_EXPORTER_OTLP_ENDPOINT` still diverts Kiro's own telemetry** on every spawn shape tried: OTLP http/json to
+  `<endpoint>/v1/metrics` and `/v1/traces`, one export every 5 s, plus an `x-kiro-machineid` request header. Nothing else is needed.
+- **No token counts and no speed metric.** Zero occurrences of `inputTokens`, `outputTokens`, `cacheRead/WriteInputTokens`,
+  `totalTokens`, `tokenUsage`, `gen_ai` in any body, on all three arms (unchanged from 2.19.1). The ACP `usage` slot on the
+  `session/prompt` result is absent too.
+- **Speed can be derived.** Per model call the `QApi.*` histograms give `outputSize` (characters), `duration` and
+  `timeToFirstToken` (ms). `outputSize / ((duration - timeToFirstToken) / 1000)` gave 424.2 and 430.3 chars/s against KAS's own
+  426.5 and 433.8, so within 1 % on a text-only turn. Divided by 4 that is 106 and 108 estimated tokens/s.
+- **New since 2.19.1:** `QApi.meteringUsage` (credits per model call; it equals `turn_completion.promptTurnSummaries[].usage` for
+  the main call and also shows the small pre-turn call, 0.0024 credits here), `AgentExecution.usageConsumed`, and
+  `SessionCredits.sessionAuxiliaryCredits` / `sessionAuxiliaryCreditPercent`. The last pair is a candidate way to see the
+  off-wire memory-extraction spend of §2M; not exercised with memory on.
+- **ACP `throughput` captured live** with `_meta.kiro {perf:true}` on the prompt (the session-level
+  `automaticTurnProfiling` was sent as well, so which of the two is sufficient was not isolated):
+  `{firstChunkAt, lastChunkAt, streamingMs: 6188, activeStreamingMs: 6188, chunks: 190, chars: 2639, estimatedTokens: 660,
+  charsPerSecond: 426.5, estimatedTokensPerSecond: 106.7, chunksPerSecond: 30.7, buckets[7], sayStreams: 1}`. It arrives through
+  the `kiro-cli acp` relay unchanged. `ttft:true` produced no `turn_timing` frame in either ACP arm.
+
+Not tested: the interactive `kiro-cli chat` TUI, tool-using turns, workflow steps and sub-agents, and whether Kiro's own
+collector still receives anything while diverted (the resolver returns the env value in place of the Kiro endpoint, STATIC).
+
 ### Rollout registry: what is in rollout right now
 
 The host's registry is compiled into the binary, so it can be read exactly (STATIC, 15 → 26 rows):

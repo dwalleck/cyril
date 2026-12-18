@@ -1,0 +1,860 @@
+{
+ "probe": "probe-kas-otel-3.12.0.py",
+ "date": "2026-12-18",
+ "version": "kiro-cli 3.12.0 / KAS 0.66.176",
+ "method": "OTEL_EXPORTER_OTLP_ENDPOINT=http://127.0.0.1:<port> on the spawn; one prompt per arm with _meta.kiro {perf:true, ttft:true}; HOME isolated; no bundle modification",
+ "result": "Diversion works on all three spawn shapes; OTLP http/json, export every 5 s. No token-count metric and no tokens-per-second metric. QApi.outputSize (chars) with QApi.duration and QApi.timeToFirstToken reproduces the ACP throughput rate within 1%. QApi.meteringUsage (credits per model call, including the small pre-turn call) is new since 2.19.1.",
+ "not_tested": [
+  "interactive kiro-cli chat TUI",
+  "workflow steps and sub-agents",
+  "tool-using turns (duration then includes tool waits per call?)",
+  "whether Kiro still receives telemetry when diverted (static: the env var replaces the endpoint)"
+ ],
+ "arms": {
+  "direct-otelon": {
+   "argv0": "node",
+   "otel_env": "on",
+   "stopReason": "end_turn",
+   "otlp_posts": [
+    [
+     "/v1/metrics",
+     256354
+    ],
+    [
+     "/v1/traces",
+     59257
+    ],
+    [
+     "/v1/metrics",
+     185733
+    ],
+    [
+     "/v1/traces",
+     39643
+    ],
+    [
+     "/v1/metrics",
+     34295
+    ],
+    [
+     "/v1/metrics",
+     170601
+    ],
+    [
+     "/v1/traces",
+     46114
+    ],
+    [
+     "/v1/metrics",
+     9399
+    ],
+    [
+     "/v1/metrics",
+     9399
+    ],
+    [
+     "/v1/metrics",
+     9399
+    ]
+   ],
+   "otlp_header_names": [
+    "Connection",
+    "Content-Type",
+    "Host",
+    "Transfer-Encoding",
+    "User-Agent",
+    "x-kiro-machineid"
+   ],
+   "metric_stream_count": 276,
+   "span_count": 84,
+   "token_needle_counts": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "totalTokens": 0,
+    "tokenUsage": 0,
+    "gen_ai": 0,
+    "estimatedTokensPerSecond": 0,
+    "throughput": 0
+   },
+   "qapi": {
+    "QApi.attempts": [
+     1.0,
+     1.0
+    ],
+    "QApi.duration": [
+     1062.2976830000007,
+     7542.411182
+    ],
+    "QApi.events": [
+     7.0,
+     195.0
+    ],
+    "QApi.inputSize": [
+     1404.0,
+     15202.0
+    ],
+    "QApi.invoke": [
+     1.0,
+     1.0
+    ],
+    "QApi.messageCount": [
+     0.0,
+     2.0
+    ],
+    "QApi.meteringUsage": [
+     0.0024485019568822554,
+     0.11644130779436151
+    ],
+    "QApi.outputSize": [
+     37.0,
+     2639.0
+    ],
+    "QApi.receivedEvent": [
+     7.0,
+     145.0,
+     50.0
+    ],
+    "QApi.requestBytes": [
+     1370.0,
+     15176.0
+    ],
+    "QApi.stopReasonPresent": [
+     1.0,
+     1.0
+    ],
+    "QApi.streamEventDelay": [
+     1053.1665059999978,
+     6065.2129039999945,
+     1459.2150059999894
+    ],
+    "QApi.success": [
+     1.0,
+     1.0
+    ],
+    "QApi.timeToFirstToken": [
+     1041.3697729999985,
+     1321.4046010000002
+    ],
+    "QApi.toolCalls": [
+     0.0,
+     0.0
+    ]
+   },
+   "acp_session_info_kinds": [
+    "context_usage",
+    "focus_update",
+    "session_usage",
+    "turn_completion",
+    "turn_end",
+    "turn_start",
+    "user_message_id_assigned"
+   ],
+   "acp_turn_completion_throughput": {
+    "firstChunkAt": 1797574736615,
+    "lastChunkAt": 1797574742803,
+    "streamingMs": 6188,
+    "activeStreamingMs": 6188,
+    "chunks": 190,
+    "chars": 2639,
+    "estimatedTokens": 660,
+    "charsPerSecond": 426.47058823529414,
+    "estimatedTokensPerSecond": 106.65804783451843,
+    "chunksPerSecond": 30.70458952811894,
+    "buckets": [
+     {
+      "s": 0,
+      "chunks": 33,
+      "chars": 443
+     },
+     {
+      "s": 1,
+      "chunks": 24,
+      "chars": 373
+     },
+     {
+      "s": 2,
+      "chunks": 32,
+      "chars": 444
+     },
+     {
+      "s": 3,
+      "chunks": 32,
+      "chars": 409
+     },
+     {
+      "s": 4,
+      "chunks": 32,
+      "chars": 395
+     },
+     {
+      "s": 5,
+      "chunks": 24,
+      "chars": 401
+     },
+     {
+      "s": 6,
+      "chunks": 13,
+      "chars": 174
+     }
+    ],
+    "sayStreams": 1
+   },
+   "acp_turn_timing_frames": 0,
+   "acp_prompt_usage": null,
+   "derived_from_otlp": {
+    "formula": "outputSize / ((duration - timeToFirstToken)/1000)",
+    "chars_per_second": 424.2,
+    "est_tokens_per_second_at_4_chars": 106.1,
+    "kas_charsPerSecond": 426.5,
+    "kas_estimatedTokensPerSecond": 106.7
+   }
+  },
+  "launcher-otelon": {
+   "argv0": "kiro-cli",
+   "otel_env": "on",
+   "stopReason": "end_turn",
+   "otlp_posts": [
+    [
+     "/v1/metrics",
+     348115
+    ],
+    [
+     "/v1/traces",
+     78578
+    ],
+    [
+     "/v1/metrics",
+     211345
+    ],
+    [
+     "/v1/traces",
+     40435
+    ],
+    [
+     "/v1/metrics",
+     24792
+    ],
+    [
+     "/v1/metrics",
+     173234
+    ],
+    [
+     "/v1/traces",
+     46798
+    ],
+    [
+     "/v1/metrics",
+     9651
+    ],
+    [
+     "/v1/metrics",
+     9651
+    ]
+   ],
+   "otlp_header_names": [
+    "Connection",
+    "Content-Type",
+    "Host",
+    "Transfer-Encoding",
+    "User-Agent",
+    "x-kiro-machineid"
+   ],
+   "metric_stream_count": 335,
+   "span_count": 97,
+   "token_needle_counts": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "totalTokens": 0,
+    "tokenUsage": 0,
+    "gen_ai": 0,
+    "estimatedTokensPerSecond": 0,
+    "throughput": 0
+   },
+   "qapi": {
+    "QApi.attempts": [
+     1.0,
+     1.0
+    ],
+    "QApi.duration": [
+     922.3298100000011,
+     7068.682487999999
+    ],
+    "QApi.events": [
+     7.0,
+     180.0
+    ],
+    "QApi.inputSize": [
+     1403.0,
+     15208.0
+    ],
+    "QApi.invoke": [
+     1.0,
+     1.0
+    ],
+    "QApi.messageCount": [
+     0.0,
+     2.0
+    ],
+    "QApi.meteringUsage": [
+     0.0024485019568822554,
+     0.11427266102819235
+    ],
+    "QApi.outputSize": [
+     37.0,
+     2515.0
+    ],
+    "QApi.receivedEvent": [
+     7.0,
+     1.0,
+     143.0,
+     36.0
+    ],
+    "QApi.requestBytes": [
+     1369.0,
+     15182.0
+    ],
+    "QApi.stopReasonPresent": [
+     1.0,
+     1.0
+    ],
+    "QApi.streamEventDelay": [
+     920.1897610000033,
+     1224.2248830000008,
+     4783.6600889999845,
+     1050.0014150000043
+    ],
+    "QApi.success": [
+     1.0,
+     1.0
+    ],
+    "QApi.timeToFirstToken": [
+     917.1761009999991,
+     1224.3649069999992
+    ],
+    "QApi.toolCalls": [
+     0.0,
+     0.0
+    ]
+   },
+   "acp_session_info_kinds": [
+    "context_usage",
+    "focus_update",
+    "session_usage",
+    "turn_completion",
+    "turn_end",
+    "turn_start",
+    "user_message_id_assigned"
+   ],
+   "acp_turn_completion_throughput": {
+    "firstChunkAt": 1797574786465,
+    "lastChunkAt": 1797574792263,
+    "streamingMs": 5798,
+    "activeStreamingMs": 5798,
+    "chunks": 175,
+    "chars": 2515,
+    "estimatedTokens": 629,
+    "charsPerSecond": 433.77026560883064,
+    "estimatedTokensPerSecond": 108.48568471886857,
+    "chunksPerSecond": 30.18282166264229,
+    "buckets": [
+     {
+      "s": 0,
+      "chunks": 33,
+      "chars": 471
+     },
+     {
+      "s": 1,
+      "chunks": 24,
+      "chars": 347
+     },
+     {
+      "s": 2,
+      "chunks": 31,
+      "chars": 500
+     },
+     {
+      "s": 3,
+      "chunks": 32,
+      "chars": 446
+     },
+     {
+      "s": 4,
+      "chunks": 24,
+      "chars": 360
+     },
+     {
+      "s": 5,
+      "chunks": 31,
+      "chars": 391
+     }
+    ],
+    "sayStreams": 1
+   },
+   "acp_turn_timing_frames": 0,
+   "acp_prompt_usage": null,
+   "derived_from_otlp": {
+    "formula": "outputSize / ((duration - timeToFirstToken)/1000)",
+    "chars_per_second": 430.3,
+    "est_tokens_per_second_at_4_chars": 107.6,
+    "kas_charsPerSecond": 433.8,
+    "kas_estimatedTokensPerSecond": 108.5
+   }
+  },
+  "launcher-oteloff": {
+   "argv0": "kiro-cli",
+   "otel_env": "off",
+   "stopReason": "end_turn",
+   "otlp_posts": [],
+   "otlp_header_names": [],
+   "metric_stream_count": 0,
+   "span_count": 0,
+   "token_needle_counts": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "totalTokens": 0,
+    "tokenUsage": 0,
+    "gen_ai": 0,
+    "estimatedTokensPerSecond": 0,
+    "throughput": 0
+   },
+   "qapi": {},
+   "acp_session_info_kinds": [
+    "context_usage",
+    "focus_update",
+    "session_usage",
+    "turn_completion",
+    "turn_end",
+    "turn_start",
+    "user_message_id_assigned"
+   ],
+   "acp_turn_completion_throughput": {
+    "firstChunkAt": 1797574830462,
+    "lastChunkAt": 1797574836686,
+    "streamingMs": 6224,
+    "activeStreamingMs": 6224,
+    "chunks": 191,
+    "chars": 2592,
+    "estimatedTokens": 648,
+    "charsPerSecond": 416.452442159383,
+    "estimatedTokensPerSecond": 104.11311053984575,
+    "chunksPerSecond": 30.687660668380463,
+    "buckets": [
+     {
+      "s": 0,
+      "chunks": 33,
+      "chars": 490
+     },
+     {
+      "s": 1,
+      "chunks": 24,
+      "chars": 331
+     },
+     {
+      "s": 2,
+      "chunks": 32,
+      "chars": 490
+     },
+     {
+      "s": 3,
+      "chunks": 32,
+      "chars": 401
+     },
+     {
+      "s": 4,
+      "chunks": 32,
+      "chars": 495
+     },
+     {
+      "s": 5,
+      "chunks": 24,
+      "chars": 238
+     },
+     {
+      "s": 6,
+      "chunks": 14,
+      "chars": 147
+     }
+    ],
+    "sayStreams": 1
+   },
+   "acp_turn_timing_frames": 0,
+   "acp_prompt_usage": null
+  },
+  "chat-noninteractive-otelon": {
+   "argv": "kiro-cli chat --no-interactive --agent-engine v3 <prompt>",
+   "rc": 0,
+   "otlp_posts": [
+    [
+     "/v1/metrics",
+     575327
+    ],
+    [
+     "/v1/traces",
+     120625
+    ],
+    [
+     "/v1/traces",
+     44751
+    ],
+    [
+     "/v1/metrics",
+     168185
+    ]
+   ],
+   "user_agents": [
+    "OTel-OTLP-Exporter-JavaScript/0.217.0"
+   ],
+   "metric_stream_count": 342,
+   "qapi": {
+    "QApi.duration": [
+     701.6301229999999,
+     6839.077171000001
+    ],
+    "QApi.meteringUsage": [
+     0.0024485019568822554,
+     0.11647338723051409
+    ],
+    "QApi.outputSize": [
+     37.0,
+     2573.0
+    ],
+    "QApi.timeToFirstToken": [
+     647.2933879999998,
+     800.3114400000002
+    ]
+   },
+   "token_needle_counts": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "tokenUsage": 0,
+    "gen_ai": 0
+   }
+  }
+ },
+ "all_metric_streams_direct": [
+  "kiro.agent::ACPEventAdapter.turnDurationMs.success",
+  "kiro.agent::ACPEventAdapter.turnDurationMs.unrecovered",
+  "kiro.agent::AcpMethod.initialize.count",
+  "kiro.agent::AcpMethod.initialize.latency",
+  "kiro.agent::AcpMethod.initialize.success",
+  "kiro.agent::AcpMethod.newSession.count",
+  "kiro.agent::AcpMethod.newSession.latency",
+  "kiro.agent::AcpMethod.newSession.success",
+  "kiro.agent::AcpMethod.prompt.count",
+  "kiro.agent::AcpMethod.prompt.latency",
+  "kiro.agent::AcpMethod.prompt.success",
+  "kiro.agent::AgentController.queueSize",
+  "kiro.agent::AgentExecution.AgentExecution.CompleteSuccessfully.count",
+  "kiro.agent::AgentExecution.AgentExecution.CompleteSuccessfully.latency",
+  "kiro.agent::AgentExecution.AgentExecution.CompleteSuccessfully.success",
+  "kiro.agent::AgentExecution.AgentExecution.Invoke.count",
+  "kiro.agent::AgentExecution.AgentExecution.Invoke.latency",
+  "kiro.agent::AgentExecution.AgentExecution.Invoke.success",
+  "kiro.agent::AgentExecution.AgentExecution.MainAgent.count",
+  "kiro.agent::AgentExecution.AgentExecution.Run.count",
+  "kiro.agent::AgentExecution.AgentExecution.Run.latency",
+  "kiro.agent::AgentExecution.AgentExecution.Run.success",
+  "kiro.agent::AgentExecution.AgentExecution.StartModelStream2.count",
+  "kiro.agent::AgentExecution.AgentExecution.StartModelStream2.latency",
+  "kiro.agent::AgentExecution.AgentExecution.StartModelStream2.success",
+  "kiro.agent::AgentExecution.AgentExecution.count",
+  "kiro.agent::AgentExecution.AgentExecution.latency",
+  "kiro.agent::AgentExecution.AgentExecution.success",
+  "kiro.agent::AgentExecution.billedCalls",
+  "kiro.agent::AgentExecution.completedExecutionIterationCount",
+  "kiro.agent::AgentExecution.contextUsagePercentAtModelResponse",
+  "kiro.agent::AgentExecution.timeToFirstInference",
+  "kiro.agent::AgentExecution.usageConsumed",
+  "kiro.agent::Cps.GetUsageLimits.count",
+  "kiro.agent::Cps.GetUsageLimits.latency",
+  "kiro.agent::Cps.GetUsageLimits.success",
+  "kiro.agent::Cps.GetUserPreference.count",
+  "kiro.agent::Cps.GetUserPreference.latency",
+  "kiro.agent::Cps.GetUserPreference.success",
+  "kiro.agent::Cps.ListAvailableModels.count",
+  "kiro.agent::Cps.ListAvailableModels.latency",
+  "kiro.agent::Cps.ListAvailableModels.success",
+  "kiro.agent::Cps.count",
+  "kiro.agent::Cps.unknown.GetUsageLimits.count",
+  "kiro.agent::Cps.unknown.GetUsageLimits.latency",
+  "kiro.agent::Cps.unknown.GetUsageLimits.success",
+  "kiro.agent::Cps.unknown.GetUserPreference.count",
+  "kiro.agent::Cps.unknown.GetUserPreference.latency",
+  "kiro.agent::Cps.unknown.GetUserPreference.success",
+  "kiro.agent::Cps.unknown.ListAvailableModels.count",
+  "kiro.agent::Cps.unknown.ListAvailableModels.latency",
+  "kiro.agent::Cps.unknown.ListAvailableModels.success",
+  "kiro.agent::CustomAgentGraph.ModelInvokeNode.count",
+  "kiro.agent::CustomAgentGraph.ModelInvokeNode.latency",
+  "kiro.agent::CustomAgentGraph.ModelInvokeNode.success",
+  "kiro.agent::CustomAgentGraph.TurnApprovalCheckNode.count",
+  "kiro.agent::CustomAgentGraph.TurnApprovalCheckNode.latency",
+  "kiro.agent::CustomAgentGraph.TurnApprovalCheckNode.success",
+  "kiro.agent::CustomAgentGraph.contextUsagePercentAtModelResponse",
+  "kiro.agent::FailureDetection.AnyFailureDetected",
+  "kiro.agent::FailureDetection.FailureDetectionNode.count",
+  "kiro.agent::FailureDetection.FailureDetectionNode.latency",
+  "kiro.agent::FailureDetection.FailureDetectionNode.success",
+  "kiro.agent::FailureDetection.FailureHistoryDetected",
+  "kiro.agent::FailureDetection.MCPToolLoopDetected",
+  "kiro.agent::FailureDetection.RepetitiveToolDetected",
+  "kiro.agent::FailureDetection.ToolLoopDetected",
+  "kiro.agent::GetFeatureConfiguration.latency",
+  "kiro.agent::GetFeatureConfiguration.success",
+  "kiro.agent::Inventory.autoInclusionDocuments",
+  "kiro.agent::Inventory.availableMCPTools",
+  "kiro.agent::Inventory.bundledSkillDocuments",
+  "kiro.agent::Inventory.clientSkillDocuments",
+  "kiro.agent::Inventory.connectingMCPServers",
+  "kiro.agent::Inventory.disabledMCPServers",
+  "kiro.agent::Inventory.disabledMCPTools",
+  "kiro.agent::Inventory.enabledMCPServers",
+  "kiro.agent::Inventory.enabledMCPTools",
+  "kiro.agent::Inventory.failedMCPServers",
+  "kiro.agent::Inventory.knownMCPServers",
+  "kiro.agent::Inventory.loadedPowers",
+  "kiro.agent::Inventory.mcpSkillDocuments",
+  "kiro.agent::Inventory.powerLoadErrors",
+  "kiro.agent::Inventory.skillDocuments",
+  "kiro.agent::McpConfigInventory.configured.client",
+  "kiro.agent::McpConfigInventory.configured.power",
+  "kiro.agent::McpConfigInventory.configured.profile",
+  "kiro.agent::McpConfigInventory.configured.user",
+  "kiro.agent::McpConfigInventory.configured.workspace",
+  "kiro.agent::McpConfigInventory.hasRejected",
+  "kiro.agent::McpConfigInventory.hasRejected.insecure-url",
+  "kiro.agent::McpConfigInventory.hasRejected.invalid-client-metadata-url",
+  "kiro.agent::McpConfigInventory.hasRejected.invalid-redirect-uri",
+  "kiro.agent::McpConfigInventory.hasRejected.invalid-url",
+  "kiro.agent::McpConfigInventory.hasRejected.malformed-declaration",
+  "kiro.agent::McpConfigInventory.hasRejected.missing-transport",
+  "kiro.agent::McpConfigInventory.hasServers.client",
+  "kiro.agent::McpConfigInventory.hasServers.power",
+  "kiro.agent::McpConfigInventory.hasServers.profile",
+  "kiro.agent::McpConfigInventory.hasServers.user",
+  "kiro.agent::McpConfigInventory.hasServers.workspace",
+  "kiro.agent::McpConfigInventory.hasUnparseable",
+  "kiro.agent::McpConfigInventory.instances",
+  "kiro.agent::McpConfigInventory.rejected",
+  "kiro.agent::McpConfigInventory.unparseableFiles",
+  "kiro.agent::MemoryExtraction.skipped",
+  "kiro.agent::ModelFallback.modelFallbackChainsRead",
+  "kiro.agent::PolicyEngine.cedarWarmup.latency",
+  "kiro.agent::PolicyLoad.policyLoadFailure",
+  "kiro.agent::QApi.attempts",
+  "kiro.agent::QApi.duration",
+  "kiro.agent::QApi.events",
+  "kiro.agent::QApi.inputSize",
+  "kiro.agent::QApi.invoke",
+  "kiro.agent::QApi.messageCount",
+  "kiro.agent::QApi.meteringUsage",
+  "kiro.agent::QApi.outputSize",
+  "kiro.agent::QApi.receivedEvent",
+  "kiro.agent::QApi.requestBytes",
+  "kiro.agent::QApi.stopReasonPresent",
+  "kiro.agent::QApi.streamEventDelay",
+  "kiro.agent::QApi.success",
+  "kiro.agent::QApi.timeToFirstToken",
+  "kiro.agent::QApi.toolCalls",
+  "kiro.agent::QClientRetry.initialRequestDelayMs",
+  "kiro.agent::QClientRetry.retriesBeforeSuccess",
+  "kiro.agent::SessionCredits.sessionAuxiliaryCreditPercent",
+  "kiro.agent::SessionCredits.sessionAuxiliaryCredits",
+  "kiro.agent::SessionCredits.sessionDelegatedCredits",
+  "kiro.agent::SessionCredits.sessionMainCredits",
+  "kiro.agent::SessionTitleGeneration.generateTitle.count",
+  "kiro.agent::SessionTitleGeneration.generateTitle.latency",
+  "kiro.agent::SessionTitleGeneration.generateTitle.success",
+  "kiro.agent::Steering.PopulateSteeringNode.count",
+  "kiro.agent::Steering.PopulateSteeringNode.latency",
+  "kiro.agent::Steering.PopulateSteeringNode.success",
+  "kiro.agent::Steering.SteeringAlwaysIncludedDocCount",
+  "kiro.agent::Steering.SteeringAlwaysIncludedTotalChars",
+  "kiro.agent::Steering.SteeringFirstTurnReads",
+  "kiro.agent::Steering.SteeringFirstTurnWaitMs",
+  "kiro.agent::Steering.SteeringNestedAgentsMdFound",
+  "kiro.agent::Steering.SteeringNestedAgentsMdScans",
+  "kiro.agent::Steering.SteeringNestedAgentsMdScansCapped",
+  "kiro.agent::Steering.SteeringWouldHaveMissedSteering",
+  "kiro.agent::SummarizationDetection.SummarizationDetectionNode.count",
+  "kiro.agent::SummarizationDetection.SummarizationDetectionNode.latency",
+  "kiro.agent::SummarizationDetection.SummarizationDetectionNode.success",
+  "kiro.agent::SummarizationDetection.SummarizationNotNeeded",
+  "kiro.agent::UserHookNode.UserHookNode.count",
+  "kiro.agent::UserHookNode.UserHookNode.latency",
+  "kiro.agent::UserHookNode.UserHookNode.success",
+  "kiro.agent::userPrompt.count",
+  "kiro.application::contentCollection.optOutHeaderSent",
+  "kiro.cloud-config::cloud_config.cloudConfigSyncSkipped",
+  "kiro.feature::ConfigurationSettingsImport",
+  "kiro.feature::ContextSnapshotNode.attachedFiles",
+  "kiro.feature::ContextSnapshotNode.minted",
+  "kiro.feature::ContextSnapshotNode.nodeBytes",
+  "kiro.feature::ContextSnapshotNode.residentNodes",
+  "kiro.feature::GovernanceReadOutcome",
+  "kiro.feature::GovernanceStatePushed",
+  "kiro.feature::KiroUserIdentity.kiroUserFirstAttemptWaitEnded",
+  "kiro.feature::KiroUserIdentity.kiroUserFirstAttemptWaitMs",
+  "kiro.feature::KiroUserIdentity.kiroUserLookupMs",
+  "kiro.feature::KiroUserIdentity.kiroUserLookupSettled",
+  "kiro.feature::KiroUserIdentity.kiroUserLookupStarted",
+  "kiro.feature::Memory.gateResolution",
+  "kiro.feature::MemorySync.placementDecided",
+  "kiro.feature::MemorySync.syncStatusChanged",
+  "kiro.feature::SessionStart.phase.agent-registryMs",
+  "kiro.feature::SessionStart.phase.governanceMs",
+  "kiro.feature::SessionStart.phase.hooksMs",
+  "kiro.feature::SessionStart.phase.identityMs",
+  "kiro.feature::SessionStart.phase.knowledgeMs",
+  "kiro.feature::SessionStart.phase.memoryMs",
+  "kiro.feature::SessionStart.phase.policyMs",
+  "kiro.feature::SessionStart.phase.sandboxMs",
+  "kiro.feature::SessionStart.phase.session-memoryMs",
+  "kiro.feature::SessionStart.phase.workspace-connectionMs",
+  "kiro.feature::SessionStart.totalMs",
+  "kiro.feature::ToolSchemaSanitization.schemasSanitized",
+  "kiro.feature::config_load.configLoadCompleted",
+  "kiro.feature::mode_routing.modeRouted",
+  "kiro.feature::model_settlement.modelSettlementSettled",
+  "kiro.feature::model_settlement.modelSettlementWaitMs",
+  "kiro.io::acp-peer.refreshToken.count",
+  "kiro.io::acp-peer.refreshToken.latency",
+  "kiro.io::acp-peer.refreshToken.success",
+  "kiro.io::fs.appendMessages.count",
+  "kiro.io::fs.appendMessages.latency",
+  "kiro.io::fs.appendMessages.success",
+  "kiro.io::fs.configuration.userLocalSettings.import.count",
+  "kiro.io::fs.configuration.userLocalSettings.import.latency",
+  "kiro.io::fs.configuration.userLocalSettings.import.success",
+  "kiro.io::fs.enterpriseManagementCacheSweep.count",
+  "kiro.io::fs.enterpriseManagementCacheSweep.latency",
+  "kiro.io::fs.enterpriseManagementCacheSweep.success",
+  "kiro.io::fs.loadAgentProfiles.count",
+  "kiro.io::fs.loadAgentProfiles.latency",
+  "kiro.io::fs.loadAgentProfiles.success",
+  "kiro.io::fs.loadSession.count",
+  "kiro.io::fs.loadSession.latency",
+  "kiro.io::fs.loadSession.success",
+  "kiro.io::fs.ownerOnlySweep.count",
+  "kiro.io::fs.ownerOnlySweep.latency",
+  "kiro.io::fs.ownerOnlySweep.success",
+  "kiro.io::fs.policy.ignore.load.count",
+  "kiro.io::fs.policy.ignore.load.latency",
+  "kiro.io::fs.policy.ignore.load.success",
+  "kiro.io::fs.policy.shared_layer.check_inputs.count",
+  "kiro.io::fs.policy.shared_layer.check_inputs.latency",
+  "kiro.io::fs.policy.shared_layer.check_inputs.success",
+  "kiro.io::fs.policy.shared_layer.load.count",
+  "kiro.io::fs.policy.shared_layer.load.latency",
+  "kiro.io::fs.policy.shared_layer.load.success",
+  "kiro.io::fs.policy.watch.arm.count",
+  "kiro.io::fs.policy.watch.arm.latency",
+  "kiro.io::fs.policy.watch.arm.success",
+  "kiro.io::fs.powers.scan.count",
+  "kiro.io::fs.powers.scan.latency",
+  "kiro.io::fs.powers.scan.success",
+  "kiro.io::fs.prompt.dir.read.count",
+  "kiro.io::fs.prompt.dir.read.latency",
+  "kiro.io::fs.prompt.dir.read.success",
+  "kiro.io::fs.prompt.dir.scan.count",
+  "kiro.io::fs.prompt.dir.scan.latency",
+  "kiro.io::fs.prompt.dir.scan.success",
+  "kiro.io::fs.repoResolver.statGitPath.count",
+  "kiro.io::fs.repoResolver.statGitPath.latency",
+  "kiro.io::fs.repoResolver.statGitPath.success",
+  "kiro.io::fs.resolveWorkspaceAgentRoots.count",
+  "kiro.io::fs.resolveWorkspaceAgentRoots.latency",
+  "kiro.io::fs.resolveWorkspaceAgentRoots.success",
+  "kiro.io::fs.saveSession.count",
+  "kiro.io::fs.saveSession.latency",
+  "kiro.io::fs.saveSession.success",
+  "kiro.io::fs.scanNestedAgentsMd.count",
+  "kiro.io::fs.scanNestedAgentsMd.latency",
+  "kiro.io::fs.scanNestedAgentsMd.success",
+  "kiro.io::fs.session.lease.acquire.count",
+  "kiro.io::fs.session.lease.acquire.latency",
+  "kiro.io::fs.session.lease.acquire.success",
+  "kiro.io::fs.sessionIndexRmw.count",
+  "kiro.io::fs.sessionIndexRmw.latency",
+  "kiro.io::fs.sessionIndexRmw.success",
+  "kiro.io::fs.session_relationship.links.read.count",
+  "kiro.io::fs.session_relationship.links.read.latency",
+  "kiro.io::fs.session_relationship.links.read.success",
+  "kiro.io::fs.steering.walkTree.count",
+  "kiro.io::fs.steering.walkTree.latency",
+  "kiro.io::fs.steering.walkTree.success",
+  "kiro.io::fs.updateMetadata.count",
+  "kiro.io::fs.updateMetadata.latency",
+  "kiro.io::fs.updateMetadata.success",
+  "kiro.io::fs.workflow.recipeCatalog.refreshShared.count",
+  "kiro.io::fs.workflow.recipeCatalog.refreshShared.latency",
+  "kiro.io::fs.workflow.recipeCatalog.refreshShared.success",
+  "kiro.io::fs.workflow.recipes.readDir.count",
+  "kiro.io::fs.workflow.recipes.readDir.latency",
+  "kiro.io::fs.workflow.recipes.readDir.success",
+  "kiro.io::llm.invokeTitleModel.count",
+  "kiro.io::llm.invokeTitleModel.latency",
+  "kiro.io::llm.invokeTitleModel.success",
+  "kiro.io::network.getFeatureConfiguration.count",
+  "kiro.io::network.getFeatureConfiguration.latency",
+  "kiro.io::network.getFeatureConfiguration.success",
+  "kiro.io::network.listAvailableModels.count",
+  "kiro.io::network.listAvailableModels.latency",
+  "kiro.io::network.listAvailableModels.success",
+  "kiro.io::sandbox.status.count",
+  "kiro.parser::shell.typeResolved",
+  "kiro.remote-tools::remote_tool_discovery.discoveredToolCount",
+  "kiro.remote-tools::remote_tool_discovery.discoveryDuration",
+  "kiro.remote-tools::remote_tool_discovery.discoveryFailure",
+  "kiro.remote-tools::remote_tool_discovery.discoverySuccess",
+  "kiro.workflow::workflowRun.inProgress"
+ ],
+ "span_names_direct": [
+  "AgentExecution.AgentExecution",
+  "AgentExecution.AgentExecution.CompleteSuccessfully",
+  "AgentExecution.AgentExecution.Invoke",
+  "AgentExecution.AgentExecution.Run",
+  "AgentExecution.AgentExecution.StartModelStream2",
+  "CustomAgentGraph.ModelInvokeNode",
+  "CustomAgentGraph.TurnApprovalCheckNode",
+  "FailureDetection.FailureDetectionNode",
+  "SessionTitleGeneration.generateTitle",
+  "Steering.PopulateSteeringNode",
+  "SummarizationDetection.SummarizationDetectionNode",
+  "UserHookNode.UserHookNode",
+  "acp-peer.refreshToken",
+  "fs.appendMessages",
+  "fs.configuration.userLocalSettings.import",
+  "fs.enterpriseManagementCacheSweep",
+  "fs.loadAgentProfiles",
+  "fs.loadSession",
+  "fs.ownerOnlySweep",
+  "fs.policy.ignore.load",
+  "fs.policy.shared_layer.check_inputs",
+  "fs.policy.shared_layer.load",
+  "fs.policy.watch.arm",
+  "fs.powers.scan",
+  "fs.prompt.dir.read",
+  "fs.prompt.dir.scan",
+  "fs.repoResolver.statGitPath",
+  "fs.resolveWorkspaceAgentRoots",
+  "fs.saveSession",
+  "fs.scanNestedAgentsMd",
+  "fs.session.lease.acquire",
+  "fs.sessionIndexRmw",
+  "fs.session_relationship.links.read",
+  "fs.steering.walkTree",
+  "fs.updateMetadata",
+  "fs.workflow.recipeCatalog.refreshShared",
+  "fs.workflow.recipes.readDir",
+  "llm.invokeTitleModel",
+  "network.getFeatureConfiguration",
+  "network.listAvailableModels"
+ ]
+}
