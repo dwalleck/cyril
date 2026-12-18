@@ -1,0 +1,245 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-11-27",
+   "version": "3.7.1",
+   "title": "Version 3.7.1",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Skills now load from `skills` in the shared `.agents` folder, at home and in each workspace"
+    },
+    {
+     "type": "fixed",
+     "description": "`/theme` now shows in autocomplete"
+    },
+    {
+     "type": "fixed",
+     "description": "`/theme auto`, `/theme dark` and `/theme light` now apply that theme directly"
+    },
+    {
+     "type": "fixed",
+     "description": "Panels opened in a new cloud session no longer select a row above the one clicked in fullscreen"
+    },
+    {
+     "type": "fixed",
+     "description": "Clicks after leaving fullscreen, clearing the screen, or resuming with `fg` land on the row clicked"
+    },
+    {
+     "type": "fixed",
+     "description": "An MCP server's sign-in is no longer revoked after another session refreshed its token"
+    },
+    {
+     "type": "fixed",
+     "description": "Skills whose front matter values are invalid YAML, such as `argument-hint: [pr] [base]`, now load"
+    },
+    {
+     "type": "security",
+     "description": "In an untrusted workspace, writes to the `skills` folder in `.agents` now ask for approval"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-11-27",
+   "version": "3.7.0",
+   "title": "Version 3.7.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "`/sandbox` File mode, set by `fsMode` in `sandbox.json`, now applies to sandboxed commands"
+    },
+    {
+     "type": "added",
+     "description": "Terminals that implement the Program Resume Protocol (OSC 7577) can bring back your conversation after they restart"
+    },
+    {
+     "type": "added",
+     "description": "A `UserPromptSubmit` hook can block a prompt by printing `{\"decision\":\"block\"}` and exiting 0"
+    },
+    {
+     "type": "added",
+     "description": "Skills that your MCP servers serve are now offered to the agent alongside your own skills"
+    },
+    {
+     "type": "changed",
+     "description": "[V2] Switching to the Plan agent no longer prints a welcome line"
+    },
+    {
+     "type": "changed",
+     "description": "Faster startup: the first screen no longer waits on theme, tmux and git checks"
+    },
+    {
+     "type": "changed",
+     "description": "Leaving a session stops work left running in it: workflows pause and compactions end"
+    },
+    {
+     "type": "changed",
+     "description": "Returning to a session you left asks again for tool permissions granted for that session"
+    },
+    {
+     "type": "changed",
+     "description": "Recovering from a conversation too large for the model is now faster and uses fewer credits"
+    },
+    {
+     "type": "changed",
+     "description": "A very large write diff may be shown from a faster line match instead of the exact diff"
+    },
+    {
+     "type": "fixed",
+     "description": "[V2] `tool_search` no longer calls an MCP server's tools missing while the server starts or waits for authorization"
+    },
+    {
+     "type": "fixed",
+     "description": "Session switching keeps the chosen session's tools, panels and repository footer"
+    },
+    {
+     "type": "fixed",
+     "description": "On macOS and Linux, Ctrl+C at a pre-chat menu, such as the login prompt, no longer hides the cursor"
+    },
+    {
+     "type": "fixed",
+     "description": "The `/`, `@` and command option menus shrink to fit short terminals so the prompt stays visible"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli settings` `--delete` no longer reports success when the key is set only in the other scope"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli settings` rejects non-boolean values for the telemetry and content-sharing opt-outs"
+    },
+    {
+     "type": "fixed",
+     "description": "`--no-interactive` runs end after the model's reply instead of appending more replies after compaction"
+    },
+    {
+     "type": "fixed",
+     "description": "[V2] `/chat save <name>` no longer overwrites an existing `<name>.json` without `--force`"
+    },
+    {
+     "type": "fixed",
+     "description": "`/context remove` now reports an error for a path that is not in context instead of claiming it was removed"
+    },
+    {
+     "type": "fixed",
+     "description": "`/goal clear` cancels the active goal instead of starting a new goal named \"clear\""
+    },
+    {
+     "type": "fixed",
+     "description": "`/tangent ls` keeps each tangent on one line, shortening a long name so `[current]` stays whole"
+    },
+    {
+     "type": "fixed",
+     "description": "`--no-interactive` runs tell the model it runs in Kiro CLI, not Kiro IDE"
+    },
+    {
+     "type": "fixed",
+     "description": "Long output from a failing, `Stop` or `SubagentStop` hook is now saved in full for the model"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP tools that return only structured content now pass their result to the model"
+    },
+    {
+     "type": "fixed",
+     "description": "Shell commands that end in `:<digits>`, such as `docker pull node:22`, are no longer refused"
+    },
+    {
+     "type": "fixed",
+     "description": "A `UserPromptSubmit` hook that exits with code 2 now stops the prompt before it reaches the model"
+    },
+    {
+     "type": "fixed",
+     "description": "Resuming with a full session id no longer lists every saved session first"
+    },
+    {
+     "type": "fixed",
+     "description": "`--cloud --resume-id` accepts a full `sess_<id>` instead of rejecting it as too short"
+    },
+    {
+     "type": "fixed",
+     "description": "Typing no longer lags for seconds after startup when many sessions are saved"
+    },
+    {
+     "type": "fixed",
+     "description": "`/sessions` no longer hides new chats when reopened right after closing"
+    },
+    {
+     "type": "fixed",
+     "description": "Picking another session while a turn is running is refused with a message instead of switching away"
+    },
+    {
+     "type": "fixed",
+     "description": "On Windows, the first `!` command in a session no longer holds the screen while finding PowerShell"
+    },
+    {
+     "type": "fixed",
+     "description": "The sessions dashboard (Ctrl+E) no longer freezes for tens of seconds on a large session store"
+    },
+    {
+     "type": "fixed",
+     "description": "Menus and panels that size to their content no longer measure at the old terminal width after a resize"
+    },
+    {
+     "type": "fixed",
+     "description": "A compaction that returns an empty summary now fails instead of staying on `Compacting conversation...`"
+    },
+    {
+     "type": "fixed",
+     "description": "A workflow that ends during a turn keeps its finished or failed notice after you reopen the session"
+    },
+    {
+     "type": "fixed",
+     "description": "Output of a running command no longer lags behind when `AWS_CONTAINER_CREDENTIALS_FULL_URI` is set"
+    },
+    {
+     "type": "fixed",
+     "description": "`Stop` and `SubagentStop` hooks that print a top-level block decision with `hookSpecificOutput` now block"
+    },
+    {
+     "type": "fixed",
+     "description": "Turning on `/sandbox` mid-session no longer blocks every network host, or every command on Windows"
+    },
+    {
+     "type": "fixed",
+     "description": "The per-turn credits line no longer shows a Unicode bullet in ASCII mode or with icons off"
+    },
+    {
+     "type": "fixed",
+     "description": "Showing a write with a diff of thousands of lines no longer freezes the terminal UI for seconds"
+    },
+    {
+     "type": "security",
+     "description": "[V2] `grep` and `glob` no longer return files inside `deniedPaths` when searching a parent folder, unless all tools are trusted"
+    },
+    {
+     "type": "security",
+     "description": "[V2] A `glob` pattern that starts in another folder is now checked against that folder's permissions instead of `path`"
+    },
+    {
+     "type": "security",
+     "description": "MCP servers sandboxed with `mcpSandboxing` can no longer write to protected `~/.kiro` paths"
+    },
+    {
+     "type": "security",
+     "description": "On Linux, sandboxed commands can no longer use the D-Bus session bus to run outside the sandbox"
+    },
+    {
+     "type": "security",
+     "description": "Organization sandbox settings (required, file mode, network mode) now apply to `/sandbox`"
+    },
+    {
+     "type": "security",
+     "description": "Sandboxed shell commands now obey your file permission rules, such as an `fs_write` deny"
+    },
+    {
+     "type": "security",
+     "description": "An MCP config that fails to parse no longer copies its contents, such as credentials, into logs"
+    }
+   ]
+  }
+ ]
+}

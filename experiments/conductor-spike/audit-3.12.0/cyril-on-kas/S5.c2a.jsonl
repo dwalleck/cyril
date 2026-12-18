@@ -1,0 +1,40 @@
+{"jsonrpc":"2.0","id":"6445ea27-ee20-4483-8926-60d17cf2c128","method":"initialize","params":{"protocolVersion":1,"clientCapabilities":{"fs":{"readTextFile":true,"writeTextFile":true,"_meta":{"kiro":{"readFile":true,"writeFile":true,"stat":true,"readDirectory":true,"delete":true}}},"terminal":true,"_meta":{"kiro":{"settings":{"codeIntelligence":{"enabled":true},"knowledge":{"enabled":true},"thinking":{"enabled":true},"subagentOrchestration":{"enabled":true},"workflows":{"enabled":false},"goal":{"enabled":false}},"openExternalUrl":true,"hooks":{"enabled":true}}}},"clientInfo":{"name":"kiro-cli","title":"Cyril","version":"0.2.0-alpha.1"}}}
+{"jsonrpc":"2.0","id":"b8eb51c6-997b-44d2-9d4c-e56910769dff","method":"session/new","params":{"cwd":"/home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S5-ws","mcpServers":[],"_meta":{"kiro":{"settings":{"codeIntelligence":{"enabled":true},"knowledge":{"enabled":true},"thinking":{"enabled":true},"subagentOrchestration":{"enabled":true},"workflows":{"enabled":false},"goal":{"enabled":false}}}}}}
+{"jsonrpc":"2.0","id":1,"result":{"shellType":"fish"}}
+{"jsonrpc":"2.0","id":0,"result":{"accessToken":"<REDACTED>","expiresAt":"2026-12-18T04:01:40.671189535Z","profileArn":"<ARN-REDACTED>","provider":"Enterprise"}}
+{"jsonrpc":"2.0","id":"6d59e011-7ebf-409e-b4e7-20181779a003","method":"session/prompt","params":{"sessionId":"sess_bba3fdce-0558-4a87-bcca-044ea64c5b78","prompt":[{"type":"text","text":"Run the shell command `git stash list` and reply with only DONE."}]}}
+{"jsonrpc":"2.0","id":2,"result":{"results":[]}}
+{"jsonrpc":"2.0","id":3,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":4,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":5,"result":{"outcome":{"outcome":"selected","optionId":"always-accept"},"_meta":{"kiro":{"consent":{"capability":"shell","scope":"session","resource":"git stash list","workspaceRoot":"/home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S5-ws"}}}}}
+{"jsonrpc":"2.0","id":6,"result":{"terminalId":"term-1"}}
+{"jsonrpc":"2.0","id":7,"result":{"exitCode":0}}
+{"jsonrpc":"2.0","id":8,"result":{"output":"","truncated":false,"exitStatus":{"exitCode":0}}}
+{"jsonrpc":"2.0","id":9,"result":{}}
+{"jsonrpc":"2.0","id":10,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":11,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":"52649e1c-86ab-4332-89ce-ba37141c02e6","method":"session/new","params":{"cwd":"/home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S5-ws","mcpServers":[],"_meta":{"kiro":{"settings":{"codeIntelligence":{"enabled":true},"knowledge":{"enabled":true},"thinking":{"enabled":true},"subagentOrchestration":{"enabled":true},"workflows":{"enabled":false},"goal":{"enabled":false}}}}}}
+{"jsonrpc":"2.0","id":12,"result":{"shellType":"fish"}}
+{"jsonrpc":"2.0","id":"843e8f70-30d6-4c62-80bd-5db10b78e97d","method":"session/prompt","params":{"sessionId":"sess_354b2772-4f19-4291-b5c7-9c9619841167","prompt":[{"type":"text","text":"Run the shell command `git stash list` and reply with only DONE."}]}}
+{"jsonrpc":"2.0","id":13,"result":{"results":[]}}
+{"jsonrpc":"2.0","id":14,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":15,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":16,"result":{"outcome":{"outcome":"selected","optionId":"always-accept"},"_meta":{"kiro":{"consent":{"capability":"shell","scope":"user","resource":"git stash list","workspaceRoot":"/home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S5-ws"}}}}}
+{"jsonrpc":"2.0","id":17,"result":{"terminalId":"term-2"}}
+{"jsonrpc":"2.0","id":18,"result":{"exitCode":0}}
+{"jsonrpc":"2.0","id":19,"result":{"output":"","truncated":false,"exitStatus":{"exitCode":0}}}
+{"jsonrpc":"2.0","id":20,"result":{}}
+{"jsonrpc":"2.0","id":21,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":22,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":"f72ebd82-6ece-466c-8473-762f2ea0d23b","method":"session/new","params":{"cwd":"/home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S5-ws","mcpServers":[],"_meta":{"kiro":{"settings":{"codeIntelligence":{"enabled":true},"knowledge":{"enabled":true},"thinking":{"enabled":true},"subagentOrchestration":{"enabled":true},"workflows":{"enabled":false},"goal":{"enabled":false}}}}}}
+{"jsonrpc":"2.0","id":23,"result":{"shellType":"fish"}}
+{"jsonrpc":"2.0","id":"7fa3c514-0996-445e-9580-b0a68fea1283","method":"session/prompt","params":{"sessionId":"sess_24709b1f-ec1e-4392-8af9-ad7162ff87f8","prompt":[{"type":"text","text":"Run the shell command `git stash list` and reply with only DONE."}]}}
+{"jsonrpc":"2.0","id":24,"result":{"results":[]}}
+{"jsonrpc":"2.0","id":25,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":26,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":27,"result":{"terminalId":"term-3"}}
+{"jsonrpc":"2.0","id":28,"result":{"exitCode":0}}
+{"jsonrpc":"2.0","id":29,"result":{"output":"","truncated":false,"exitStatus":{"exitCode":0}}}
+{"jsonrpc":"2.0","id":30,"result":{}}
+{"jsonrpc":"2.0","id":31,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":32,"result":{"hooks":[]}}

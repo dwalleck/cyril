@@ -1,0 +1,12 @@
+sha256 ba2bab3a1327168f889ea5cb90cfea37d618943c5300051c0529673947f83402
+manifest is for 3.12.1, not 3.7.0: sha recorded, not verified
+BUILD_DATE=2026-11-27T20:11:11.039690+00:00
+BUILD_HASH=39338e968012e421440cb732387b595f74d2bb17
+BUILD_TARGET_TRIPLE=x86_64-unknown-linux-gnu
+BUILD_VERSION=3.7.0
+
+total 212756
+drwxr-xr-x 1 dwalleck dwalleck        16 Nov 27 14:28 .
+drwxr-xr-x 1 dwalleck dwalleck        58 Nov 27 14:28 ..
+-rwxr-xr-x 1 dwalleck dwalleck 217860936 Nov 27 14:28 kiro-cli
+ACQUIRE-OK 3.7.0

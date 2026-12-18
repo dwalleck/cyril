@@ -1,0 +1,137 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-12-09",
+   "version": "3.10.1",
+   "title": "Version 3.10.1",
+   "changes": [
+    {
+     "type": "added",
+     "description": "`/mcp` can add, replace or remove an MCP server's OAuth client secret"
+    },
+    {
+     "type": "added",
+     "description": "`kiro-cli mcp add --oauth-mode client-credentials` for MCP servers that sign in without a browser"
+    },
+    {
+     "type": "added",
+     "description": "In jj repositories, the status line shows the change ID and nearest bookmark"
+    },
+    {
+     "type": "changed",
+     "description": "Thinking and tool calls fold into a row above each answer; `Ctrl+O` shows the latest turn's steps"
+    },
+    {
+     "type": "fixed",
+     "description": "Pressing a `/settings` toggle twice quickly now changes it twice"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli acp` sessions now respect the saved `chat.enableKnowledge` setting"
+    },
+    {
+     "type": "fixed",
+     "description": "cmux, Herdr and other OSC 7501 terminals keep showing Kiro as working while a background job runs"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-12-08",
+   "version": "3.10.0",
+   "title": "Version 3.10.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "`chat.mouseCapture` setting to leave the mouse to your terminal or tmux"
+    },
+    {
+     "type": "added",
+     "description": "Double-click selects a word, path or URL and triple-click a row in fullscreen"
+    },
+    {
+     "type": "changed",
+     "description": "`/fullscreen` notices are shorter and give tmux users selection and scrolling tips"
+    },
+    {
+     "type": "changed",
+     "description": "`!` commands keep their output intact and run in a live terminal card in fullscreen"
+    },
+    {
+     "type": "changed",
+     "description": "Upgraded V2 agents keep V2 file rules; a deny with a variable like `$TMPDIR/**` can turn off the tool"
+    },
+    {
+     "type": "fixed",
+     "description": "Long tables no longer repeat rows while they stream, and a cancelled table is marked incomplete"
+    },
+    {
+     "type": "fixed",
+     "description": "When the sign-in service is down, chat says so instead of asking you to log in again"
+    },
+    {
+     "type": "fixed",
+     "description": "A prompt passed on the command line waits up to 30 seconds for MCP servers to connect"
+    },
+    {
+     "type": "fixed",
+     "description": "The fullscreen `Ctrl+X` tray caps long messages at half the screen"
+    },
+    {
+     "type": "fixed",
+     "description": "Fullscreen scrolling no longer overshoots on fast wheel bursts"
+    },
+    {
+     "type": "fixed",
+     "description": "A message typed during a turn no longer reaches the model when a `UserPromptSubmit` hook refuses it"
+    },
+    {
+     "type": "fixed",
+     "description": "A shell command killed by a signal now shows as failed instead of succeeded"
+    },
+    {
+     "type": "fixed",
+     "description": "`/rewind` can now go back to a prompt that compaction summarized"
+    },
+    {
+     "type": "fixed",
+     "description": "Images are no longer sent to models that only accept text"
+    },
+    {
+     "type": "fixed",
+     "description": "Two installed Kiro CLI versions no longer overwrite each other's runtime files"
+    },
+    {
+     "type": "security",
+     "description": "[V2] `use_aws` rejects `--endpoint-url`, `--ca-bundle` and `--no-verify-ssl`"
+    },
+    {
+     "type": "security",
+     "description": "On Windows, pasting an image runs PowerShell from System32, not one in the current folder"
+    },
+    {
+     "type": "security",
+     "description": "A PowerShell command with a backslash-escaped quote no longer bypasses tool policy"
+    },
+    {
+     "type": "security",
+     "description": "A repository's git config can no longer run programs outside the sandbox during `/review`"
+    },
+    {
+     "type": "security",
+     "description": "A sandboxed MCP server can no longer read a denied file through a wildcard rule and a symlink"
+    },
+    {
+     "type": "security",
+     "description": "Shell commands that run `export` or set a variable on their own are now checked by tool policy"
+    },
+    {
+     "type": "security",
+     "description": "Two MCP servers declared with the same URL no longer share or replace each other's OAuth sign-in"
+    }
+   ]
+  }
+ ]
+}

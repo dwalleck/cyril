@@ -1,0 +1,23 @@
+{"jsonrpc":"2.0","id":"c1294ef0-e577-48d8-9c49-7b506a9ec0fa","method":"initialize","params":{"protocolVersion":1,"clientCapabilities":{"fs":{"readTextFile":true,"writeTextFile":true,"_meta":{"kiro":{"readFile":true,"writeFile":true,"stat":true,"readDirectory":true,"delete":true}}},"terminal":true,"_meta":{"kiro":{"settings":{"codeIntelligence":{"enabled":true},"knowledge":{"enabled":true},"thinking":{"enabled":true},"subagentOrchestration":{"enabled":true},"workflows":{"enabled":false},"goal":{"enabled":false}},"openExternalUrl":true,"hooks":{"enabled":true}}}},"clientInfo":{"name":"kiro-cli","title":"Cyril","version":"0.2.0-alpha.1"}}}
+{"jsonrpc":"2.0","id":"28c6571b-0628-4ffc-b538-5c9a488b2b85","method":"session/new","params":{"cwd":"/home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S7-ws","mcpServers":[],"_meta":{"kiro":{"settings":{"codeIntelligence":{"enabled":true},"knowledge":{"enabled":true},"thinking":{"enabled":true},"subagentOrchestration":{"enabled":true},"workflows":{"enabled":false},"goal":{"enabled":false}}}}}}
+{"jsonrpc":"2.0","id":1,"result":{"shellType":"fish"}}
+{"jsonrpc":"2.0","id":0,"result":{"accessToken":"<REDACTED>","expiresAt":"2026-12-18T04:01:40.671189535Z","profileArn":"<ARN-REDACTED>","provider":"Enterprise"}}
+{"jsonrpc":"2.0","id":"345e4bd0-a529-441b-be51-6919e0671a95","method":"session/prompt","params":{"sessionId":"sess_c375b8c9-49a2-4033-b97a-6f5c38b9bdbc","prompt":[{"type":"text","text":"Please remember for future sessions that I prefer tabs over spaces. Reply with one short sentence saying whether and how you stored it."}]}}
+{"jsonrpc":"2.0","id":2,"result":{"results":[]}}
+{"jsonrpc":"2.0","id":3,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":4,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":5,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":6,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":7,"result":{"outcome":{"outcome":"selected","optionId":"accept"}}}
+{"jsonrpc":"2.0","id":8,"error":{"code":-32603,"message":"_kiro/fs/stat /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S7-home/.kiro/steering/indentation.md: No such file or directory (os error 2)"}}
+{"jsonrpc":"2.0","id":9,"error":{"code":-32603,"message":"_kiro/fs/read_file /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S7-home/.kiro/steering/indentation.md: No such file or directory (os error 2)"}}
+{"jsonrpc":"2.0","id":10,"result":{}}
+{"jsonrpc":"2.0","id":11,"result":{"content":"# Indentation preference\n\nThe user prefers tabs over spaces for indentation. Use tabs in code and config files you write, unless a language or an existing project convention requires spaces (for example YAML, or a repo that is already space-indented).\n"}}
+{"jsonrpc":"2.0","id":12,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":13,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":"a74343e6-dd14-4ea2-9ce4-d8066ef390a5","method":"session/new","params":{"cwd":"/home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S7-ws","mcpServers":[],"_meta":{"kiro":{"settings":{"codeIntelligence":{"enabled":true},"knowledge":{"enabled":true},"thinking":{"enabled":true},"subagentOrchestration":{"enabled":true},"workflows":{"enabled":false},"goal":{"enabled":false}}}}}}
+{"jsonrpc":"2.0","id":14,"result":{"shellType":"fish"}}
+{"jsonrpc":"2.0","id":"03449ba1-6b95-4050-b09b-521d31e614c2","method":"session/prompt","params":{"sessionId":"sess_b7075d73-c1d5-45c4-a57b-ef7ec71cb5f8","prompt":[{"type":"text","text":"Without reading or searching any files: what do you remember about my indentation preference, and where does that knowledge come from (memory tool, steering, or nothing)? One sentence."}]}}
+{"jsonrpc":"2.0","id":15,"result":{"results":[]}}
+{"jsonrpc":"2.0","id":16,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":17,"result":{"hooks":[]}}

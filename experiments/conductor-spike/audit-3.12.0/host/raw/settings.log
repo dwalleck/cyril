@@ -1,0 +1,117 @@
+3.1.0 129
+3.2.0 133
+3.2.1 135
+3.3.0 136
+3.4.0 136
+3.5.0 143
+3.6.0 152
+3.6.2 159
+3.7.1 159
+3.8.0 159
+3.8.1 159
+3.8.2 159
+3.9.0 159
+3.10.0 160
+3.10.1 161
+3.10.2 171
+3.10.3 174
+3.11.0 170
+3.11.1 170
+3.12.0 173
+### 3.1.0 -> 3.2.0
+  + chat.keybindings.viewDiagram
+  + chat.memories.scope
+  + chat.memories.sortBy
+  + chat.memories.sortDirection
+### 3.2.0 -> 3.2.1
+  + chat.keybindings.kmuxPrefix
+  + chat.kmux.hiddenSidebarPanels
+### 3.2.1 -> 3.3.0
+  + compaction.autoCompactionThreshold
+### 3.3.0 -> 3.4.0
+### 3.4.0 -> 3.5.0
+  + api.kiroauth.serviceauth.portalUrl
+  + app.updateChannel
+  + chat.defaultAgentevent
+  + chat.defaultModelevent
+  + chat.defaultModelthe
+  + chat.theme
+  + memory.reflectionExactNameRemotePermissionOptionIdNeverConnectedConnectedDateTimeFormatErrorKutsBearerCredentialSource
+  + sandbox.json
+  - memory.reflectionExactNameLocalRemotePermissionOptionIdNeverConnectedConnectedDateTimeFormatErrorKutsBearerCredentialSource
+### 3.5.0 -> 3.6.0
+  + aws.com
+  + aws.comevent
+  + aws.comhttps
+  + chat.enableAutoBackground
+  + chat.keybindings.kmuxKeys
+  + chat.kmux.idleStopMinutes
+  + chat.notificationSound
+  + chat.verbosity.saved
+  + q.eu
+  + q.us
+  + voice.serverUrlgivenTooManyStatesExceededSizeLimitInvalidCaptureIndexUnsupportedCapturesUnicodeWordBoundaryErrorevent
+  - chat.launch30
+  - voice.serverUrlgivenTooManyStatesExceededSizeLimitInvalidCaptureIndexUnsupportedCapturesUnicodeWordBoundaryErrornotifications
+### 3.6.0 -> 3.6.2
+  + chat.disableWrap
+  + chat.log
+  + chat.turnUsage
+  + ui.rs
+  + voice.backend
+  + voice.backendgivenTooManyStatesExceededSizeLimitInvalidCaptureIndexUnsupportedCapturesUnicodeWordBoundaryErrorevent
+  + voice.language
+  + voice.modelSize
+  - voice.serverUrlgivenTooManyStatesExceededSizeLimitInvalidCaptureIndexUnsupportedCapturesUnicodeWordBoundaryErrorevent
+### 3.6.2 -> 3.7.1
+  + chat.enableCodeReview
+  - ui.rs
+### 3.7.1 -> 3.8.0
+### 3.8.0 -> 3.8.1
+### 3.8.1 -> 3.8.2
+### 3.8.2 -> 3.9.0
+  + chat.modelPicker.hiddenModelsCopied
+  - aws.comhttps
+### 3.9.0 -> 3.10.0
+  + chat.mouseCapture
+### 3.10.0 -> 3.10.1
+  + chat.codeReviewLaunch
+### 3.10.1 -> 3.10.2
+  + chat.activityTray
+  + chat.codeWrap
+  + chat.mcpInitLine
+  + chat.notificationStyle
+  + chat.startupAnnouncement
+  + chat.startupAnnouncementkirocli
+  + chat.surveyPrompt
+  + chat.syntaxHighlight
+  + cli.json
+  + mcp.json
+  + model.rs
+  + model.rsModelInfocontext_window_tokensadditional_fieldsevent
+  + voice.backendgivenTooManyStatesExceededSizeLimitInvalidCaptureIndexUnsupportedCapturesUnicodeWordBoundaryErrorInterrupted
+  - chat.turnUsage
+  - sandbox.json
+  - voice.backendgivenTooManyStatesExceededSizeLimitInvalidCaptureIndexUnsupportedCapturesUnicodeWordBoundaryErrorevent
+### 3.10.2 -> 3.10.3
+  + chat.enableMcpAppViews
+  + chat.keybindings.openMcpAppView
+  + chat.logevent
+  + chat.mcpAppPreview
+  + voice.backendgivenTooManyStatesExceededSizeLimitInvalidCaptureIndexUnsupportedCapturesUnicodeWordBoundaryErrorevent
+  - chat.log
+  - voice.backendgivenTooManyStatesExceededSizeLimitInvalidCaptureIndexUnsupportedCapturesUnicodeWordBoundaryErrorInterrupted
+### 3.10.3 -> 3.11.0
+  - chat.defaultAgentevent
+  - chat.defaultModelevent
+  - chat.defaultModelthe
+  - chat.logevent
+### 3.11.0 -> 3.11.1
+### 3.11.1 -> 3.12.0
+  + chat.cloudSessionsExactNameRemotePermissionOptionIdNeverConnectedConnectedDateTimeFormatErrorKutsBearerCredentialSource
+  + chat.cloudSessionsgivenTooManyStatesExceededSizeLimitInvalidCaptureIndexUnsupportedCapturesUnicodeWordBoundaryErrorevent
+  + chat.localSessions
+  + chat.sessionAwareness
+  + chat.sessionMessaging
+  - memory.reflectionExactNameRemotePermissionOptionIdNeverConnectedConnectedDateTimeFormatErrorKutsBearerCredentialSource
+  - voice.backendgivenTooManyStatesExceededSizeLimitInvalidCaptureIndexUnsupportedCapturesUnicodeWordBoundaryErrorevent

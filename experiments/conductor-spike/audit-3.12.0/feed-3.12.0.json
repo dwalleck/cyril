@@ -1,0 +1,177 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-12-17",
+   "version": "3.12.0",
+   "title": "Version 3.12.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "The welcome screen links to your Kiro Holiday Gift on your account page for a limited time"
+    },
+    {
+     "type": "added",
+     "description": "Clickable links for URLs in code, `!` shell output and tool output, even where they wrap"
+    },
+    {
+     "type": "added",
+     "description": "An MCP skill's other files can be read while the skill is loaded"
+    },
+    {
+     "type": "added",
+     "description": "`SessionStart` and `SessionEnd` hooks can pick main or sub-agent sessions with a `session_type` matcher"
+    },
+    {
+     "type": "added",
+     "description": "`kiro-cli kmux`, a native multi-plexing workspace for running several chat sessions side by side in split panes and tabs"
+    },
+    {
+     "type": "added",
+     "description": "Themes 2.0: `/settings` shows Appearance in place of Display, and `/theme` opens it on the Theme row to switch between the Default and Classic looks, Base16 color palettes and your own theme files"
+    },
+    {
+     "type": "changed",
+     "description": "Terminal window and tab titles now show session info by default (`chat.terminalTitle`)"
+    },
+    {
+     "type": "changed",
+     "description": "Links are clickable in more terminals, including Rex: they are on by default and off only in terminals known to show them wrongly. Set KIRO_NO_HYPERLINKS=1 to turn them off"
+    },
+    {
+     "type": "fixed",
+     "description": "The mouse wheel scrolls the `/review` pane under the pointer, including the file list on the left"
+    },
+    {
+     "type": "fixed",
+     "description": "A `!` shell command now says when the current folder has been deleted"
+    },
+    {
+     "type": "fixed",
+     "description": "Double-clicking a wrapped word in a finished message or `!` shell output copies it whole"
+    },
+    {
+     "type": "fixed",
+     "description": "Custom agent resources written with `$HOME/` or `${HOME}/` load from your home directory"
+    },
+    {
+     "type": "fixed",
+     "description": "On Windows, sandboxed commands with open writes no longer stall on a grant over the home folder"
+    },
+    {
+     "type": "fixed",
+     "description": "Switching to Plan mode no longer shows a welcome line that promises to write code"
+    },
+    {
+     "type": "fixed",
+     "description": "V3 chat no longer stops on \"Session lock acquisition is already in progress\" when the home folder is on NFS"
+    },
+    {
+     "type": "fixed",
+     "description": "Exiting Kiro restores the terminal tab title it had before, in terminals with a title stack"
+    },
+    {
+     "type": "fixed",
+     "description": "The terminal tab title clears while Kiro is suspended or an external editor runs, and shows the session name again when Kiro takes the terminal back"
+    },
+    {
+     "type": "fixed",
+     "description": "On case-folding Linux mounts, writes to case variants of `.kiro` folders get the same approval rules"
+    },
+    {
+     "type": "fixed",
+     "description": "Microsoft Entra ID MCP sign-ins no longer force a consent screen every time"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP sign-in works for servers behind a multi-tenant authority such as Microsoft Entra ID"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP sign-in asks for the `oauthScopes` set in `mcp.json`"
+    },
+    {
+     "type": "fixed",
+     "description": "An MCP server whose refresh token is refused asks you to sign in again"
+    },
+    {
+     "type": "fixed",
+     "description": "Registry MCP servers start at their package's own version, not the server version"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP tool calls honor the server's `requestTimeout` and fail after a long silence instead of hanging"
+    },
+    {
+     "type": "fixed",
+     "description": "An MCP tool whose input schema has a root `anyOf`, `oneOf` or `allOf` no longer fails every turn"
+    },
+    {
+     "type": "fixed",
+     "description": "A second MCP sign-in request joins the one waiting for consent and reopens its page"
+    },
+    {
+     "type": "fixed",
+     "description": "TAB after `/mcp` now shows its `list` sub-command, as it does for `/agent`"
+    },
+    {
+     "type": "fixed",
+     "description": "Forms and links from a Power's MCP server reach you during a tool call instead of being cancelled"
+    },
+    {
+     "type": "fixed",
+     "description": "`/spec` task runs no longer mark a parent task done while a required sub-task is open"
+    },
+    {
+     "type": "security",
+     "description": "On Windows, the notification sound and the background thread-count check now run PowerShell from System32, not a `powershell.exe` in the current folder"
+    },
+    {
+     "type": "security",
+     "description": "An `@file:` reference or attached file is no longer sent when its path goes through a symlink inside the workspace, when the file itself is a symlink, or when it is swapped for a symlink before submit; reference the real path instead"
+    },
+    {
+     "type": "security",
+     "description": "User-level MCP servers no longer start in a workspace you have not trusted"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-12-16",
+   "version": "3.11.1",
+   "title": "Version 3.11.1",
+   "changes": [
+    {
+     "type": "added",
+     "description": "MCP App views for tools that ship one, opened in your browser with `Alt+O`"
+    },
+    {
+     "type": "fixed",
+     "description": "On macOS and Linux, servers left running by finished unsandboxed commands survive session end"
+    },
+    {
+     "type": "fixed",
+     "description": "Many sessions on one machine no longer fail with \"database is locked\""
+    },
+    {
+     "type": "fixed",
+     "description": "On Linux, idle and resumed sessions no longer read every process and thread on the host"
+    },
+    {
+     "type": "fixed",
+     "description": "[V2] A throttled model request is retried with backoff instead of ending the turn"
+    },
+    {
+     "type": "removed",
+     "description": "Fast mouse wheel spins in iTerm2 no longer scroll the full-screen chat further"
+    },
+    {
+     "type": "security",
+     "description": "`kiro-cli diagnostic` and `kiro-cli issue` no longer expose API keys or credential-bearing URLs"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-12-16",
+   "version": "3.11.1",
+   "title": "Version 3.11.1",
+   "changes": [
+    {
+     "type": "added",
+     "description": "MCP App views for tools that ship one, opened in your browser with `Alt+O`"
+    },
+    {
+     "type": "fixed",
+     "description": "On macOS and Linux, servers left running by finished unsandboxed commands survive session end"
+    },
+    {
+     "type": "fixed",
+     "description": "Many sessions on one machine no longer fail with \"database is locked\""
+    },
+    {
+     "type": "fixed",
+     "description": "On Linux, idle and resumed sessions no longer read every process and thread on the host"
+    },
+    {
+     "type": "fixed",
+     "description": "[V2] A throttled model request is retried with backoff instead of ending the turn"
+    },
+    {
+     "type": "removed",
+     "description": "Fast mouse wheel spins in iTerm2 no longer scroll the full-screen chat further"
+    },
+    {
+     "type": "security",
+     "description": "`kiro-cli diagnostic` and `kiro-cli issue` no longer expose API keys or credential-bearing URLs"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-12-15",
+   "version": "3.11.0",
+   "title": "Version 3.11.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Device code sign-in through an organization's identity provider (Microsoft Entra ID, Okta)"
+    },
+    {
+     "type": "added",
+     "description": "`--workspace-trust=untrusted` runs headless chat with no workspace config and no hooks at all"
+    },
+    {
+     "type": "added",
+     "description": "Untrusted headless runs and `kiro-cli acp` launches name on stderr the folder config they skipped"
+    },
+    {
+     "type": "added",
+     "description": "Untrusted runs warn when one of your own MCP servers' command is `npx` or another package runner"
+    },
+    {
+     "type": "changed",
+     "description": "`kiro-cli acp` with `--workspace-trust=untrusted` refuses a request that opens a cloud session"
+    },
+    {
+     "type": "changed",
+     "description": "Error when `kiro-cli` is replaced mid-session now names the missing binary and says to restart"
+    },
+    {
+     "type": "changed",
+     "description": "Fast mouse-wheel scrolling in iTerm2 now scrolls the full-screen chat further, like Ghostty"
+    },
+    {
+     "type": "fixed",
+     "description": "`/paste` reads images on WSL2 and other Linux clipboards that offer only BMP"
+    },
+    {
+     "type": "fixed",
+     "description": "Leaving a full-screen view such as the workflow monitor no longer flashes the old screen"
+    },
+    {
+     "type": "fixed",
+     "description": "On Windows, `!` commands run by cmd in a network-share folder now run in that folder instead of C:\\Windows"
+    },
+    {
+     "type": "fixed",
+     "description": "Earlier turns no longer disappear from the transcript after 20 short exchanges"
+    },
+    {
+     "type": "fixed",
+     "description": "Typing in the TUI over ssh inside tmux no longer repaints the whole pane on every key"
+    },
+    {
+     "type": "fixed",
+     "description": "Exiting no longer hangs on a slow DNS lookup for telemetry, which also stalled `--resume` startup"
+    },
+    {
+     "type": "fixed",
+     "description": "Closing a panel such as `/usage` with Esc no longer reopens it when its reply arrives"
+    },
+    {
+     "type": "security",
+     "description": "`kiro-cli acp` runs shell commands in the sandbox that `sandbox.json` turns on"
+    }
+   ]
+  }
+ ]
+}

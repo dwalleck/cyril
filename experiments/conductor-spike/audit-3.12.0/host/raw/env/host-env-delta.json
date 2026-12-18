@@ -1,0 +1,2276 @@
+[
+ {
+  "from": "3.1.0",
+  "to": "3.2.0",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "KIRO_CLI_IS_CHILD_PROCESS",
+      "substring_in_old": 1
+     }
+    ],
+    "removed": [
+     {
+      "tok": "CLOUD_CONFIG_ENDPOINT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_FEATURE_CLOUD_CONFIG_ENABLED",
+      "substring_in_new": 0
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.2.0",
+  "to": "3.2.1",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "AWS_EXECUTION_ENVWAYLAND_DISPLAYSSH_CLIENTSSH_CONNECTIONSSH_TTY",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "AWS_ROLE_SESSION_NAME",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "AWS_WEB_IDENTITY_TOKEN_FILE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_MAINTENANCE",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_COMPOSITE_ROLE",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_COMPOSITE_STORAGE_ROOT",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVEKAS",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_SESSION_IDSHELLDISPLAYZDOTDIR",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TEST_COMPOSITE_ENTRY",
+      "substring_in_old": 0
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AWS_EXECUTION_ENVSSH_CLIENTSSH_CONNECTIONSSH_TTY",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SESSION_IDSHELLZDOTDIR",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATH",
+      "substring_in_new": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.2.1",
+  "to": "3.3.0",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "KIRO_FORCE_INTERACTIVETUI",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_HEADLESS_JOB_TIMEOUT_SECS",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATH",
+      "substring_in_old": 1
+     }
+    ],
+    "removed": [
+     {
+      "tok": "KIRO_FORCE_INTERACTIVEKAS",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_REMOTE_SESSIONS_ENDPOINTCLOUD_CONFIG_ENDPOINT",
+      "substring_in_new": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.3.0",
+  "to": "3.4.0",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "AWS_MAX_ATTEMPTS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_KMUX_LAUNCH",
+      "substring_in_old": 0
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AMAZON_Q_CHAT_SHELLEDITORVISUAL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "ASBX_KIRO_MANDATORY_MCPS",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "ASBX_KIRO_TERMINAL_BANNER",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "AWS_MAX_ATTEMPTSA",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "AWS_REGIONCODESPACESCI",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KAS_BUNDLE_PATH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_BUNDLE_METADATA_PATH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CHAT_CLI_BIN_IDENTITY",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CI",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CODESPACES",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_MAINTENANCE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_ROLE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_STORAGE_ROOT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CONTENT_COLLECTION_ENABLED",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_DEFAULT_SETTINGS_SKIP_OWNER_CHECK",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_DESKTOP_RELEASE_URL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_DISABLE_TELEMETRY",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TOOLKIT_TELEMETRY",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TRUECOLOR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_ELEVATED_PRIVILEGES",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_FAKE_IS_REMOTE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_FEED_URL",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_HEADLESS_JOB_TIMEOUT_SECS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_HEADLESS_WORKFLOW_TIMEOUT_SECS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_LOG_STDOUT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_MIDWAY_EXPIRY",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_NO_AUTO_UPDATE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_NO_REMOTE_CHANGELOG",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_PARENT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_REQUIRE_MCP_STARTUP_TIMEOUT_SECS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_ROLLOUT_FORCE_INTERNAL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SESSION_IDSHELLDISPLAYZDOTDIR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SET_PARENT",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_SET_PARENT_CHECK",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SHELL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SHOW_CONTINUATION_IDS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SKIP_BINARY_PINNING",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_CLIENT_ID",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_EXPLICIT_HISTOGRAMS",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_IS_ENTERPRISE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTEL",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTLP_ENDPOINT",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TERM",
+      "substring_in_new": 3
+     },
+     {
+      "tok": "KIRO_TEST_COMPOSITE_ENTRY",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_HOMEBREW_PREFIX",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_MOCK_KAS_SESSIONS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_SYSTEM_ROOT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TUI_FORCE_COLOR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_FILE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_TOKEN",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_USING_ZSH_AUTOSUGGESTIONS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_VOICE_SUPPORTED",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_ZDOTDIRPROCESS_LAUNCHED_BY_QPROCESS_LAUNCHED_BY_KIRO",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_BUNDLE_METADATA_PATH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_CLI_CLIENT_APPLICATION",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_CLI_IS_INTEG_TEST",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_CODESPACES",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_DEBUG_SHELL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_DESKTOP_RELEASE_URL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_DISABLE_TELEMETRY",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_DISABLE_TRUECOLOR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_LOG_LEVEL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_LOG_STDOUT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_MOCK_CHAT_RESPONSE",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_SET_PARENT",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_SET_PARENT_CHECK",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_SHELL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_SHOW_CONTINUATION_IDS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_TELEMETRY_CLIENT_ID",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_TERM",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_USING_ZSH_AUTOSUGGESTIONS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_ZDOTDIR",
+      "substring_in_new": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.4.0",
+  "to": "3.5.0",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "AMAZON_Q_CHAT_SHELLEDITORVISUAL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "ASBX_KIRO_MANDATORY_MCPS",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "ASBX_KIRO_TERMINAL_BANNER",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "AWS_MAX_ATTEMPTSA",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "AWS_REGIONCODESPACESCI",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KAS_BUNDLE_PATH",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_BUNDLE_METADATA_PATH",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_CHAT_CLI_BIN_IDENTITY",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_CI",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_CODESPACES",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_MAINTENANCE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_ROLE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_STORAGE_ROOT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_CONTENT_COLLECTION_ENABLED",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_DEFAULT_SETTINGS_SKIP_OWNER_CHECK",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_DESKTOP_RELEASE_URL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_DISABLE_TELEMETRY",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TOOLKIT_TELEMETRY",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TRUECOLOR",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_ELEVATED_PRIVILEGES",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_FAKE_IS_REMOTE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_FEED_URL",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_HEADLESS_JOB_TIMEOUT_SECS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_HEADLESS_WORKFLOW_TIMEOUT_SECS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_LOG_STDOUT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_MIDWAY_EXPIRY",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_NO_AUTO_UPDATE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_NO_REMOTE_CHANGELOG",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_PARENT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_REQUIRE_MCP_STARTUP_TIMEOUT_SECS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_ROLLOUT_FORCE_INTERNAL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SESSION_IDSHELLDISPLAYZDOTDIR",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SET_PARENT",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_SET_PARENT_CHECK",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SHELL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SHOW_CONTINUATION_IDS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SKIP_BINARY_PINNING",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_CLIENT_ID",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_EXPLICIT_HISTOGRAMS",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_IS_ENTERPRISE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_IS_INTERNAL_AMAZONY",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTEL",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTLP_ENDPOINT",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TERM",
+      "substring_in_old": 3
+     },
+     {
+      "tok": "KIRO_TEST_COMPOSITE_ENTRY",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_HOMEBREW_PREFIX",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_MOCK_KAS_SESSIONS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_SYSTEM_ROOT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_THEME",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_THEME_VARIANT",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TUI_FORCE_COLOR",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_FILE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_TOKEN",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_UPDATE_CHANNEL_ROOT_URL",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_USING_ZSH_AUTOSUGGESTIONS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_VOICE_SUPPORTED",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_ZDOTDIRPROCESS_LAUNCHED_BY_QPROCESS_LAUNCHED_BY_KIRO",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_BUNDLE_METADATA_PATH",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_CLI_CLIENT_APPLICATION",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_CLI_IS_INTEG_TEST",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_CODESPACES",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_DEBUG_SHELL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_DESKTOP_RELEASE_URL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_DISABLE_TELEMETRY",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_DISABLE_TRUECOLOR",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_LOG_LEVEL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_LOG_STDOUT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_MOCK_CHAT_RESPONSE",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_SET_PARENT",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_SET_PARENT_CHECK",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_SHELL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_SHOW_CONTINUATION_IDS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_TELEMETRY_CLIENT_ID",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_TERM",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_USING_ZSH_AUTOSUGGESTIONS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_ZDOTDIR",
+      "substring_in_old": 1
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AWS_MAX_ATTEMPTS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_MODE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_MODI",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_TELEMETRY_IS_INTERNAL_AMAZONC",
+      "substring_in_new": 0
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.5.0",
+  "to": "3.6.0",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "KIRO_CLI_V2_BLOCKED",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_KMUX_LAUNCHKIRO",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TELEMETRY_IS_INTERNAL_AMAZONC",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TEST_CLI_V2_DISABLED",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TEST_MODE",
+      "substring_in_old": 3
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AMAZON_Q_CHAT_SHELLEDITORVISUAL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "ASBX_KIRO_MANDATORY_MCPS",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "ASBX_KIRO_TERMINAL_BANNER",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "AWS_REGIONCODESPACESCI",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KAS_BUNDLE_PATH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_AGENT_ENGINE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_BUNDLE_METADATA_PATH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CHAT_CLI_BIN_IDENTITY",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CI",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CODESPACES",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_MAINTENANCE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_ROLE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_STORAGE_ROOT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CONTENT_COLLECTION_ENABLED",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_DEFAULT_SETTINGS_SKIP_OWNER_CHECK",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TELEMETRY",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TOOLKIT_TELEMETRY",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TRUECOLOR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_ELEVATED_PRIVILEGES",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_FAKE_IS_REMOTE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_FEED_URL",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_HEADLESS_JOB_TIMEOUT_SECS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_HEADLESS_WORKFLOW_TIMEOUT_SECS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_KMUX_LAUNCH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_LAUNCH_3_0",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_LOG_STDOUT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_MIDWAY_EXPIRY",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_NO_AUTO_UPDATE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_NO_REMOTE_CHANGELOG",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_PARENT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_REQUIRE_MCP_STARTUP_TIMEOUT_SECS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_ROLLOUT_FORCE_INTERNAL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SESSION_IDSHELLDISPLAYZDOTDIR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SET_PARENT",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_SET_PARENT_CHECK",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SHELL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SHOW_CONTINUATION_IDS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SKIP_BINARY_PINNING",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SUBAGENT_STALL_TIMEOUT_MS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_CLIENT_ID",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_EXPLICIT_HISTOGRAMS",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_IS_ENTERPRISE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_IS_INTERNAL_AMAZONY",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTEL",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTLP_ENDPOINT",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TERM",
+      "substring_in_new": 3
+     },
+     {
+      "tok": "KIRO_TEST_COMPOSITE_ENTRY",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_HOMEBREW_PREFIX",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_MOCK_KAS_SESSIONS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_SYSTEM_ROOT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TUI_FORCE_COLOR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_FILE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_TOKEN",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_UPDATE_CHANNEL_ROOT_URL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_USING_ZSH_AUTOSUGGESTIONS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_VOICE_SUPPORTED",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_ZDOTDIRPROCESS_LAUNCHED_BY_QPROCESS_LAUNCHED_BY_KIRO",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "OTEL_METRIC_EXPORT_INTERVALCOMPACTION_REQUIRED_FOR_MODEL_HANDOFFMAX_TOKENSMODEL_CONTEXT_WINDOW_EXCEEDEDPAUSE_TURNUNKNOWNBIOCYBERFRONTIER_LLMREASONING_EXTRACTION",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "Q_BUNDLE_METADATA_PATH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_CLI_CLIENT_APPLICATION",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_CLI_IS_INTEG_TEST",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_CODESPACES",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_DEBUG_SHELL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_DISABLE_TELEMETRY",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_DISABLE_TRUECOLOR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_LOG_LEVEL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_LOG_STDOUT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_MOCK_CHAT_RESPONSE",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_SET_PARENT",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_SET_PARENT_CHECK",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_SHELL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_SHOW_CONTINUATION_IDS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_TELEMETRY_CLIENT_ID",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_TERM",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_USING_ZSH_AUTOSUGGESTIONS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_ZDOTDIR",
+      "substring_in_new": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.6.0",
+  "to": "3.6.2",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "AWS_MAX_ATTEMPTS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_ASCII_MODE",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_DISABLE_WRAP",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_FEATURE_CODE_REVIEW_ENABLED",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVEKAS",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_KMUX_LAUNCH",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SCREEN_READER",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_VOICE_ROLLOUT_ENABLED",
+      "substring_in_old": 0
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AWS_MAX_ATTEMPTSA",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVETUI",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_KMUX_LAUNCHKIRO",
+      "substring_in_new": 0
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.6.2",
+  "to": "3.7.1",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "AWS_MAX_ATTEMPTSA",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVETUI",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_SIGNIN_METHOD_NOTICEB",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATH",
+      "substring_in_old": 1
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AWS_MAX_ATTEMPTS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_FEATURE_CODE_REVIEW_ENABLED",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVEKAS",
+      "substring_in_new": 0
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.7.1",
+  "to": "3.8.0",
+  "roles": {
+   "host": {
+    "added": [],
+    "removed": []
+   }
+  }
+ },
+ {
+  "from": "3.8.0",
+  "to": "3.8.1",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "KIRO_FORCE_INTERACTIVEKAS",
+      "substring_in_old": 0
+     }
+    ],
+    "removed": [
+     {
+      "tok": "KIRO_FORCE_INTERACTIVETUI",
+      "substring_in_new": 0
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.8.1",
+  "to": "3.8.2",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "AWS_MAX_ATTEMPTS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATHACP",
+      "substring_in_old": 0
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AWS_MAX_ATTEMPTSA",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "AWS_ROLE_SESSION_NAME",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "AWS_WEB_IDENTITY_TOKEN_FILE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATH",
+      "substring_in_new": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.8.2",
+  "to": "3.9.0",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "AWS_MAX_ATTEMPTSY",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "AWS_ROLE_SESSION_NAME",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "AWS_WEB_IDENTITY_TOKEN_FILE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVETUI",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_VERSION_OVE",
+      "substring_in_old": 2
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AWS_MAX_ATTEMPTS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVEKAS",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_TEST_MODE3",
+      "substring_in_new": 0
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.9.0",
+  "to": "3.10.0",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "AWS_MAX_ATTEMPTSA",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVEKAS",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATH",
+      "substring_in_old": 1
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AWS_MAX_ATTEMPTSY",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVETUI",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATHACP",
+      "substring_in_new": 0
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.10.0",
+  "to": "3.10.1",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "AMAZON_Q_CHAT_SHELLEDITORVISUAL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "ASBX_KIRO_MANDATORY_MCPS",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "ASBX_KIRO_TERMINAL_BANNER",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "AWS_REGIONCODESPACESCI",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KAS_BUNDLE_PATH",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_BUNDLE_METADATA_PATH",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_CHAT_CLI_BIN_IDENTITY",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_CI",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_CODESPACES",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_LAUNCHER_PARENT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_MAINTENANCE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_ROLE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_STORAGE_ROOT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_CONTENT_COLLECTION_ENABLED",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_DAEMON_DIR",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_DAEMON_IDLE_SECS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_DEFAULT_SETTINGS_SKIP_OWNER_CHECK",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TELEMETRY",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TOOLKIT_TELEMETRY",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TRUECOLOR",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_ELEVATED_PRIVILEGES",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_FAKE_IS_REMOTE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_FEED_URL",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_HEADLESS_JOB_TIMEOUT_SECS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_HEADLESS_WORKFLOW_TIMEOUT_SECS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_LOG_STDOUT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_MIDWAY_EXPIRY",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_NO_AUTO_UPDATE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_NO_REMOTE_CHANGELOG",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_PARENT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_REMOTE_SESSIONS_ENDPOINTCLOUD_CONFIG_ENDPOINT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_REQUIRE_MCP_STARTUP_TIMEOUT_SECS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_ROLLOUT_FORCE_INTERNAL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SESSION_IDSHELLDISPLAYZDOTDIR",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SET_PARENT",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_SET_PARENT_CHECK",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SHELL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SHOW_CONTINUATION_IDS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_SKIP_BINARY_PINNING",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_CLIENT_ID",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_EXPLICIT_HISTOGRAMS",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_IS_ENTERPRISE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTEL",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTLP_ENDPOINT",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TERM",
+      "substring_in_old": 3
+     },
+     {
+      "tok": "KIRO_TEST_COMPOSITE_ENTRY",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_HOMEBREW_PREFIX",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATHACP",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TEST_MOCK_KAS_SESSIONS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_SYSTEM_ROOT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TUI_FORCE_COLOR",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_FILE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_TOKEN",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_UPDATE_CHANNEL_ROOT_URL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_USING_ZSH_AUTOSUGGESTIONS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_VOICE_SUPPORTED",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_ZDOTDIRPROCESS_LAUNCHED_BY_QPROCESS_LAUNCHED_BY_KIRO",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "NODE_CHANNEL_FD",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "NODE_CHANNEL_SERIALIZATION_MODE",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "Q_BUNDLE_METADATA_PATH",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_CLI_CLIENT_APPLICATION",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_CLI_IS_INTEG_TEST",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_CODESPACES",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_DEBUG_SHELL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_DISABLE_TELEMETRY",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_DISABLE_TRUECOLOR",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_LOG_LEVEL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_LOG_STDOUT",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_MOCK_CHAT_RESPONSE",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_SET_PARENT",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_SET_PARENT_CHECK",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_SHELL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_SHOW_CONTINUATION_IDS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_TELEMETRY_CLIENT_ID",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_TERM",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_USING_ZSH_AUTOSUGGESTIONS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_ZDOTDIR",
+      "substring_in_old": 1
+     }
+    ],
+    "removed": [
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATH",
+      "substring_in_new": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.10.1",
+  "to": "3.10.2",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "KIRO_DAEMON_KAS_HOST_CONTROL",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVETUI",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "XDG_SESSION_TYPEV",
+      "substring_in_old": 0
+     }
+    ],
+    "removed": [
+     {
+      "tok": "KIRO_FORCE_INTERACTIVEKAS",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATHACP",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "NODE_CHANNEL_SERIALIZATION_MODE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "XDG_SESSION_TYPE",
+      "substring_in_new": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.10.2",
+  "to": "3.10.3",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "KIRO_FORCE_INTERACTIVEKAS",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATH",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "NODE_EXTRA_CA_CERTSSSL_CERT_FILESSL_CERT_DIR",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "XDG_SESSION_TYPE",
+      "substring_in_old": 1
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AMAZON_Q_CHAT_SHELLEDITORVISUAL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "ASBX_KIRO_MANDATORY_MCPS",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "ASBX_KIRO_TERMINAL_BANNER",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "AWS_REGIONCODESPACESCI",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KAS_BUNDLE_PATH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_BUNDLE_METADATA_PATH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CHAT_CLI_BIN_IDENTITY",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CI",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CODESPACES",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_LAUNCHER_PARENT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_MAINTENANCE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_ROLE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_COMPOSITE_STORAGE_ROOT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_CONTENT_COLLECTION_ENABLED",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_DAEMON_DIR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_DAEMON_IDLE_SECS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_DAEMON_KAS_HOST_CONTROL",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_DEFAULT_SETTINGS_SKIP_OWNER_CHECK",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TELEMETRY",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TOOLKIT_TELEMETRY",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TRUECOLOR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_ELEVATED_PRIVILEGES",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_FAKE_IS_REMOTE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_FEED_URL",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVETUI",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_HEADLESS_JOB_TIMEOUT_SECS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_HEADLESS_WORKFLOW_TIMEOUT_SECS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_LOG_STDOUT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_MIDWAY_EXPIRY",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_NO_AUTO_UPDATE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_NO_REMOTE_CHANGELOG",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_PARENT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_REMOTE_SESSIONS_ENDPOINTCLOUD_CONFIG_ENDPOINT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_REQUIRE_MCP_STARTUP_TIMEOUT_SECS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_ROLLOUT_FORCE_INTERNAL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SESSION_IDSHELLDISPLAYZDOTDIR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SET_PARENT",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_SET_PARENT_CHECK",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SHELL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SHOW_CONTINUATION_IDS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_SKIP_BINARY_PINNING",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_CLIENT_ID",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_EXPLICIT_HISTOGRAMS",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_IS_ENTERPRISE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTEL",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTLP_ENDPOINT",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "KIRO_TERM",
+      "substring_in_new": 3
+     },
+     {
+      "tok": "KIRO_TEST_COMPOSITE_ENTRY",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_HOMEBREW_PREFIX",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_MOCK_KAS_SESSIONS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TEST_SYSTEM_ROOT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TUI_FORCE_COLOR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_FILE",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_TOKEN",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_UPDATE_CHANNEL_ROOT_URL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_USING_ZSH_AUTOSUGGESTIONS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_VOICE_SUPPORTED",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "KIRO_ZDOTDIRPROCESS_LAUNCHED_BY_QPROCESS_LAUNCHED_BY_KIRO",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "NODE_CHANNEL_FD",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "Q_BUNDLE_METADATA_PATH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_CLI_CLIENT_APPLICATION",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_CLI_IS_INTEG_TEST",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_CODESPACES",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_DEBUG_SHELL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_DISABLE_TELEMETRY",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_DISABLE_TRUECOLOR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_LOG_LEVEL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_LOG_STDOUT",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_MOCK_CHAT_RESPONSE",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_SET_PARENT",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_SET_PARENT_CHECK",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_SHELL",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_SHOW_CONTINUATION_IDS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_TELEMETRY_CLIENT_ID",
+      "substring_in_new": 2
+     },
+     {
+      "tok": "Q_TERM",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_USING_ZSH_AUTOSUGGESTIONS",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "Q_ZDOTDIR",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "XDG_SESSION_TYPEV",
+      "substring_in_new": 0
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.10.3",
+  "to": "3.11.0",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "ASBX_KIRO_MANDATORY_MCPS",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "BUN_BE_BL1",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "BUN_INSPL1",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "BUN_OPTIL1",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_API_KEYY",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_DEBUG_SHELL",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_DEFAULT_SETTINGS_SKIP_OWNER_CHECK",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TELEMETRY",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_DISABLE_TOOLKIT_TELEMETRY",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_MODE",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_PROGRAM_RESUME_PID",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TELEMETRY_CLIENT_ID",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_EXPLICIT_HISTOGRAMS",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTEL",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TELEMETRY_OTLP_ENDPOINT",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_TEST_DROP_FIRST_END_TURN",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_FAIL_FIRST_PROMPT_DISPATCH",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_HOLD_AFTER_ANSWER",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATHACP",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_TEST_LIVE_API",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TEST_POLICY_HOMEOSC7577_TOKEN",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TUII",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "Q_CLI_CLIENT_APPLICATION",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_DISABLE_TELEMETRY",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_MOCK_CHAT_RESPONSE",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "Q_TELEMETRY_CLIENT_ID",
+      "substring_in_old": 2
+     }
+    ],
+    "removed": [
+     {
+      "tok": "KIRO_API_KEYU",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_DEBUG_SHELLC",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_FORCE_INTERACTIVEKAS",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATH",
+      "substring_in_new": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.11.0",
+  "to": "3.11.1",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "KIRO_APIH3",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_DESKTOP_REL",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_FEEH3",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_KMUX_LAUNCH3",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "KIRO_REMOTE_SESS",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TUI_READY_T",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "KIRO_TUI_STARTED",
+      "substring_in_old": 2
+     },
+     {
+      "tok": "KIRO_UPDATE_CHAN",
+      "substring_in_old": 1
+     },
+     {
+      "tok": "Q_DESKTOP_RELEASCHANNEL_ROOT_URL",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "XDG_CURRENT_DESKCLOUD_CONFIG_END",
+      "substring_in_old": 0
+     },
+     {
+      "tok": "XDG_SESSION_TYPEKTOP_RELEASE_URL",
+      "substring_in_old": 0
+     }
+    ],
+    "removed": [
+     {
+      "tok": "KIRO_KMUX_LAUNCH",
+      "substring_in_new": 1
+     },
+     {
+      "tok": "XDG_CURRENT_DESKT",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "XDG_SESSION_TYPE",
+      "substring_in_new": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "from": "3.11.1",
+  "to": "3.12.0",
+  "roles": {
+   "host": {
+    "added": [
+     {
+      "tok": "AWS_MAX_ATTEMPTSR",
+      "substring_in_old": 0
+     }
+    ],
+    "removed": [
+     {
+      "tok": "AWS_MAX_ATTEMPTSA",
+      "substring_in_new": 0
+     },
+     {
+      "tok": "KIRO_TEST_KAS_TURN_LOG_PATHACP",
+      "substring_in_new": 0
+     }
+    ]
+   }
+  }
+ }
+]

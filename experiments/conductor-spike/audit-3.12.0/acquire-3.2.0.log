@@ -1,0 +1,13 @@
+downloading https://desktop-release.q.us-east-1.amazonaws.com/3.2.0/kirocli-x86_64-linux.tar.zst
+sha256 6d39132055f228132452e1fb37af49c16075e18c1c7af9bb8dd80cad9fc5d601
+manifest is for 3.12.0, not 3.2.0: sha recorded, not verified
+BUILD_DATE=2026-11-10T18:30:41.955715+00:00
+BUILD_HASH=67c60bd946a161a0e0c0a52bb09a3c3a63af3b1b
+BUILD_TARGET_TRIPLE=x86_64-unknown-linux-gnu
+BUILD_VERSION=3.2.0
+
+total 215336
+drwxr-xr-x 1 dwalleck dwalleck        16 Nov 10 12:55 .
+drwxr-xr-x 1 dwalleck dwalleck        58 Nov 10 12:55 ..
+-rwxr-xr-x 1 dwalleck dwalleck 220500008 Nov 10 12:54 kiro-cli
+ACQUIRE-OK 3.2.0

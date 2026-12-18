@@ -1,0 +1,61 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-12-03",
+   "version": "3.8.2",
+   "title": "Version 3.8.2",
+   "changes": [
+    {
+     "type": "fixed",
+     "description": "Bug fixes and stability improvements"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-12-01",
+   "version": "3.8.1",
+   "title": "Version 3.8.1",
+   "changes": [
+    {
+     "type": "added",
+     "description": "`/review` asks Kiro to review your branch before you open a pull request; turn it on with Kiro Review (Preview) under Features in `/settings`"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli acp` now applies the compaction and tool search settings saved in `cli.json`"
+    },
+    {
+     "type": "fixed",
+     "description": "Non-interactive runs wait up to `mcp.noInteractiveTimeout` for MCP servers before the first turn"
+    },
+    {
+     "type": "fixed",
+     "description": "Typing inside tmux no longer lags over SSH from tmux repainting the whole screen on every key"
+    },
+    {
+     "type": "fixed",
+     "description": "Typing no longer lags while a long reply or a long code block streams"
+    },
+    {
+     "type": "fixed",
+     "description": "`/sessions` search lists cloud sessions whose title matches, even when many local sessions match"
+    },
+    {
+     "type": "fixed",
+     "description": "The drag-copy notice says where the copy went, or how to fix a failed copy in tmux or Terminal.app"
+    },
+    {
+     "type": "fixed",
+     "description": "Copying inside tmux now reaches the terminal clipboard whatever the tmux `set-clipboard` setting"
+    },
+    {
+     "type": "security",
+     "description": "[V2] Read-only AWS calls ask for approval when their arguments could redirect them or write a file"
+    }
+   ]
+  }
+ ]
+}

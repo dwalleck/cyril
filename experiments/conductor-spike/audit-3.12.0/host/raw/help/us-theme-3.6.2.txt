@@ -1,0 +1,13 @@
+Read or change the theme in use and its colours, printing JSON
+
+Usage: kiro-cli _ theme [OPTIONS] <COMMAND>
+
+Commands:
+  get        Print the theme in use, its colours and every theme with the colours it can use
+  set        Select a theme and optionally its colours: <theme>, <theme>:<colors> or plain words
+  set-color  Change one colour token of the user theme in use
+  help       Print this message or the help of the given subcommand(s)
+
+Options:
+  -v, --verbose...  Increase logging verbosity
+  -h, --help        Print help

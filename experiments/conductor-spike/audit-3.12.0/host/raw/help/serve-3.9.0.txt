@@ -1,0 +1,1 @@
+`kiro-cli serve` has been removed. Run `kiro-cli acp` to drive the agent from another program over stdio.

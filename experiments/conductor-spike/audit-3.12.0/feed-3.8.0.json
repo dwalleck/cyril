@@ -1,0 +1,65 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-11-30",
+   "version": "3.8.0",
+   "title": "Version 3.8.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "`/memories` can sync memories across your signed-in devices and offers three memory choices"
+    },
+    {
+     "type": "added",
+     "description": "`/memories` imports and exports memories and shows how often Kiro used each one"
+    },
+    {
+     "type": "fixed",
+     "description": "A question or MCP input request that arrives while a session loads is no longer dismissed"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-11-27",
+   "version": "3.7.1",
+   "title": "Version 3.7.1",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Skills now load from `skills` in the shared `.agents` folder, at home and in each workspace"
+    },
+    {
+     "type": "fixed",
+     "description": "`/theme` now shows in autocomplete"
+    },
+    {
+     "type": "fixed",
+     "description": "`/theme auto`, `/theme dark` and `/theme light` now apply that theme directly"
+    },
+    {
+     "type": "fixed",
+     "description": "Panels opened in a new cloud session no longer select a row above the one clicked in fullscreen"
+    },
+    {
+     "type": "fixed",
+     "description": "Clicks after leaving fullscreen, clearing the screen, or resuming with `fg` land on the row clicked"
+    },
+    {
+     "type": "fixed",
+     "description": "An MCP server's sign-in is no longer revoked after another session refreshed its token"
+    },
+    {
+     "type": "fixed",
+     "description": "Skills whose front matter values are invalid YAML, such as `argument-hint: [pr] [base]`, now load"
+    },
+    {
+     "type": "security",
+     "description": "In an untrusted workspace, writes to the `skills` folder in `.agents` now ask for approval"
+    }
+   ]
+  }
+ ]
+}

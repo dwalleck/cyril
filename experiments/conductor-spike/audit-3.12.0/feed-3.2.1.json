@@ -1,0 +1,181 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-11-11",
+   "version": "3.2.1",
+   "title": "Version 3.2.1",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Output details in `/settings` with collapsed, lean, default, and full presets and subagent sections"
+    },
+    {
+     "type": "changed",
+     "description": "File-write approvals show the complete diff instead of a capped preview"
+    },
+    {
+     "type": "changed",
+     "description": "Finished searches in scrollback keep their result count but no longer list the first file names"
+    },
+    {
+     "type": "changed",
+     "description": "`read` tool calls show the file lines they returned under the call"
+    },
+    {
+     "type": "changed",
+     "description": "Shell, search, and generic tool output now hangs off the tool call's corner"
+    },
+    {
+     "type": "changed",
+     "description": "Show thinking moved from `/settings` Display to Output details"
+    },
+    {
+     "type": "changed",
+     "description": "Two or more consecutive finished tool calls fold into one summary row, expandable with Ctrl+O"
+    },
+    {
+     "type": "changed",
+     "description": "Workspace trust and trust-all startup screens show the same full-size ghost as the chat home"
+    },
+    {
+     "type": "fixed",
+     "description": "`/model fallback` settings work with the current agent"
+    },
+    {
+     "type": "fixed",
+     "description": "`/tools` lists only the tools your MCP servers provide"
+    },
+    {
+     "type": "fixed",
+     "description": "A logged-out `kiro-cli chat` with no terminal prints the login hint instead of starting a sign-in"
+    },
+    {
+     "type": "fixed",
+     "description": "A rejected workflow plan stays visible in the main chat"
+    },
+    {
+     "type": "fixed",
+     "description": "Agent no longer pauses for seconds when a permissions file changes in a long-running session"
+    },
+    {
+     "type": "fixed",
+     "description": "Asking for a spec task by its number now finds the right task"
+    },
+    {
+     "type": "fixed",
+     "description": "Config files on Windows network drives keep live-reloading"
+    },
+    {
+     "type": "fixed",
+     "description": "Disabled workflow commands say how to re-enable them"
+    },
+    {
+     "type": "fixed",
+     "description": "File search keeps its results when ripgrep reports a partial error"
+    },
+    {
+     "type": "fixed",
+     "description": "First launch of a new version no longer leaves a stray \"Preparing V3...\" line above the welcome"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli login` at a terminal on a Linux host with no graphical session uses the device flow"
+    },
+    {
+     "type": "fixed",
+     "description": "Login with `--license pro`, `--identity-provider` and `--region` no longer fails with \"No region was given\""
+    },
+    {
+     "type": "fixed",
+     "description": "Permission approval cards keep their full details when a session is reloaded"
+    },
+    {
+     "type": "fixed",
+     "description": "Skills loaded in a session stay available after the conversation is summarized"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-11-10",
+   "version": "3.2.0",
+   "title": "Version 3.2.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Choose to run one more iteration or finish a workflow loop that ran out of iterations"
+    },
+    {
+     "type": "added",
+     "description": "`Ctrl+]` or `/diagram` opens a Mermaid diagram too wide for the terminal in a full-screen viewer"
+    },
+    {
+     "type": "added",
+     "description": "Sign-in to MCP servers that accept only client metadata documents, such as Tableau's hosted MCP"
+    },
+    {
+     "type": "changed",
+     "description": "Autonomous mode tells you that workflows don't run there instead of passing the request on"
+    },
+    {
+     "type": "changed",
+     "description": "File search no longer lists files reachable only through a symlink into an ignored folder"
+    },
+    {
+     "type": "fixed",
+     "description": "`--agent-engine` help and engine settings descriptions now name v3 as the default instead of v2"
+    },
+    {
+     "type": "fixed",
+     "description": "After you stop a turn with a custom agent, the agent no longer carries on the stopped task"
+    },
+    {
+     "type": "fixed",
+     "description": "Bundled workflow steps fall back to another model when their pinned model is not offered"
+    },
+    {
+     "type": "fixed",
+     "description": "`Ctrl+Y` and `/copy` on Windows fall back to `clip.exe` when PowerShell fails or times out"
+    },
+    {
+     "type": "fixed",
+     "description": "Drag-selection copy on Windows and Linux tries the next clipboard tool when one fails"
+    },
+    {
+     "type": "fixed",
+     "description": "Expanded `/context` scrolls with the arrow keys in fullscreen when its file list outgrows the screen"
+    },
+    {
+     "type": "fixed",
+     "description": "File search no longer slows down in workspaces with a broken symlink or a symlink loop"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli acp` now warns when it ignores an unrecognized `acp.agentEngine` setting"
+    },
+    {
+     "type": "fixed",
+     "description": "Large tool outputs stay readable to the agent after `/rewind` or `/tangent`"
+    },
+    {
+     "type": "fixed",
+     "description": "Running all spec tasks no longer marks a task done when its sub-agent hit the turn limit"
+    },
+    {
+     "type": "fixed",
+     "description": "[V2] Subagents no longer keep calling the summary tool after delivering their result"
+    },
+    {
+     "type": "security",
+     "description": "Spec review screen no longer prints escape sequences from spec files"
+    },
+    {
+     "type": "security",
+     "description": "[V2] Shell commands prefixed with `XDG_CONFIG_HOME` or `HOME` now ask for approval"
+    }
+   ]
+  }
+ ]
+}

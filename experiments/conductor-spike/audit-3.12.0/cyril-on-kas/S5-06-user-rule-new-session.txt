@@ -1,0 +1,26 @@
+sess_24709b1f-ec1e-4392-8af9-ad7162ff87f8 · vibe · auto
+Connecting to agent...
+Session created: sess_bba3fdce-0558-4a87-bcca-044ea64c5b78
+You:
+  Run the shell command `git stash list` and reply with only DONE.
+✓ List git stashes
+Kiro:
+DONE
+Session created: sess_354b2772-4f19-4291-b5c7-9c9619841167
+You:
+  Run the shell command `git stash list` and reply with only DONE.
+✓ List git stashes
+Kiro:
+DONE
+Session created: sess_24709b1f-ec1e-4392-8af9-ad7162ff87f8
+You:
+  Run the shell command `git stash list` and reply with only DONE.
+✓ List git stashes
+Kiro:
+DONE
+┌ > ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│█                                                                                                                                                             │
+│                                                                                                                                                              │
+│                                                                                                                                                              │
+└──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+Context: 1% · Context Files 0%  Session Files 0%  Tools 1%  Prompts 0%  Responses 0%

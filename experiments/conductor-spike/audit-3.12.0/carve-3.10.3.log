@@ -1,0 +1,11 @@
+/home/dwalleck/.local/share/kiro-research/binaries/3.10.3/extracted/kirocli/bin/kiro-cli: 216815176 bytes, 154 magic candidates
+@   6244712 csize=23796612 dsize= 205957120 tar
+  extracted KAS tar -> /home/dwalleck/.local/share/kiro-research/kas-carves/3.10.3
+@  30043001 csize=40919707 dsize= 107394952 elf
+  wrote ELF frame -> /home/dwalleck/.local/share/kiro-research/binaries/3.10.3/elf/elf-2-f05d28a3.bin
+@  70962772 csize=1828946 dsize=   7115088 tui
+  wrote TUI bundle -> /home/dwalleck/.local/share/kiro-research/tui-bundles/kiro-tui-3.10.3.js
+@  72791846 csize=32070008 dsize= 124902584 elf
+  wrote ELF frame -> /home/dwalleck/.local/share/kiro-research/binaries/3.10.3/elf/elf-4-94efd062.bin
+@ 104864663 csize=8387453 dsize=  19564864 unknown
+top-level frames: 5  nested: 137  -> experiments/conductor-spike/audit-3.12.0/frames-3.10.3.json

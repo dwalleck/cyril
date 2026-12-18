@@ -1,0 +1,193 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-12-15",
+   "version": "3.11.0",
+   "title": "Version 3.11.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Device code sign-in through an organization's identity provider (Microsoft Entra ID, Okta)"
+    },
+    {
+     "type": "added",
+     "description": "`--workspace-trust=untrusted` runs headless chat with no workspace config and no hooks at all"
+    },
+    {
+     "type": "added",
+     "description": "Untrusted headless runs and `kiro-cli acp` launches name on stderr the folder config they skipped"
+    },
+    {
+     "type": "added",
+     "description": "Untrusted runs warn when one of your own MCP servers' command is `npx` or another package runner"
+    },
+    {
+     "type": "changed",
+     "description": "`kiro-cli acp` with `--workspace-trust=untrusted` refuses a request that opens a cloud session"
+    },
+    {
+     "type": "changed",
+     "description": "Error when `kiro-cli` is replaced mid-session now names the missing binary and says to restart"
+    },
+    {
+     "type": "changed",
+     "description": "Fast mouse-wheel scrolling in iTerm2 now scrolls the full-screen chat further, like Ghostty"
+    },
+    {
+     "type": "fixed",
+     "description": "`/paste` reads images on WSL2 and other Linux clipboards that offer only BMP"
+    },
+    {
+     "type": "fixed",
+     "description": "Leaving a full-screen view such as the workflow monitor no longer flashes the old screen"
+    },
+    {
+     "type": "fixed",
+     "description": "On Windows, `!` commands run by cmd in a network-share folder now run in that folder instead of C:\\Windows"
+    },
+    {
+     "type": "fixed",
+     "description": "Earlier turns no longer disappear from the transcript after 20 short exchanges"
+    },
+    {
+     "type": "fixed",
+     "description": "Typing in the TUI over ssh inside tmux no longer repaints the whole pane on every key"
+    },
+    {
+     "type": "fixed",
+     "description": "Exiting no longer hangs on a slow DNS lookup for telemetry, which also stalled `--resume` startup"
+    },
+    {
+     "type": "fixed",
+     "description": "Closing a panel such as `/usage` with Esc no longer reopens it when its reply arrives"
+    },
+    {
+     "type": "security",
+     "description": "`kiro-cli acp` runs shell commands in the sandbox that `sandbox.json` turns on"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-12-14",
+   "version": "3.10.3",
+   "title": "Version 3.10.3",
+   "changes": [
+    {
+     "type": "added",
+     "description": "`postToolUse` hooks can report findings to the model after a tool call succeeds"
+    },
+    {
+     "type": "added",
+     "description": "A warning above the prompt and in `/context show` when always-on steering is too large"
+    },
+    {
+     "type": "changed",
+     "description": "Consecutive subagent calls from the model now run in parallel"
+    },
+    {
+     "type": "changed",
+     "description": "Agent `file://` resources can fill half the context window instead of a fixed 100K characters"
+    },
+    {
+     "type": "changed",
+     "description": "The usage line after each turn is shorter, with plain figures and their units"
+    },
+    {
+     "type": "changed",
+     "description": "Amazon Q Developer Pro users who reach the monthly limit are pointed to a Kiro subscription"
+    },
+    {
+     "type": "fixed",
+     "description": "After a cancelled turn, the model sees the partial reply and continues instead of starting over"
+    },
+    {
+     "type": "fixed",
+     "description": "Stopping a turn cancels the MCP tool call the server is still running"
+    },
+    {
+     "type": "fixed",
+     "description": "`/clear` no longer leaves earlier prompts on screen"
+    },
+    {
+     "type": "fixed",
+     "description": "`/hooks` table no longer runs past the edge of a narrow terminal"
+    },
+    {
+     "type": "fixed",
+     "description": "Global hooks fire once, not twice, when `$HOME` is reached through a symlink"
+    },
+    {
+     "type": "fixed",
+     "description": "A permission rule with a long `exclude` list no longer denies every tool call"
+    },
+    {
+     "type": "fixed",
+     "description": "A sandbox deny or ask rule on a wildcard name like `.env.*` no longer hides the whole workspace"
+    },
+    {
+     "type": "fixed",
+     "description": "The agent upgrade warning no longer lists kept file rules as missing"
+    },
+    {
+     "type": "fixed",
+     "description": "Shell commands the agent aims at another folder no longer run in the workspace root by mistake"
+    },
+    {
+     "type": "fixed",
+     "description": "`grep_search` keeps its matches when a context line is very long"
+    },
+    {
+     "type": "fixed",
+     "description": "API key sessions use the fallback models the key owner chose"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli login` shows the real error when no Kiro endpoint is reachable, not a no-access message"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli acp` answers `initialize` correctly and keeps image data that comes with a `uri`"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP servers signed by an internal CA in the Linux system store connect on older distros like RHEL 8"
+    },
+    {
+     "type": "fixed",
+     "description": "Kiro exits cleanly, with no Application Error, when another program takes over the terminal"
+    },
+    {
+     "type": "fixed",
+     "description": "Kiro CLI no longer hangs when `cli.json` is a FIFO or a device link"
+    },
+    {
+     "type": "fixed",
+     "description": "Windows background auto-update installs after exit, even when the terminal window closes"
+    },
+    {
+     "type": "fixed",
+     "description": "Windows auto-update survives scheduled-task shutdown when the task lets child processes outlive it"
+    },
+    {
+     "type": "fixed",
+     "description": "[V2] A failed or empty slash prompt no longer blocks later prompts until restart"
+    },
+    {
+     "type": "security",
+     "description": "A recursive delete of a drive root or the home folder is refused under every permission setting"
+    },
+    {
+     "type": "security",
+     "description": "The sandbox keeps commands away from login tokens, other sessions' files and, on WSL2, the host"
+    },
+    {
+     "type": "security",
+     "description": "The `knowledge` tool checks read permission before it indexes a path"
+    }
+   ]
+  }
+ ]
+}

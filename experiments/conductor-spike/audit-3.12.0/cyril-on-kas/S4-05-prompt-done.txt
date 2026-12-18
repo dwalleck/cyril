@@ -1,0 +1,18 @@
+sess_d0395633-a70c-4320-8c45-5c391f77a4e5 · vibe · auto
+Connecting to agent...
+Session created: sess_d0395633-a70c-4320-8c45-5c391f77a4e5
+You:
+  /probe-skill hello
+✓ Loaded skill: probe-skill
+Kiro:
+SKILLRAN hello
+You:
+  /probe-prompt world
+Kiro:
+PROMPTRAN world
+┌ > ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│█                                                                                                                                                             │
+│                                                                                                                                                              │
+│                                                                                                                                                              │
+└──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+Context: 1% · Context Files 0%  Session Files 0%  Tools 1%  Prompts 0%  Responses 0%

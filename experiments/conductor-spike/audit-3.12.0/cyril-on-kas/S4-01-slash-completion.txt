@@ -1,0 +1,19 @@
+sess_d0395633-a70c-4320-8c45-5c391f77a4e5 · vibe · auto
+Connecting to agent...
+Session created: sess_d0395633-a70c-4320-8c45-5c391f77a4e5
+┌ > ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│/█                                                                                                                                                            │
+│                                                                                                                                                              │
+│                                                                                                                                                              │
+└──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+▸ /answer  Answer a workflow step that is waiting for you: /answer [@<step>] <your answer>
+  /clear  Clear the chat
+  /effort  Pick the effort level for the current model
+  /general-task-execution  General-purpose sub-agent with access to all tools for executing arbitrary tasks
+  /help  Show available commands
+  /helper  helper: reads files and answers in one word
+  /kill  Terminate a subagent: /kill <name>
+  /load  Load a session by ID
+  /mcp  Inspect MCP servers, reconnect/authenticate, or preview advertised data
+  /memory  Show memory status, lessons, or captured source turns
+Context: 1% · Context Files 0%  Session Files 0%  Tools 0%  Prompts 0%  Responses 0%

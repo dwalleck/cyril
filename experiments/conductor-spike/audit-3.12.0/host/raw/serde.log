@@ -1,0 +1,481 @@
+3.1.0 492 shapes 145 tagged enums
+3.2.0 492 shapes 144 tagged enums
+3.2.1 501 shapes 146 tagged enums
+3.3.0 503 shapes 145 tagged enums
+3.4.0 508 shapes 147 tagged enums
+3.5.0 510 shapes 148 tagged enums
+3.6.0 472 shapes 134 tagged enums
+3.6.2 472 shapes 134 tagged enums
+3.7.1 473 shapes 134 tagged enums
+3.8.0 473 shapes 134 tagged enums
+3.8.1 472 shapes 134 tagged enums
+3.8.2 475 shapes 134 tagged enums
+3.9.0 479 shapes 134 tagged enums
+3.10.0 477 shapes 134 tagged enums
+3.10.1 479 shapes 134 tagged enums
+3.10.2 479 shapes 134 tagged enums
+3.10.3 480 shapes 134 tagged enums
+3.11.0 479 shapes 134 tagged enums
+3.11.1 485 shapes 134 tagged enums
+3.12.0 485 shapes 134 tagged enums
+### 3.1.0 -> 3.2.0
+  + struct variant SessionTool::ManageGroup [4]
+  + struct variant SessionTool::RegisterPendingStages [2]
+  + struct variant TestCommand::SetModelListFailure [1]
+  + struct variant TestCommand::SetStoredFallbackWriteFailure [1]
+  + struct variant TodoList::Remove [3]
+  + struct variant UserMessageContent::CancelledToolUses [2]
+  - struct PromptInfo [4]
+  - struct variant ConverseStreamErrorKind::Unknown [2]
+  - struct variant SessionTool::GetSessionStatus [2]
+  - struct variant TestCommand::GetCapturedRequests [1]
+  - struct variant TestCommand::PushSendMessageResponse [2]
+  - struct variant UserMessageContent::Prompt [1]
+  +tag internally tagged enum SessionToolSummary
+  -tag internally tagged enum SessionTool
+  -tag untagged enum ResourceContentssampling
+### 3.2.0 -> 3.2.1
+  + struct ElicitationSchemaWire [6]
+  + struct GetSkillResult [5]
+  + struct Launch [11]
+  + struct ListSkillsResult [6]
+  + struct OwnershipRecord [10]
+  + struct ProcessEvidence [3]
+  + struct PromptInfo [4]
+  + struct Register [7]
+  + struct Skill [4]
+  + struct SkillResource [3]
+  + struct variant ClientFrame::Force [1]
+  + struct variant ClientFrame::Input [2]
+  + struct variant ClientFrame::Interrupt [1]
+  + struct variant ClientFrame::Release [1]
+  + struct variant ClientFrame::Resize [3]
+  + struct variant SessionTool::GetSessionStatus [2]
+  + struct variant TestCommand::GetCapturedRequests [1]
+  + struct variant UserMessageContent::Prompt [1]
+  - struct ElicitationSchema [5]
+  - struct JsonRpcError [3]
+  - struct JsonRpcResponse [3]
+  - struct variant SessionTool::ManageGroup [4]
+  - struct variant SessionTool::SpawnSession [7]
+  - struct variant TestCommand::SetModelListFailure [1]
+  - struct variant TodoList::Create [2]
+  - struct variant UserMessageContent::ToolUseResults [1]
+  - struct variant WireHookAction::Command [1]
+  ~ struct SandboxFileConfig [3] -> [4]
+  +tag adjacently tagged enum UseSubagentUseSubagentListAgentsInvokeSubagentsbootIdstartIdentitystruct
+  +tag internally tagged enum ClientFrameWORKSPACE
+  +tag internally tagged enum ComplexResourceComplexweb
+  +tag internally tagged enum FsReadOperationfrom
+  +tag untagged enum InputRequestToolAnnotationsSkillSkillResource
+  +tag untagged enum InputRequestToolAnnotationsSkillSkillResourceGetSkillResultPromptMessagePromptArgumentTextContentAudioContentContentBlockResourceLinkImageContentinternally
+  +tag untagged enum InputRequestToolAnnotationsSkillSkillResourceGetSkillResultPromptMessagePromptArgumentToolUseContentToolResultContentdata
+  +tag untagged enum PrimitiveSchemaDefinitionSingleMultiLegacyunrecognized
+  +tag untagged enum PrimitiveSchemaDefinitionTitledMultiSelectEnumSchemaUntitledMultiSelectEnumSchemaunrecognized
+  +tag untagged enum ResourceContentssampling
+  +tag untagged enum ServerNotificationListResourcesResultCallToolRequestParamsCompleteRequestParamsrefDiscoverRequestParamsGetSkillRequestParamsSetLevelRequestParamsGetPromptRequestParamsPaginatedRequestParamsSubscribeRequestParamsInitializeRequestParamsdata
+  +tag untagged enum ServerNotificationstopReasonListResourcesResultCallToolRequestParamsCompleteRequestParamsrefDiscoverRequestParamsGetSkillRequestParamsSetLevelRequestParamsGetPromptRequestParamsPaginatedRequestParamsSubscribeRequestParamsInitializeRequestParamsdata
+  +tag untagged enum ServerRequestRequestNoParamNotificationProgressNotificationParamdata
+  +tag untagged enum WireA
+  +tag untagged enum WireDHEECDHEInvalidYamlEmptyFileMissingMandatoryKeyRegexCompileErrorBadFileRefMainMissingmetricsserviceMetadataEventMetadataUsageSendApprovalResultArgsToolExecutionStartHookExecutionStartCachedHookRunFileLineTrackerStdioMaxAttemptsMustNotBeZeroFailedToParseMaxAttemptsSectionInnerEndpointAuthSchemeuser
+  +tag untagged enum Wireexpect
+  -tag adjacently tagged enum UseSubagentUseSubagentListAgentsInvokeSubagentsstruct
+  -tag internally tagged enum ComplexResourceSkillComplexweb
+  -tag internally tagged enum FsReadOperationReading
+  -tag untagged enum EnumSchemaTitledItemsNumberSchemaStringSchemaBooleanSchemaIntegerSchemaUntitledItemsElicitationSchemadata
+  -tag untagged enum InputRequestToolAnnotations
+  -tag untagged enum InputRequestToolAnnotationsPromptMessagePromptArgumentTextContentAudioContentContentBlockResourceLinkImageContentinternally
+  -tag untagged enum InputRequestToolAnnotationsPromptMessagePromptArgumentToolUseContentToolResultContentdata
+  -tag untagged enum JsonRpcMessageErrorCodeErrorDataModelHintref
+  -tag untagged enum JsonRpcMessageSubscriptionsAcknowledgedNotificationParamsErrorDataReferenceref
+  -tag untagged enum PrimitiveSchemaDefinitionSingleMultiLegacyLoggingMessageNotificationParamSubscriptionsAcknowledgedNotificationParamsdata
+  -tag untagged enum PrimitiveSchemaDefinitionTitledMultiSelectEnumSchemaUntitledMultiSelectEnumSchemaLoggingMessageNotificationParamdata
+  -tag untagged enum ServerNotificationListResourcesResultCallToolRequestParamsCompleteRequestParamsrefDiscoverRequestParamsSetLevelRequestParamsGetPromptRequestParamsPaginatedRequestParamsSubscribeRequestParamsInitializeRequestParamsdata
+  -tag untagged enum ServerNotificationstopReasonListResourcesResultCallToolRequestParamsCompleteRequestParamsrefDiscoverRequestParamsSetLevelRequestParamsGetPromptRequestParamsPaginatedRequestParamscursorSubscribeRequestParamsInitializeRequestParamsdata
+  -tag untagged enum ServerRequestcursorRequestNoParamNotificationProgressNotificationParamdata
+### 3.2.1 -> 3.3.0
+  + struct CloseSessionResponse [1]
+  + struct variant CanonicalToolName::Mcp [2]
+  + struct variant ClientFrame::Terminate [1]
+  + struct variant ConverseStreamErrorKind::Unknown [2]
+  + struct variant SessionTool::ManageGroup [4]
+  + struct variant SessionTool::SpawnSession [7]
+  + struct variant TestCommand::SetModelListFailure [1]
+  + struct variant TodoList::Create [2]
+  - struct variant ClientFrame::Force [1]
+  - struct variant ClientFrame::Resize [3]
+  - struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  - struct variant TestCommand::GetCapturedRequests [1]
+  - struct variant TestCommand::PushStoredFallbackRow [2]
+  - struct variant TodoList::Remove [3]
+  +tag internally tagged enum ComplexResourceV2
+  -tag internally tagged enum ComplexResourceThis
+  -tag untagged enum ResourceContentselicitation
+### 3.3.0 -> 3.4.0
+  + struct CompactionStatusNotification [3]
+  + struct variant ClientFrame::Force [1]
+  + struct variant ClientFrame::Inspect [1]
+  + struct variant ClientFrame::Resize [3]
+  + struct variant CompactionStatus::Failed [1]
+  + struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  + struct variant KmuxLaunch::ResumeId [1]
+  + struct variant TestCommand::GetCapturedRequests [1]
+  + struct variant TestCommand::PushSendMessageResponse [2]
+  + struct variant TodoList::Remove [3]
+  + struct variant UserMessageContent::ToolUseResults [1]
+  - struct variant CanonicalToolName::Mcp [2]
+  - struct variant ClientFrame::Release [1]
+  - struct variant ClientFrame::Terminate [1]
+  - struct variant TestCommand::SetModelListFailure [1]
+  - struct variant TodoList::Complete [4]
+  - struct variant UserMessageContent::CancelledToolUses [2]
+  +tag adjacently tagged enum UseSubagentUseSubagentListAgentsInvokeSubagentsbootIdstartIdentitystartedstruct
+  +tag internally tagged enum CompactionStatusStartedsessionIdFailed
+  +tag internally tagged enum FsReadOperationReading
+  +tag internally tagged enum KmuxLaunchKIRO
+  -tag adjacently tagged enum UseSubagentUseSubagentListAgentsInvokeSubagentsbootIdstartIdentitystruct
+  -tag internally tagged enum FsReadOperationfrom
+### 3.4.0 -> 3.5.0
+  + struct ModeChangedNotification [4]
+  + struct variant CanonicalToolName::Mcp [2]
+  + struct variant ClientFrame::Release [1]
+  + struct variant ClientFrame::Terminate [1]
+  + struct variant TestCommand::PushStoredFallbackRow [2]
+  + struct variant TestCommand::SetModelListFailure [1]
+  + struct variant TodoList::Complete [4]
+  + struct variant WireHookAction::Command [1]
+  - struct variant ClientFrame::Inspect [1]
+  - struct variant ClientFrame::Interrupt [1]
+  - struct variant ConverseStreamErrorKind::Unknown [2]
+  - struct variant TestCommand::GetCapturedRequests [1]
+  - struct variant TestCommand::SetStoredFallbackWriteFailure [1]
+  - struct variant TodoList::Remove [3]
+  ~ struct OAuthConfig [5] -> [6]
+  +tag internally tagged enum FsReadOperationfrom
+  +tag untagged enum ResourceContentsroots
+  +tag untagged enum WireDHEECDHEInvalidYamlEmptyFileMissingMandatoryKeyRegexCompileErrorBadFileRefMainMissingmetricsserviceMetadataEventMetadataUsageSendApprovalResultArgsToolExecutionStartHookExecutionStartCachedHookRunFileLineTrackerStdioExtResponseMaxAttemptsMustNotBeZeroFailedToParseMaxAttemptsSectionInnerEndpointAuthSchemeuser
+  -tag internally tagged enum FsReadOperationReading
+  -tag untagged enum WireDHEECDHEInvalidYamlEmptyFileMissingMandatoryKeyRegexCompileErrorBadFileRefMainMissingmetricsserviceMetadataEventMetadataUsageSendApprovalResultArgsToolExecutionStartHookExecutionStartCachedHookRunFileLineTrackerStdioMaxAttemptsMustNotBeZeroFailedToParseMaxAttemptsSectionInnerEndpointAuthSchemeuser
+### 3.5.0 -> 3.6.0
+  + struct HelloClient [2]
+  + struct HelloParams [1]
+  + struct LockRecord [14]
+  + struct ProcessIdentity [1]
+  + struct PromptArgumentInfo [3]
+  + struct ProtocolRange [2]
+  + struct Schema [1]
+  + struct StatusResult [7]
+  + struct WirePack [3]
+  + struct WireSkill [4]
+  + struct variant ClientFrame::Interrupt [1]
+  + struct variant TestCommand::GetCapturedRequests [1]
+  + struct variant TestCommand::SetStoredFallbackWriteFailure [1]
+  + struct variant UserMessageContent::CancelledToolUses [2]
+  - struct CachedRegistry [3]
+  - struct Context [7]
+  - struct ContextManager [4]
+  - struct ConversationCheckpoint [5]
+  - struct Delegate [3]
+  - struct ElicitationFormCapabilities [1]
+  - struct EnvState [3]
+  - struct ExecuteCommand [3]
+  - struct FileLineTracker [6]
+  - struct FsDirectory [5]
+  - struct FsImage [1]
+  - struct FsLine [3]
+  - struct FsSearch [3]
+  - struct GhIssue [4]
+  - struct InvokeSubagent [5]
+  - struct KnowledgeAdd [2]
+  - struct KnowledgeCancel [1]
+  - struct KnowledgeClear [1]
+  - struct KnowledgeSearch [7]
+  - struct MatchPattern [6]
+  - struct RawIncomingMessage [5]
+  - struct ReasoningContentForHistory [5]
+  - struct RequestMetadata [20]
+  - struct ScopeSelector [2]
+  - struct ScopeStack [2]
+  - struct Session [3]
+  - struct SessionResponse [6]
+  - struct SettingInfo [4]
+  - struct StyleModifier [3]
+  - struct SubagentExecutionSummary [3]
+  - struct SwitchResponse [3]
+  - struct Theme [4]
+  - struct ThemeSettings [30]
+  - struct Thinking [1]
+  - struct TodoListState [6]
+  - struct ToolInputSchema [1]
+  - struct ToolSpecification [3]
+  - struct UserEnvContext [1]
+  - struct variant ClientFrame::Release [1]
+  - struct variant ContextReference::ByScope [3]
+  - struct variant ContextReference::File [3]
+  - struct variant FsWrite::Append [3]
+  - struct variant FsWrite::Create [4]
+  - struct variant FsWrite::Insert [4]
+  - struct variant FsWrite::StrReplace [4]
+  - struct variant TestCommand::PushSendMessageResponse [2]
+  - struct variant TestCommand::SetModelListFailure [1]
+  - struct variant TodoList::Add [4]
+  - struct variant TodoList::Complete [4]
+  - struct variant TodoList::Create [2]
+  - struct variant TodoList::Load [1]
+  - struct variant UserMessageContent::Prompt [1]
+  ~ struct AssistantToolUse [5] -> [3]
+  ~ struct AvailableCommand [3, 4] -> [4]
+  ~ struct ConversationState [21] -> [4]
+  ~ struct FsRead [1, 2] -> [1]
+  ~ struct HistoryEntry [3] -> [2]
+  ~ struct Task [3, 5] -> [5]
+  ~ struct ThinkingBlock [5] -> [4]
+  ~ struct ToolSpec [3, 4] -> [3]
+  ~ struct UserMessage [5] -> [4]
+  ~ struct UserTurnMetadata [3, 20] -> [20]
+  ~ struct variant AssistantMessage::Response [3] -> [2]
+  ~ struct variant AssistantMessage::ToolUse [4] -> [3]
+  +tag internally tagged enum CompactionStatusStartedsessionIdsummaryFailed
+  +tag internally tagged enum ComplexResourcechat
+  +tag internally tagged enum WireHookActionThe
+  +tag untagged enum AvailableCommandInputCreateTerminalResponseFileSystemCapabilitiesTerminalOutputResponseoutputtruncatedexitStatusReleaseTerminalResponseRequestPermissionOutcomeoutcomeRequestPermissionResponseSelectedPermissionOutcomeAnnotationsTextContentAudioContentContentBlockAudioResourceLinkImageContentinternally
+  +tag untagged enum McpServerMcpServerHttpMcpServerSseAuthEnvVarlabelsecretAuthMethodEnvVarenv
+  +tag untagged enum MonikerServerCapabilitiesassertion
+  +tag untagged enum ParamsRequestjsonrpcversionmethodparamsresultInvalid
+  +tag untagged enum RequestId2
+  +tag untagged enum SessionConfigOptionCategorySessionAdditionalDirectoriesCapabilitiesUsageUpdateContentChunkSessionUpdateAgentMessageChunkAgentThoughtChunkAvailableCommandsUpdateCurrentModeUpdateConfigOptionUpdateSessionInfoUpdateinternally
+  -tag adjacently tagged enum UseSubagentUseSubagentListAgentsInvokeSubagentsbootIdstartIdentitystartedstruct
+  -tag internally tagged enum Codesymbolspaces
+  -tag internally tagged enum CompactionStatusStartedsessionIdFailed
+  -tag internally tagged enum ComplexResourceV2
+  -tag internally tagged enum FsReadOperationfrom
+  -tag internally tagged enum FsWriteevent
+  -tag internally tagged enum TodoListTime
+  -tag untagged enum AgentConfigHookTriggerInputSchemaGlobSettingsGrepSettingsToolsSettingsFsReadSettingsUseAwsSettingsinternally
+  -tag untagged enum AvailableCommandInputCreateTerminalResponseFileSystemCapabilitiesTerminalOutputResponseexitStatusReleaseTerminalResponseRequestPermissionOutcomeoutcomeRequestPermissionResponseSelectedPermissionOutcomeAnnotationsTextContentAudioContentContentBlockAudioResourceLinkImageContentinternally
+  -tag untagged enum HookConfigdata
+  -tag untagged enum InputRequestToolAnnotationsSkillSkillResourceGetSkillResultPromptMessagePromptArgumentToolUseContentToolResultContentdata
+  -tag untagged enum McpServerMcpServerHttpMcpServerSseAuthEnvVarsecretAuthMethodEnvVarenv
+  -tag untagged enum MonikerServerCapabilitiesFailed
+  -tag untagged enum MonikerServerCapabilitiesLazy
+  -tag untagged enum ParamsjsonrpcversionmethodparamsInvalid
+  -tag untagged enum RequestIdMcpServerdata
+  -tag untagged enum ResourceContentssampling
+  -tag untagged enum SamplingContentProgressNotificationParamReadResourceRequestParamsResourceTemplateReferenceSubscriptionsListenResultCancelledNotificationParamCreateMessageRequestParamsSamplingMessageContentBlockToolResultListResourceTemplatesResultinternally
+  -tag untagged enum ServerNotificationListResourcesResultCallToolRequestParamsCompleteRequestParamsrefDiscoverRequestParamsGetSkillRequestParamsSetLevelRequestParamsGetPromptRequestParamsPaginatedRequestParamsSubscribeRequestParamsInitializeRequestParamsdata
+  -tag untagged enum ServerRequestCompleteResultCompletionInfoDiscoverResultListRootsResultPromptReferenceSamplingMessageGetPromptResultListToolsResultCompletionContextListPromptsResultSubscriptionFilterReadResourceResultdata
+  -tag untagged enum SessionConfigOptionCategorySessionAdditionalDirectoriesCapabilitiesUsageUpdateContentChunkSessionUpdateAgentMessageChunkAgentThoughtChunkToolCallUpdateAvailableCommandsUpdateCurrentModeUpdateConfigOptionUpdateSessionInfoUpdateinternally
+  -tag untagged enum TypeDefinitionProviderCapabilityversionSupportcodeDescriptionSupportRegularExpressionsClientCapabilitiesStaleRequestSupportClientCapabilitiesretryOnContentModifiedDidChangeWatchedFilesClientCapabilitiesrelativePatternSupportChangeAnnotationWorkspaceEditClientCapabilitiesgroupsOnLabellinkSupportdata
+  -tag untagged enum WireDHEECDHEInvalidYamlEmptyFileMissingMandatoryKeyRegexCompileErrorBadFileRefMainMissingmetricsserviceMetadataEventMetadataUsageSendApprovalResultArgsToolExecutionStartHookExecutionStartCachedHookRunFileLineTrackerStdioExtResponseMaxAttemptsMustNotBeZeroFailedToParseMaxAttemptsSectionInnerEndpointAuthSchemeuser
+### 3.6.0 -> 3.6.2
+  + struct CancelParams [1]
+  + struct EngineLaunch [4]
+  + struct Named [1]
+  + struct SessionSummary [4]
+  + struct variant ClientFrame::Inspect [1]
+  + struct variant ConverseStreamErrorKind::Unknown [2]
+  + struct variant TestCommand::SetModelListFailure [1]
+  - struct HelloParams [1]
+  - struct variant ClientFrame::Input [2]
+  - struct variant ClientFrame::Resize [3]
+  - struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  - struct variant SessionTool::ReviveSession [2]
+  - struct variant TestCommand::PushStoredFallbackRow [2]
+  - struct variant TestCommand::SetStoredFallbackReadFailure [1]
+  ~ struct StatusResult [7] -> [9]
+  +tag untagged enum ResourceContentselicitation
+  -tag untagged enum ResourceContentsroots
+### 3.6.2 -> 3.7.1
+  + struct variant ClientFrame::Resize [3]
+  + struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  + struct variant SessionTool::ReviveSession [2]
+  + struct variant TestCommand::PushSendMessageResponse [2]
+  + struct variant TestCommand::PushStoredFallbackRow [2]
+  + struct variant UserMessageContent::Prompt [1]
+  - struct variant CanonicalToolName::Mcp [2]
+  - struct variant ClientFrame::Terminate [1]
+  - struct variant TestCommand::GetCapturedRequests [1]
+  - struct variant UserMessageContent::CancelledToolUses [2]
+  - struct variant WireHookAction::Agent [1]
+  +tag untagged enum ResourceContentsroots
+  -tag untagged enum ResourceContentselicitation
+### 3.7.1 -> 3.8.0
+  + struct variant ClientFrame::Release [1]
+  + struct variant TestCommand::SetStoredFallbackReadFailure [1]
+  + struct variant UserMessageContent::CancelledToolUses [2]
+  + struct variant WireHookAction::Agent [1]
+  - struct variant ClientFrame::Inspect [1]
+  - struct variant TestCommand::PushSendMessageResponse [2]
+  - struct variant TestCommand::PushStoredFallbackRow [2]
+  - struct variant UserMessageContent::ToolUseResults [1]
+### 3.8.0 -> 3.8.1
+  + struct variant CanonicalToolName::Mcp [2]
+  + struct variant ClientFrame::Inspect [1]
+  + struct variant ClientFrame::Terminate [1]
+  + struct variant TestCommand::PushSendMessageResponse [2]
+  + struct variant TestCommand::PushStoredFallbackRow [2]
+  + struct variant UserMessageContent::ToolUseResults [1]
+  - struct variant ClientFrame::Release [1]
+  - struct variant ClientFrame::Resize [3]
+  - struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  - struct variant SessionTool::Interrupt [2]
+  - struct variant TestCommand::SetStoredFallbackReadFailure [1]
+  - struct variant UserMessageContent::CancelledToolUses [2]
+  - struct variant WireHookAction::Agent [1]
+  +tag untagged enum ResourceContentssampling
+  -tag untagged enum ResourceContentsroots
+### 3.8.1 -> 3.8.2
+  + struct variant ClientFrame::Input [2]
+  + struct variant ClientFrame::Release [1]
+  + struct variant ClientFrame::Resize [3]
+  + struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  + struct variant SessionTool::Interrupt [2]
+  + struct variant TestCommand::SetStoredFallbackReadFailure [1]
+  + struct variant WireHookAction::Agent [1]
+  - struct variant ClientFrame::Inspect [1]
+  - struct variant ClientFrame::Interrupt [1]
+  - struct variant ConverseStreamErrorKind::Unknown [2]
+  - struct variant TestCommand::PushSendMessageResponse [2]
+  +tag untagged enum ResourceContentsroots
+  -tag untagged enum ResourceContentssampling
+### 3.8.2 -> 3.9.0
+  + struct Asked [4]
+  + struct Data [5]
+  + struct ElicitationFormCapabilities [1]
+  + struct Envelope [2]
+  + struct Notified [2]
+  + struct Update [4]
+  + struct variant ClientFrame::Interrupt [1]
+  + struct variant ConverseStreamErrorKind::Unknown [2]
+  + struct variant TestCommand::GetCapturedRequests [1]
+  - struct variant ClientFrame::Release [1]
+  - struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  - struct variant SessionTool::ManageGroup [4]
+  - struct variant TestCommand::SetStoredFallbackWriteFailure [1]
+  - struct variant WireHookAction::Command [1]
+  ~ struct Helper [2, 4, 5] -> [2, 3, 4, 5]
+  ~ struct ToolCall [9] -> [1, 9]
+  +tag untagged enum AvailableCommandInputCreateTerminalResponseFileSystemCapabilitiesTerminalOutputResponseoutputtruncatedexitStatusReleaseTerminalResponseRequestPermissionOutcomeoutcomeRequestPermissionResponseSelectedPermissionOutcomeAnnotationsTextContentAudioContentContentBlockImageAudioResourceLinkImageContentinternally
+  +tag untagged enum ResourceContentssampling
+  -tag untagged enum AvailableCommandInputCreateTerminalResponseFileSystemCapabilitiesTerminalOutputResponseoutputtruncatedexitStatusReleaseTerminalResponseRequestPermissionOutcomeoutcomeRequestPermissionResponseSelectedPermissionOutcomeAnnotationsTextContentAudioContentContentBlockAudioResourceLinkImageContentinternally
+  -tag untagged enum ResourceContentsroots
+### 3.9.0 -> 3.10.0
+  + struct variant ClientFrame::Inspect [1]
+  + struct variant SessionTool::ManageGroup [4]
+  + struct variant TestCommand::SetStoredFallbackWriteFailure [1]
+  + struct variant UserMessageContent::CancelledToolUses [2]
+  + struct variant WireHookAction::Command [1]
+  - struct variant ClientFrame::Interrupt [1]
+  - struct variant ClientFrame::Resize [3]
+  - struct variant SessionTool::CancelGroupStage [3]
+  - struct variant SessionTool::Interrupt [2]
+  - struct variant TestCommand::PushStoredFallbackRow [2]
+  - struct variant TestCommand::SetStoredFallbackReadFailure [1]
+  - struct variant UserMessageContent::ToolUseResults [1]
+  +tag untagged enum ResourceContentsroots
+  -tag untagged enum ResourceContentssampling
+### 3.10.0 -> 3.10.1
+  + struct variant SessionTool::CancelGroupStage [3]
+  + struct variant SessionTool::Interrupt [2]
+  + struct variant TestCommand::PushSendMessageResponse [2]
+  + struct variant TestCommand::PushStoredFallbackRow [2]
+  + struct variant TestCommand::SetStoredFallbackReadFailure [1]
+  + struct variant UserMessageContent::ToolUseResults [1]
+  - struct variant TestCommand::SetModelListFailure [1]
+  - struct variant TestCommand::SetStoredFallbackWriteFailure [1]
+  - struct variant UserMessageContent::CancelledToolUses [2]
+  - struct variant WireHookAction::Command [1]
+  ~ struct OAuthConfig [6] -> [7]
+  ~ struct SessionSummary [4] -> [5]
+  +tag untagged enum ResourceContentssampling
+  -tag untagged enum ResourceContentsroots
+### 3.10.1 -> 3.10.2
+  + struct variant ClientFrame::Interrupt [1]
+  + struct variant ClientFrame::Release [1]
+  + struct variant ClientFrame::Resize [3]
+  + struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  + struct variant TestCommand::SetModelListFailure [1]
+  + struct variant TestCommand::SetStoredFallbackWriteFailure [1]
+  + struct variant WireHookAction::Command [1]
+  - struct variant CanonicalToolName::Mcp [2]
+  - struct variant ClientFrame::Force [1]
+  - struct variant ClientFrame::Terminate [1]
+  - struct variant ConverseStreamErrorKind::Unknown [2]
+  - struct variant SessionTool::WaitForGroup [1]
+  - struct variant TestCommand::GetCapturedRequests [1]
+  - struct variant TestCommand::PushSendMessageResponse [2]
+### 3.10.2 -> 3.10.3
+  + struct variant CanonicalToolName::Mcp [2]
+  + struct variant ClientFrame::Force [1]
+  + struct variant ConverseStreamErrorKind::Unknown [2]
+  + struct variant SessionTool::WaitForGroup [1]
+  + struct variant TestCommand::GetCapturedRequests [1]
+  + struct variant TestCommand::PushSendMessageResponse [2]
+  - struct variant ClientFrame::Release [1]
+  - struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  - struct variant TestCommand::PushStoredFallbackRow [2]
+  - struct variant TestCommand::SetModelListFailure [1]
+  - struct variant WireHookAction::Agent [1]
+  +tag untagged enum ResourceContentselicitation
+  -tag untagged enum ResourceContentssampling
+### 3.10.3 -> 3.11.0
+  + struct LoginMetadataResponse [4]
+  + struct OAuthErrorResponse [3]
+  + struct variant ClientFrame::Terminate [1]
+  + struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  + struct variant TestCommand::SetModelListFailure [1]
+  + struct variant UserMessageContent::CancelledToolUses [2]
+  - struct variant CanonicalToolName::Mcp [2]
+  - struct variant ClientFrame::Input [2]
+  - struct variant ClientFrame::Interrupt [1]
+  - struct variant SessionTool::ManageGroup [4]
+  - struct variant TestCommand::GetCapturedRequests [1]
+  - struct variant TestCommand::PushSendMessageResponse [2]
+  - struct variant UserMessageContent::Prompt [1]
+  ~ struct ExternalIdpToken [8] -> [9]
+  ~ struct OidcDiscovery [3] -> [4]
+  +tag untagged enum ResourceContentsroots
+  -tag untagged enum ResourceContentselicitation
+### 3.11.0 -> 3.11.1
+  + struct Job [3]
+  + struct Relationships [1]
+  + struct Row [2]
+  + struct Step [2]
+  + struct variant CanonicalToolName::Mcp [2]
+  + struct variant ClientFrame::Input [2]
+  + struct variant ClientFrame::Interrupt [1]
+  + struct variant ClientFrame::Release [1]
+  + struct variant SessionTool::ManageGroup [4]
+  + struct variant TestCommand::GetCapturedRequests [1]
+  + struct variant TestCommand::PushSendMessageResponse [2]
+  + struct variant TestCommand::PushStoredFallbackRow [2]
+  + struct variant UserMessageContent::Prompt [1]
+  + struct variant WireHookAction::Agent [1]
+  - struct variant ClientFrame::Force [1]
+  - struct variant ClientFrame::Resize [3]
+  - struct variant ClientFrame::Terminate [1]
+  - struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  - struct variant SessionTool::GroupLastActivity [1]
+  - struct variant TestCommand::SetModelListFailure [1]
+  - struct variant TestCommand::SetStoredFallbackWriteFailure [1]
+  - struct variant UserMessageContent::ToolUseResults [1]
+  ~ struct SessionSummary [5] -> [6]
+### 3.11.1 -> 3.12.0
+  + struct variant ClientFrame::Force [1]
+  + struct variant ClientFrame::Resize [3]
+  + struct variant ClientFrame::Terminate [1]
+  + struct variant ConverseStreamErrorKind::InvalidModelId [1]
+  + struct variant SessionTool::GroupLastActivity [1]
+  + struct variant TestCommand::SetModelListFailure [1]
+  + struct variant TestCommand::SetStoredFallbackWriteFailure [1]
+  + struct variant UserMessageContent::ToolUseResults [1]
+  - struct variant CanonicalToolName::Mcp [2]
+  - struct variant ClientFrame::Inspect [1]
+  - struct variant ClientFrame::Release [1]
+  - struct variant ConverseStreamErrorKind::Unknown [2]
+  - struct variant TestCommand::GetCapturedRequests [1]
+  - struct variant TestCommand::PushSendMessageResponse [2]
+  - struct variant UserMessageContent::CancelledToolUses [2]
+  - struct variant WireHookAction::Agent [1]
+  +tag untagged enum ResourceContentselicitation
+  -tag untagged enum ResourceContentsroots

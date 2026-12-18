@@ -1,0 +1,18 @@
+Convert a session between V2 and KAS formats if needed, and ensure it is loadable in the target
+engine
+
+Usage: kiro-cli chat _ ensure-session [OPTIONS] --source-format <SOURCE_FORMAT> --source-session-id <SOURCE_SESSION_ID> --target-format <TARGET_FORMAT> --cwd <CWD>
+
+Options:
+      --source-format <SOURCE_FORMAT>
+          [possible values: auto, classic, v2, kas]
+      --source-session-id <SOURCE_SESSION_ID>
+          V2 uses a UUID; KAS uses the sess_<uuid> form
+      --target-format <TARGET_FORMAT>
+          [possible values: v2, kas]
+      --cwd <CWD>
+          Workspace path the converted session will be bucketed under
+  -v, --verbose...
+          Increase logging verbosity
+  -h, --help
+          Print help

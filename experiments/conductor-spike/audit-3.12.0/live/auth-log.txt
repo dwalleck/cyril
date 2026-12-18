@@ -1,0 +1,2 @@
+2026-12-18T01:25:37Z RENEW `kiro-cli chat _ get-kas-token --force-refresh` (installed 3.12.0, real env) before=-129s rc=0 dur=0.6s envelope=['getKasToken', ['accessToken', 'expiresAt', 'profileArn', 'provider']] after=3599s stderr_len=0
+2026-12-18T04:14:09Z RENEW `kiro-cli chat _ get-kas-token --force-refresh` (installed 3.12.0, real env) before=-745s rc=0 dur=5.1s envelope=['getKasToken', ['accessToken', 'expiresAt', 'profileArn', 'provider']] after=3599s stderr_len=0

@@ -1,0 +1,42 @@
+3.1.0 40
+3.2.0 42
+3.2.1 42
+3.4.0 45
+3.5.0 45
+3.6.0 42
+3.6.2 42
+3.7.1 43
+3.9.0 43
+3.10.0 43
+3.10.3 44
+3.12.0 48
+3.1.0->3.2.0 ADD memory_import_feature_external_enabled default=false env=KIRO_FEATURE_MEMORY_IMPORT_FEATURE_EXTERNAL_ENABLED
+3.1.0->3.2.0 ADD memory_import_feature_internal_enabled default=false env=KIRO_FEATURE_MEMORY_IMPORT_FEATURE_INTERNAL_ENABLED
+3.2.1->3.4.0 ADD kiro_crew_origin default=false env=KIRO_FEATURE_KIRO_CREW_ORIGIN_ENABLED
+3.2.1->3.4.0 ADD sandbox_org_settings default=false env=KIRO_FEATURE_SANDBOX_ORG_SETTINGS_ENABLED
+3.2.1->3.4.0 ADD sandbox_unified_rules default=false env=KIRO_FEATURE_SANDBOX_UNIFIED_RULES_ENABLED
+3.5.0->3.6.0 DEL session_title_llm (was false, env KIRO_FEATURE_SESSION_TITLE_LLM_ENABLED)
+3.5.0->3.6.0 DEL system_prompt_migration (was false, env — none —)
+3.5.0->3.6.0 DEL unified_agent_enabled (was false, env — none —)
+3.6.2->3.7.1 DEL consolidate_disclosures (was false, env KIRO_FEATURE_CONSOLIDATE_DISCLOSURES_ENABLED)
+3.6.2->3.7.1 ADD gateway_attestation_enabled default=false env=KIRO_FEATURE_GATEWAY_ATTESTATION_ENABLED
+3.6.2->3.7.1 DEL memory_external_enabled (was true, env KIRO_FEATURE_MEMORY_EXTERNAL_ENABLED)
+3.6.2->3.7.1 DEL memory_internal_enabled (was all, env — none —)
+3.6.2->3.7.1 ADD memory_migration_external_enabled default=false env=— none —
+3.6.2->3.7.1 ADD memory_migration_internal_v2_enabled default=disabled env=— none —
+3.6.2->3.7.1 ADD model_picker default=false env=KIRO_FEATURE_MODEL_PICKER_ENABLED
+3.6.2->3.7.1 CHG sandbox_org_settings ('false', 'KIRO_FEATURE_SANDBOX_ORG_SETTINGS_ENABLED') -> ('true', 'KIRO_FEATURE_SANDBOX_ORG_SETTINGS_ENABLED')
+3.6.2->3.7.1 CHG sandbox_unified_rules ('false', 'KIRO_FEATURE_SANDBOX_UNIFIED_RULES_ENABLED') -> ('true', 'KIRO_FEATURE_SANDBOX_UNIFIED_RULES_ENABLED')
+3.7.1->3.9.0 ADD in_app_notifications default=false env=KIRO_FEATURE_IN_APP_NOTIFICATIONS_ENABLED
+3.7.1->3.9.0 DEL kiro_crew_origin (was false, env KIRO_FEATURE_KIRO_CREW_ORIGIN_ENABLED)
+3.7.1->3.9.0 CHG memory_import_feature_external_enabled ('false', 'KIRO_FEATURE_MEMORY_IMPORT_FEATURE_EXTERNAL_ENABLED') -> ('false', '— none —')
+3.7.1->3.9.0 CHG memory_import_feature_internal_enabled ('false', 'KIRO_FEATURE_MEMORY_IMPORT_FEATURE_INTERNAL_ENABLED') -> ('false', '— none —')
+3.7.1->3.9.0 CHG memory_quality_enabled ('true', 'KIRO_FEATURE_MEMORY_QUALITY_ENABLED') -> ('true', '— none —')
+3.9.0->3.10.0 CHG gateway_attestation_enabled ('false', 'KIRO_FEATURE_GATEWAY_ATTESTATION_ENABLED') -> ('true', '— none —')
+3.10.0->3.10.3 DEL background_execution (was false, env KIRO_FEATURE_BACKGROUND_EXECUTION_ENABLED)
+3.10.0->3.10.3 ADD mcp_oauth_kiro_callback_enabled default=false env=KIRO_FEATURE_MCP_OAUTH_KIRO_CALLBACK_ENABLED
+3.10.0->3.10.3 ADD turn_timestamps default=off env=— none —
+3.10.3->3.12.0 ADD compaction_1m_default_percent default=? env=KIRO_FEATURE_COMPACTION_1M_DEFAULT_PERCENT
+3.10.3->3.12.0 ADD trust_classifier_breaker_consecutive_steps default=? env=— none —
+3.10.3->3.12.0 ADD trust_classifier_breaker_total default=? env=— none —
+3.10.3->3.12.0 ADD trust_classifier_call_timeout_ms default=? env=— none —

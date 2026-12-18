@@ -1,0 +1,237 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-11-16",
+   "version": "3.4.0",
+   "title": "Version 3.4.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Agent hooks can rewrite a tool call's inputs before it runs"
+    },
+    {
+     "type": "added",
+     "description": "Agent hooks can answer a tool call's permission prompt"
+    },
+    {
+     "type": "changed",
+     "description": "`/memories` config offers four memory choices, from use and create automatically to off"
+    },
+    {
+     "type": "changed",
+     "description": "`--cloud --resume` continues your newest cloud session in `--no-interactive` runs too"
+    },
+    {
+     "type": "changed",
+     "description": "`--no-interactive --cloud` runs say the servers in your local `mcp.json` are not used"
+    },
+    {
+     "type": "changed",
+     "description": "Cloud `/knowledge` add and update say the indexed path is inside the cloud sandbox"
+    },
+    {
+     "type": "changed",
+     "description": "Cloud sessions hide the commands, subcommands and tips for features they cannot run"
+    },
+    {
+     "type": "changed",
+     "description": "Ctrl+C twice in a cloud session asks whether the agent keeps working, as `/quit` does"
+    },
+    {
+     "type": "changed",
+     "description": "`/effort` no longer shows a deprecation notice when invoked"
+    },
+    {
+     "type": "fixed",
+     "description": "New `--no-interactive` sessions now fail when the prompt does not fit the model's context window"
+    },
+    {
+     "type": "fixed",
+     "description": "Startup no longer replaces a `cli.json` that another tool created while Kiro CLI was starting"
+    },
+    {
+     "type": "fixed",
+     "description": "`/help` no longer suggests `/guide` when the current engine does not offer it"
+    },
+    {
+     "type": "fixed",
+     "description": "Headless runs no longer end early when you merge their errors into stdout with `2>&1`"
+    },
+    {
+     "type": "fixed",
+     "description": "\"Compacting conversation...\" no longer stays on screen after a turn ends without a compaction result"
+    },
+    {
+     "type": "fixed",
+     "description": "Agent recovers when a request exceeds the model context window instead of failing the turn"
+    },
+    {
+     "type": "fixed",
+     "description": "Context usage indicator refreshes after `/compact`"
+    },
+    {
+     "type": "fixed",
+     "description": "`file_search` stops after 30 seconds and returns partial results instead of hanging on large trees"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP servers with `oauth` settings in an agent config keep them and can sign in"
+    },
+    {
+     "type": "fixed",
+     "description": "Search tools honor nested `.gitignore` rules"
+    },
+    {
+     "type": "fixed",
+     "description": "Search tools refuse to scan your home folder"
+    },
+    {
+     "type": "fixed",
+     "description": "Going back from a `/tangent` repaints the whole conversation, with its answers instead of `Cancelled`"
+    },
+    {
+     "type": "fixed",
+     "description": "In fullscreen, `/rewind` no longer shows a stale turn above the forked conversation"
+    },
+    {
+     "type": "fixed",
+     "description": "`/goal` works without turning on Workflows"
+    },
+    {
+     "type": "fixed",
+     "description": "`--list-sessions` lists your cloud sessions in their own group, after this directory's sessions"
+    },
+    {
+     "type": "fixed",
+     "description": "`--resume` with no session to resume now says so in the TUI"
+    },
+    {
+     "type": "fixed",
+     "description": "A cloud session with no repository attaches the `./` and `../` files a prompt names"
+    },
+    {
+     "type": "fixed",
+     "description": "An unknown `--resume-id` now stops with an error instead of opening an empty session"
+    },
+    {
+     "type": "fixed",
+     "description": "Typing a command this session hides, such as `/sandbox`, now says why it will not run"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP servers honor nested OAuth scopes when top-level scopes are not configured"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP servers honor the `timeoutMs` connection timeout"
+    },
+    {
+     "type": "fixed",
+     "description": "Sandboxed commands and MCP servers on macOS can use POSIX semaphores"
+    },
+    {
+     "type": "fixed",
+     "description": "`/memories` config shows the memory default a `KIRO_DEFAULT_SETTINGS` file sets, not the built-in one"
+    },
+    {
+     "type": "fixed",
+     "description": "Agent monitor output stays at the latest content when its pane shrinks"
+    },
+    {
+     "type": "fixed",
+     "description": "In fullscreen, the scroll-to-bottom pill keeps an accurate new-message count in long conversations"
+    },
+    {
+     "type": "security",
+     "description": "`@` file suggestions are dropped when a folder is swapped for a symlink during the search"
+    },
+    {
+     "type": "security",
+     "description": "A failed file read no longer retries without approval as a path in your home folder"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-11-12",
+   "version": "3.3.0",
+   "title": "Version 3.3.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "`/copy last N` copies the latest N messages, prompts and replies alike, labeled You and Kiro"
+    },
+    {
+     "type": "added",
+     "description": "`/copy N` copies the Nth-latest response, so `/copy 2` copies the one before the latest"
+    },
+    {
+     "type": "added",
+     "description": "Configurable context usage threshold for automatic compaction in `/settings` \u2192 Compaction"
+    },
+    {
+     "type": "added",
+     "description": "Tasks delegated with `invoke_sub_agent` are readable inline and in the agent monitor"
+    },
+    {
+     "type": "changed",
+     "description": "`/model` sort and edit controls now open with Up from the top of the list, leaving Tab for model settings"
+    },
+    {
+     "type": "changed",
+     "description": "A stalled workflow session reloads after an agent restart without resending your message"
+    },
+    {
+     "type": "fixed",
+     "description": "`--no-interactive` runs apply the effort `chat.modelDefaults` saves for the model they select"
+    },
+    {
+     "type": "fixed",
+     "description": "`--resume` opens the last conversation instead of a newer empty local session"
+    },
+    {
+     "type": "fixed",
+     "description": "`--trust-tools` in a `--no-interactive` session accepts V2 tool names, `@server` and `*` patterns"
+    },
+    {
+     "type": "fixed",
+     "description": "`/memories` no longer shows a previous record's read error after you select another record"
+    },
+    {
+     "type": "fixed",
+     "description": "`/model` fallback and edit-models pages label their search line, keeping the cursor off the screen edge"
+    },
+    {
+     "type": "fixed",
+     "description": "A completed `/goal` no longer dismisses a replacement goal's status"
+    },
+    {
+     "type": "fixed",
+     "description": "Cancelling a voice recording no longer discards another recording's transcript"
+    },
+    {
+     "type": "fixed",
+     "description": "Drag-copy with mouse capture no longer reports \"Copied\" when the selection did not reach the system clipboard"
+    },
+    {
+     "type": "fixed",
+     "description": "Session switches keep the latest conversation connected with its own tool and context panels"
+    },
+    {
+     "type": "fixed",
+     "description": "The `Grep` tool row shows a cut-off search result as truncated instead of as an extra file"
+    },
+    {
+     "type": "removed",
+     "description": "The `/sessions` and `/copy` hints no longer appear under the prompt"
+    },
+    {
+     "type": "security",
+     "description": "Upgrading an agent no longer widens its `allowedCommands` or `web_fetch.trusted` allowlist"
+    }
+   ]
+  }
+ ]
+}

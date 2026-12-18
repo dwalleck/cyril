@@ -1,0 +1,23 @@
+sess_864a3497-c7be-4d96-b01e-9fad42dddc84 · vibe · claude-haiku-5.5 ◇ low · no think
+Connecting to agent...
+Session created: sess_864a3497-c7be-4d96-b01e-9fad42dddc84
+Thinking can't be toggled on the current model.
+Usage: /thinking [on|off]
+Model set to claude-haiku-5.5.
+Effort set to low.
+Thinking turned off.
+                                        ┌ effort ──────────────────────────────────────────────────────────────────────┐
+                                        │Filter: █                                                                     │
+                                        │                                                                              │
+                                        │▸ low ✓                                                                       │
+                                        │  medium                                                                      │
+                                        │  high                                                                        │
+                                        │  xhigh                                                                       │
+                                        │  max                                                                         │
+                                        └──────────────────────────────────────────────────────────────────────────────┘
+┌ > ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│█                                                                                                                                                             │
+│                                                                                                                                                              │
+│                                                                                                                                                              │
+└──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+Context: 1% · Context Files 0%  Session Files 0%  Tools 0%  Prompts 0%  Responses 0%

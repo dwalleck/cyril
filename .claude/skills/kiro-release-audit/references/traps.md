@@ -163,3 +163,21 @@ the positive form; the history says why it is a rule.
     with a FRESH cyril process + `/load` + `/usage`; identical numbers including cyril's own TTFT/duration prove the ledger.
 50. **Run the cyril-on-KAS UI scenarios as their own lane** as soon as the first static lane returns: a 46-minute lane covered S4–S8, V3, V5
     and S3b with 11 metered turns, while the main live lane had run out of budget before them.
+51. **`acquire.sh` reuses a non-empty partial tarball.** The origin cut three of 21 transfers in the 3.12.0 cycle (curl rc 18 / 56) and the
+    script carried on with truncated files. Delete the partial (`zstd -t` / `xz -t` it first) or resume with `curl -C -` before re-running.
+52. **Carve EVERY release before the static lanes start.** 3.6.1 and 3.7.0 were carved late, so four lanes dated KAS .144 changes to .145 /
+    3.7.1 and the orchestrator had to re-count literals to correct them.
+53. **`acp-server.js --help` is not a help surface: it STARTS THE SERVER** (default token-file auth when `--auth` is absent). Isolate `HOME`
+    for every invocation of a carve, including `--help` and `--version`. One unisolated run left two log dirs in the real `~/.kiro/logs/`.
+54. **Plain `kiro-cli chat _ get-kas-token` renews an expired token on 3.12.0** (no `--force-refresh` needed). Every call, and every cyril
+    start, is auth-touching: the single-renewer rule covers the cyril-on-KAS lane too. Never test the renewal race with real tokens.
+55. **A host suspend voids any capture that spans it** and inflates lane wall-clock (two laptop sleeps in the 3.12.0 cycle). Check
+    `journalctl` for suspend/resume around a failing leg (`EAI_AGAIN` from KAS) before reading it as a regression; name the capture `VOID`.
+56. **Concurrent billed lanes make account-ledger deltas unattributable.** Run a billing arm (`_kiro/account/getUsage` before/after) with no
+    other lane active, and wait: the ledger lags the turn by tens of seconds.
+57. **`check-citations.py` resolves the document's directory, its parent and `experiments/conductor-spike/` only.** A lane citing a sibling
+    lane's capture needs a tree copy under a stable name (v3-coverage used symlinks; lane `-findings.md` copies fail from the copy location).
+58. **A capture set that always sends the same value cannot show an echo.** `protocolVersion` looked constant to one lane because every
+    capture sent 1; the proto0/proto2 arms showed KAS echoed until 0.66.168. Vary the input before calling a reply field constant.
+59. **Redaction scans:** base64 pagination cursors (`nextCursor`) match the JWT prefix pattern (false positive); the hashed identity directory
+    (`identities/<64 hex>`) and `--workspace-trust untrusted` (space form hangs startup; use `=`) are real catches. Scrub the hash before commit.

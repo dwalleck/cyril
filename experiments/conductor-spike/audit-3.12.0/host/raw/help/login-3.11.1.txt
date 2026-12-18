@@ -1,0 +1,40 @@
+Log in to Kiro
+
+Usage: kiro-cli login [OPTIONS]
+
+Options:
+      --license <LICENSE>
+          License type (pro for Identity Center, free for Builder ID)
+
+          Possible values:
+          - free: Free license with Builder ID
+          - pro:  Pro license with Identity Center
+
+      --identity-provider <IDENTITY_PROVIDER>
+          For device-code login, use your IAM Identity Center start URL, or use your work email or
+          Kiro start URL to find your organization's identity provider.
+          
+          Examples:
+            --identity-provider user@example.com
+            --identity-provider kiro.dev/start/K-AAEXAMPLE
+            --identity-provider https://my-org.awsapps.com/start --region us-east-1
+
+      --region <REGION>
+          AWS region for device-code login. Required for IAM Identity Center. A Kiro start URL
+          includes its region. For a work email, the region is optional with the Kiro sign-in
+          portal; with a custom portal, supply it unless your administrator has configured it
+
+      --social <SOCIAL>
+          Social provider (google or github)
+          
+          [possible values: google, github]
+
+      --use-device-flow
+          Always use the OAuth device flow for authentication. Useful for instances where browser
+          redirects cannot be handled
+
+  -v, --verbose...
+          Increase logging verbosity
+
+  -h, --help
+          Print help (see a summary with '-h')

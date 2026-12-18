@@ -1,0 +1,241 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-11-25",
+   "version": "3.6.1",
+   "title": "Version 3.6.1",
+   "changes": [
+    {
+     "type": "fixed",
+     "description": "MCP sign-in works again with identity providers that allow only the `/oauth/callback` redirect path"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-11-23",
+   "version": "3.6.0",
+   "title": "Version 3.6.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Administrators can turn off the V2 agent on a device with `cli_v2.enabled` in `managed-settings.json`"
+    },
+    {
+     "type": "added",
+     "description": "Startup notes when a stored login takes precedence over `KIRO_API_KEY`"
+    },
+    {
+     "type": "added",
+     "description": "Transpose (`Ctrl+T`, `Alt+T`) and word case (`Alt+U`, `Alt+L`, `Alt+C`) keys in text fields"
+    },
+    {
+     "type": "added",
+     "description": "Notifications section in `/settings` with alert, method and sound controls"
+    },
+    {
+     "type": "added",
+     "description": "Stable releases include an all-users Windows installer (kiro-cli-x86_64-pc-windows-msvc-system.msi) for administrators who deploy Kiro CLI once per machine"
+    },
+    {
+     "type": "added",
+     "description": "Kiro plays a chime or pulse with each notification, beside the bell or banner"
+    },
+    {
+     "type": "added",
+     "description": "SubagentStop hooks can ask a subagent to keep working before it finishes"
+    },
+    {
+     "type": "added",
+     "description": "`/recap` to show a short recap of the conversation so far"
+    },
+    {
+     "type": "changed",
+     "description": "Tool calls, edits included, show as a short ledger under the agent's reply and fold into one line when the agent moves on, with a line under it for each call that failed"
+    },
+    {
+     "type": "changed",
+     "description": "Search boxes and single-line fields in the terminal UI now take the full text editing keys"
+    },
+    {
+     "type": "changed",
+     "description": "`chat.enableSessionRecap` generates the recap when you leave the terminal, not after every turn; it needs a terminal that reports focus"
+    },
+    {
+     "type": "changed",
+     "description": "Tool cards, shell output and thinking blocks no longer repeat a Ctrl+O hint on every row"
+    },
+    {
+     "type": "changed",
+     "description": "A hook's output over 3,000 characters is saved in full to a file the model can read, not only cut"
+    },
+    {
+     "type": "changed",
+     "description": "`/theme` opens the theme picker without a notice saying it moved to `/settings theme`"
+    },
+    {
+     "type": "changed",
+     "description": "`/fullscreen` now remembers your choice, so new sessions start fullscreen or inline the way you left it"
+    },
+    {
+     "type": "fixed",
+     "description": "A local session you switch back to with `/chat` shows its prompts and tool cards again"
+    },
+    {
+     "type": "fixed",
+     "description": "Startup no longer stalls for seconds when `KIRO_API_KEY` is set alongside a stored login"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli acp` now upgrades V2 agent configs on launch like `kiro-cli chat`"
+    },
+    {
+     "type": "fixed",
+     "description": "Answering a tool approval no longer resets the elapsed time of a parallel tool already running"
+    },
+    {
+     "type": "fixed",
+     "description": "With both a `kiro-cli login` and `KIRO_API_KEY` set, chats now use the login instead of the key"
+    },
+    {
+     "type": "fixed",
+     "description": "A thinking indicator no longer flashes after a reply finishes streaming"
+    },
+    {
+     "type": "fixed",
+     "description": "Colors render correctly inside GNU screen and other terminals that do not pass 24-bit color"
+    },
+    {
+     "type": "fixed",
+     "description": "Chat prompt input wraps correctly when it spans multiple rows, keeping the cursor where it belongs"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP sign-ins are no longer lost when two terminals sign in at the same time"
+    },
+    {
+     "type": "fixed",
+     "description": "Clicking a row in the workflow monitor's scrolled output expands the row under the pointer"
+    },
+    {
+     "type": "fixed",
+     "description": "Text you drag-select in the agent monitor's output pane now stays put while the agent streams, and is copied when you release the mouse"
+    },
+    {
+     "type": "fixed",
+     "description": "Resuming a session open in another terminal now exits instead of blocking the chat until you quit"
+    },
+    {
+     "type": "fixed",
+     "description": "Mermaid flowcharts draw each `subgraph` in its own `direction`, even when links point to it"
+    },
+    {
+     "type": "fixed",
+     "description": "[V2] `--delete-session` now also removes the session's saved prompt history"
+    },
+    {
+     "type": "fixed",
+     "description": "Tabs, carriage returns or emoji no longer duplicate rows or shift borders in the terminal UI"
+    },
+    {
+     "type": "fixed",
+     "description": "Files left behind by older versions are now cleaned up at launch instead of lingering for weeks"
+    },
+    {
+     "type": "fixed",
+     "description": "On macOS and Linux, a killed terminal's sessions stay locked while its agent is still running"
+    },
+    {
+     "type": "fixed",
+     "description": "Detached `docker run` commands are no longer rejected as long-running shell commands"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP sign-in can request extra permissions when a server needs them"
+    },
+    {
+     "type": "fixed",
+     "description": "Older stdio MCP servers start once per connection instead of twice"
+    },
+    {
+     "type": "fixed",
+     "description": "Reading saved output from the current session no longer asks for extra file access"
+    },
+    {
+     "type": "fixed",
+     "description": "Resumed sessions preserve the original tool names for subagent calls"
+    },
+    {
+     "type": "fixed",
+     "description": "Fullscreen no longer leaves garbled rows that only a terminal resize cleared"
+    },
+    {
+     "type": "fixed",
+     "description": "Resizing the terminal in fullscreen no longer copies the screen into iTerm2 scrollback"
+    },
+    {
+     "type": "fixed",
+     "description": "Shell commands such as `!less` and `!vim` now hand fullscreen back cleanly when they exit"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP tools receive the empty lists and empty objects the model sent instead of having them dropped"
+    },
+    {
+     "type": "fixed",
+     "description": "Slow HTTP MCP servers no longer hold up the startup of local stdio MCP servers"
+    },
+    {
+     "type": "fixed",
+     "description": "A cancelled or denied tool call names the tool instead of a generic \"file\""
+    },
+    {
+     "type": "fixed",
+     "description": "Emptying `mcp.json` now also removes its organization sign-in requirement"
+    },
+    {
+     "type": "fixed",
+     "description": "The description beside the prompt for commands like `/feedback` is now readable on dark backgrounds"
+    },
+    {
+     "type": "fixed",
+     "description": "Keys pressed just as a new screen or panel appears are no longer dropped"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP tools on servers that run tool calls as tasks return their results instead of failing"
+    },
+    {
+     "type": "fixed",
+     "description": "Background updates no longer leave a full copy of the new binary beside kiro-cli each time a session is killed or exits early; the next launch removes it"
+    },
+    {
+     "type": "fixed",
+     "description": "Mouse text selection now works in `/transcript`, `!less` and other programs opened from fullscreen"
+    },
+    {
+     "type": "fixed",
+     "description": "With an External IdP login stored next to a Builder ID or social login, `kiro-cli whoami` now names the External IdP login that actually signs requests, and requests carry that login's profile"
+    },
+    {
+     "type": "fixed",
+     "description": "Backspace, Delete and the arrow keys treat an emoji in the prompt as one character instead of leaving `\ufffd`"
+    },
+    {
+     "type": "fixed",
+     "description": "Pressing Esc while Kiro is busy no longer types stray text such as `[6~` or `[41;3R` into the prompt"
+    },
+    {
+     "type": "security",
+     "description": "Approval cards show control characters in a command or URL escaped instead of hiding them"
+    },
+    {
+     "type": "security",
+     "description": "Terminal links whose target holds a control character are shown as plain text"
+    }
+   ]
+  }
+ ]
+}

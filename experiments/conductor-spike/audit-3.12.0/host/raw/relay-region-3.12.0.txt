@@ -1,0 +1,113 @@
+@113717016: exit 1
+@113717030: esac
+@113717039: # Determine target and fallback behavior
+@113717080: explicit_target=""
+@113717099: case "${1:-}" in
+@113717117: ide|cli)
+@113717128: explicit_target="$1"
+@113717151: shift
+@113717162: esac
+@113717168: target="${explicit_target:-$(grep "^default=" "$CFG" 2>/dev/null | cut -d= -f2 || echo "ide")}"
+@113717264: if [ -n "$explicit_target" ]; then
+@113717300: fallback=""
+@113717313: log_verbose "[ROUTE] Explicit target: $explicit_target (no fallback)"
+@113717383: else
+@113717389: fallback="1"
+@113717403: if [ -f "$CFG" ]; then
+@113717428: log_verbose "[ROUTE] Config target: $target (fallback enabled)"
+@113717493: else
+@113717500: log_verbose "[ROUTE] Default target: $target (fallback enabled)"
+@113717573: # Find CLI in standard locations or PATH
+@113717614: CLI=""
+@113717621: for path in "$HOME/.local/bin/kiro-cli" "/usr/local/bin/kiro-cli" "/usr/bin/kiro-cli"; do
+@113717712: if [ -x "$path" ]; then
+@113717738: CLI="$path"
+@113717752: log_verbose "[PATH] Found CLI: $CLI"
+@113717791: break
+@113717801: done
+@113717806: if [ -z "$CLI" ]; then
+@113717830: CLI="$(command -v kiro-cli 2>/dev/null)"
+@113717872: if [ -n "$CLI" ]; then
+@113717897: log_verbose "[PATH] Found CLI in \$PATH: $CLI"
+@113717945: else
+@113717952: log_verbose "[PATH] CLI not found"
+@113717995: # Launch CLI if requested
+@113718021: if [ "$target" = "cli" ]; then
+@113718053: if [ -x "$CLI" ]; then
+@113718078: log_verbose "[EXEC] CLI: $CLI $*"
+@113718114: exec "$CLI" "$@"
+@113718136: if [ -z "$fallback" ]; then
+@113718166: log_verbose "[ERROR] CLI not available, no fallback allowed"
+@113718229: echo "Error: kiro-cli is not installed" >&2
+@113718275: exit 1
+@113718287: log_verbose "[ROUTE] CLI not available, falling back to IDE"
+@113718352: # Continue to IDE launch below (either explicit or fallback)
+@113718414: # test that VSCode wasn't installed inside WSL
+@113718461: if grep -qi Microsoft /proc/version && [ -z "$DONT_PROMPT_WSL_INSTALL" ]; then
+@113718541: log_verbose "[WSL] Detected WSL environment, prompting user"
+@113718603: echo "To use Kiro with the Windows Subsystem for Linux, please install Kiro in Windows and uninstall the Linux version in WSL. You can then use the \`kiro\` command in a WSL terminal just as you would in a normal command prompt." 1>&2
+@113718839: printf "Do you want to continue anyway? [y/N] " 1>&2
+@113718893: read -r YN
+@113718905: YN=$(printf '%s' "$YN" | tr '[:upper:]' '[:lower:]')
+@113718959: case "$YN" in
+@113718975: y | yes )
+@113718988: log_verbose "[WSL] User chose to continue"
+@113719045: log_verbose "[WSL] User declined to continue"
+@113719094: exit 1
+@113719107: esac
+@113719113: echo "To no longer see this prompt, start Kiro with the environment variable DONT_PROMPT_WSL_INSTALL defined." 1>&2
+@113719233: # If root, ensure that --user-data-dir or --file-write is specified
+@113719301: if [ "$(id -u)" = "0" ]; then
+@113719332: for i in "$@"
+@113719352: case "$i" in
+@113719368: --user-data-dir | --user-data-dir=* | --file-write | tunnel | serve-web )
+@113719446: CAN_LAUNCH_AS_ROOT=1
+@113719475: esac
+@113719481: done
+@113719487: if [ -z $CAN_LAUNCH_AS_ROOT ]; then
+@113719525: log_verbose "[ERROR] Running as root without required flags"
+@113719588: echo "You are trying to start Kiro as a super user which isn't recommended. If this was intended, please add the argument \`--no-sandbox\` and specify an alternate user data directory using the \`--user-data-dir\` argument." 1>&2
+@113719820: exit 1
+@113719832: log_verbose "[ROOT] Running as root with required flags"
+@113719893: if [ ! -L "$0" ]; then
+@113719917: # if path is not a symlink, find relatively
+@113719962: VSCODE_PATH="$(dirname "$0")/.."
+@113719995: else
+@113720001: if command -v readlink >/dev/null; then
+@113720043: # if readlink exists, follow the symlink and find relatively
+@113720106: VSCODE_PATH="$(dirname "$(readlink -f "$0")")/.."
+@113720157: else
+@113720164: # else use the standard install location
+@113720207: VSCODE_PATH="/usr/share/kiro"
+@113720245: # Fall back to standard locations when no IDE binary sits beside this script,
+@113720323: # as when the router is installed on its own at /usr/local/bin/kiro
+@113720391: if [ ! -x "$VSCODE_PATH/kiro" ]; then
+@113720430: for path in "/usr/share/kiro" "/opt/kiro" "/usr/local/share/kiro"; do
+@113720502: if [ -x "$path/kiro" ]; then
+@113720534: VSCODE_PATH="$path"
+@113720557: log_verbose "[PATH] Found IDE: $VSCODE_PATH (fallback location)"
+@113720625: break
+@113720637: done
+@113720643: if [ ! -x "$VSCODE_PATH/kiro" ]; then
+@113720683: if [ -n "$fallback" ] && [ -x "$CLI" ]; then
+@113720731: log_verbose "[ROUTE] IDE not available, falling back to CLI"
+@113720795: log_verbose "[EXEC] CLI: $CLI $*"
+@113720832: exec "$CLI" "$@"
+@113720856: log_verbose "[ERROR] IDE not found"
+@113720894: echo "Error: Kiro IDE not found in /usr/share/kiro, /opt/kiro or /usr/local/share/kiro" >&2
+@113720988: exit 1
+@113720999: else
+@113721005: log_verbose "[PATH] Found IDE: $VSCODE_PATH"
+@113721054: ELECTRON="$VSCODE_PATH/kiro"
+@113721083: CLI="$VSCODE_PATH/resources/app/out/cli.js"
+@113721127: log_verbose "[EXEC] IDE: $ELECTRON $CLI $*"
+@113721171: ELECTRON_RUN_AS_NODE=1 "$ELECTRON" "$CLI" "$@"
+@113721218: exit $?
+@113721226: event crates/chat-cli/src/cli/integrations.rs:172chat_cli::cli::integrationscrates/chat-cli/src/cli/integrations.rskiro router is up to datekiro-routerkiro-router-temp.shNot installedInstalledInstalled!
+@113721429: The 'kiro' command now routes between CLI and IDE. Use 'kiro set-default cli' to make CLI the default.Not installed
+@113721545: Uninstalled!
+@113721558: kiro-chat.logevent crates/chat-cli/src/cli/kas_acp_relay.rs:1906chat_cli::cli::kas_acp_relaycrates/chat-cli/src/cli/kas_acp_relay.rsdropping an answer to the v3 engine after its stdin closed/_meta/kiroremoteevent crates/chat-cli/src/cli/kas_acp_relay.rs:1923elapsed_secsthe v3 engine's stdin is closedslow write to the v3 engine's stdin is still in progress--workspace-trust=untrusted applies to local sessions only: a cloud session's sandbox loads the repository's own configuration. Run a local session, or drop --workspace-trust=untrusted.failed to encode the cloud session refusalfailed to write a refusal to ACP stdoutfailed to spawn ACP stdout writeracp-sandbox-checkfailed to forward the v3 engine's output to ACP stdout/_meta/kiro/isEmptyWorkspaceworkspacePaths/_meta/kiro/sessionSourcefailed to register SIGINT handlerfailed to register SIGTERM handlerfailed to register SIGHUP handlerevent crates/chat-cli/src/cli/kas_acp_relay.rs:659the v3 engine process-tree tracker panickedevent crates/chat-cli/src/cli/kas_acp_relay.rs:703failed to reap the v3 engine process after clean exitfailed to reap the v3 engine processfailed to terminate the complete process tree for the v3 enginetimed out reaping the v3 engine process after clean exittimed out reaping the v3 engine process after SIGKILLfailed to inspect the v3 engine process before process-tree trackingfailed to serialize the authentication response for the v3 enginesandbox locks mutex poisonedpending session/new mutex poisonedfailed to serialize the default model request for the v3 enginelocalSandboxevent crates/chat-cli/src/cli/kas_acp_relay/session_defaults.rs:504chat_cli::cli::kas_acp_relay::session_defaultscrates/chat-cli/src/cli/kas_acp_relay/session_defaults.rsthe new v3 session does not serve chat.defaultModelevent crates/chat-cli/src/cli/kas_acp_relay/session_defaults.rs:634the v3 engine has no chat.defaultAgentevent crates/chat-cli/src/cli/kas_acp_relay/session_defaults.rs:569the v3 engine did not answer the chat.defaultModel change in timeunavailablethe engine reports that sandbox as not active, so no sandbox applies to this sessionthe launch's sandbox applies to this sessionthe engine has not confirmed whether that sandbox applies to this session1Warning: the sandbox.json settings for workspace 
+@113723850:  ask for no sandbox, but `kiro-cli acp` runs with --workspace-trust=untrusted, so a workspace cannot turn off the sandbox that sandbox.json settings found in 
+@113724010:  turn on; 
+@113724024: projectsandbox.jsonso they are not compared with this reopened sessionask for no sandboxno sandbox from sandbox.jsonStart `kiro-cli acp` in the workspace to use them.; a reopened session keeps the sandbox it was saved with, or takes the launch's if it was saved without one, so they may not apply to itStart `kiro-cli acp` in the workspace and open a new session there to use them.kiro-cli-relay-event crates/chat-cli/src/cli/kas_acp_relay/session_defaults.rs:362event crates/chat-cli/src/cli/kas_acp_relay/session_defaults.rs:381currentthe v3 engine did not apply chat.defaultModelthe v3 engine did not accept itevent crates/chat-cli/src/cli/kas_acp_relay.rs:2085event crates/chat-cli/src/cli/kas_acp_relay.rs:2079forwarding unchanged an initialize request the CLI host marker would push past the frame limitforwarding unchanged an initialize request whose metadata is not an objectJSON value is serializableevent crates/chat-cli/src/cli/kas_acp_relay.rs:1688the v3 engine's stdoutreceived a malformed v3 engine authentication callback requestfailed to return the invalid-request response to the v3 enginefailed to forward the queued ACP response to the v3 enginefailed to return the CLI authentication response to the v3 engineinternal error: entered unreachable code: failed to match bindfailed to flush ACP stdoutCLI auth task ended without a responseevent crates/chat-cli/src/cli/kas_acp_relay.rs:895event crates/chat-cli/src/cli/kas_acp_relay.rs:901event crates/chat-cli/src/cli/kas_acp_relay.rs:888trackedv3 engine process scans fell behind; a process detached meanwhile may still be killed at teardownleaving processes detached during the session to run past teardownkeeping detached processes tracked because teardown has started or the v3 engine has exitedevent crates/chat-cli/src/cli/kas_acp_relay.rs:1472event crates/chat-cli/src/cli/kas_acp_relay.rs:1477ACP stdinfailed to forward ACP input to the v3 enginethe session/new requesta spec sessionfailed to forward the ACP response to the v3 enginedropping external response without an exposed v3 engine requestdropping malformed external ACP frameevent crates/chat-cli/src/cli/kas_acp_relay.rs:1307event crates/chat-cli/src/cli/kas_acp_relay.rs:1306event crates/chat-cli/src/cli/kas_acp_relay.rs:1301imported a local session into the v3 engine before loading itno local session import neededfailed to import a local session into the v3 engine/clientCapabilities/_meta/kiro/settingsacp-auth-process-treefailed to spawn the process-tree tracker for the v3 engineevent crates/chat-cli/src/cli/kas_acp_relay.rs:782the v3 engine process-tree tracker changed its intervalevent crates/chat-cli/src/cli/kas_acp_relay.rs:1115timeout_secstimed out draining CLI authentication tasks after relay shutdownmachineIdevent crates/chat-cli/src/cli/kas_acp_relay.rs:1103event crates/chat-cli/src/cli/kas_acp_relay.rs:1106failed to terminate the v3 engine process after relay setup errortimed out reaping the v3 engine process after relay setup errorcould not be checkedcould not be read while an earlier sandbox.json read is stalledcould not be read in timefailed to inspect the v3 engine's exit status without reaping the processevent crates/chat-cli/src/cli/kas_acp_relay.rs:1087cleanup_errorthe v3 engine exited before the ACP relay startedfailed to capture the v3 engine's stdinfailed to capture the v3 engine's stdoutfailed to clean up the v3 engine process after relay failureevent crates/chat-cli/src/cli/kas_acp_relay.rs:1045external ACP stdin closed; draining accepted v3 engine responsesACP stdin reader stopped before reporting its resultfailed to read ACP stdinevent crates/chat-cli/src/cli/kas_acp_relay.rs:1828event crates/chat-cli/src/cli/kas_acp_relay.rs:1840failed to ask the v3 engine for the default modelcould not set chat.defaultModel on the new v3 sessioncould not print the chat.defaultAgent warningevent crates/chat-cli/src/cli/mod.rs:553failed to flush the workspace trust refusal
+@113727974: YesNo You are not logged in. Login now?Login is required to use chatinternal error: entered unreachable code: KMUX launches before session dispatchinternal error: entered unreachable code: logout is dispatched before the host startsinternal error: entered unreachable code: user group commands are resolved before dispatchinternal error: entered unreachable code: settings is dispatched before the host startsinternal error: entered unreachable code: daemon commands are dispatched before the host starts`kiro-cli doctor` has been removed. Run `kiro-cli diagnostic` for system info, or `kiro-cli issue` to report a problem.internal error: entered unreachable code: serve exits before session dispatchengine resolution fills agent_engine for acpfailed to wait for the theme commandfailed to spawn the theme commandreadymissingstalerepairNeededobservationUnknownpackage.jsonevent crates/chat-cli/src/cli/mod.rs:1874event crates/chat-cli/src/cli/mod.rs:1832spawning KAS process--experimental-wasm-modules--transport=stdio--auth=acp-callbacklog file not shared with the engine: only its owner may write its directorylinuxKIRO_CUSTOM_USER_AGENTKIRO_TELEMETRY_IS_INTERNAL_AMAZONCannot resolve the server for the v3 engine: KIRO_KAS_SERVER_PATH is not set and the embedded server is unavailableCannot resolve the node binary for the v3 engine: KIRO_KAS_NODE_PATH is not set and the embedded node binary is unavailableevent crates/chat-cli/src/cli/mod.rs:1261KIRO_AGENT_ENGINEcli_v2.enabled is off on this device; starting V3Warning: sandbox.json requests a local sandbox, which does not apply to a cloud session; its tools run in the cloud sandbox.

@@ -1,0 +1,34 @@
+### /"(_kiro/[A-Za-z_/.]+)"/ 0.66.91=137 0.66.95=141 0.66.102=144 0.66.111=149 0.66.119=151 0.66.127=158 0.66.127h1=158 0.66.145=166 0.66.153=170 0.66.159=170 0.66.168=176 0.66.176=178
+  0.66.91 -> 0.66.95: +['_kiro/contentCollection/settings_changed', '_kiro/memory/export', '_kiro/memory/getImportPrompt', '_kiro/memory/import'] -[]
+  0.66.95 -> 0.66.102: +['_kiro/permissions/presets/add', '_kiro/permissions/presets/list', '_kiro/permissions/presets/remove'] -[]
+  0.66.102 -> 0.66.111: +['_kiro/mcp/elicitation/pending', '_kiro/mcp/elicitation/respond', '_kiro/mcp/identityProvider/signIn', '_kiro/mcp/identityProvider/signOut', '_kiro/permissions/presets/stores'] -[]
+  0.66.111 -> 0.66.119: +['_kiro/job/moveToBackground', '_kiro/session/recordRelationship'] -[]
+  0.66.119 -> 0.66.127: +['_kiro/environment/changed', '_kiro/environment/create_sandbox', '_kiro/environment/delete_sandbox', '_kiro/environment/resume_sandbox', '_kiro/environment/stop_sandbox', '_kiro/environment/update_sandbox', '_kiro/session/recap'] -[]
+  0.66.127h1 -> 0.66.145: +['_kiro/codeReview/', '_kiro/codeReview/changed', '_kiro/codeReview/get', '_kiro/codeReview/list', '_kiro/gateway/removeKey', '_kiro/gateway/setKey', '_kiro/mcp/oauth/clearClientSecret', '_kiro/mcp/oauth/setClientSecret'] -[]
+  0.66.145 -> 0.66.153: +['_kiro/inAppNotifications/changed', '_kiro/mcp/callTool', '_kiro/mcp/cancelCallTool', '_kiro/memory/previewImport'] -[]
+  0.66.159 -> 0.66.168: +['_kiro/codeIntelligence/', '_kiro/compaction/select', '_kiro/hooks/', '_kiro/job/', '_kiro/spec/', '_kiro/toolbox/address'] -[]
+  0.66.168 -> 0.66.176: +['_kiro/events/status', '_kiro/events/unsubscribe'] -[]
+### /"(KIRO_[A-Z0-9_]+)"/ 0.66.91=52 0.66.95=55 0.66.102=54 0.66.111=58 0.66.119=58 0.66.127=57 0.66.127h1=57 0.66.145=58 0.66.153=55 0.66.159=54 0.66.168=59 0.66.176=62
+  0.66.91 -> 0.66.95: +['KIRO_FEATURE_MEMORY_IMPORT_FEATURE_EXTERNAL_ENABLED', 'KIRO_FEATURE_MEMORY_IMPORT_FEATURE_INTERNAL_ENABLED', 'KIRO_SESSION_AWARENESS_READS'] -[]
+  0.66.95 -> 0.66.102: +[] -['KIRO_C2S_TOOL_TIMEOUT_MS']
+  0.66.102 -> 0.66.111: +['KIRO_CREW', 'KIRO_FEATURE_KIRO_CREW_ORIGIN_ENABLED', 'KIRO_FEATURE_SANDBOX_ORG_SETTINGS_ENABLED', 'KIRO_FEATURE_SANDBOX_UNIFIED_RULES_ENABLED'] -[]
+  0.66.119 -> 0.66.127: +[] -['KIRO_FEATURE_SESSION_TITLE_LLM_ENABLED']
+  0.66.127h1 -> 0.66.145: +['KIRO_EXPLORE', 'KIRO_FEATURE_GATEWAY_ATTESTATION_ENABLED', 'KIRO_FEATURE_MODEL_PICKER_ENABLED'] -['KIRO_FEATURE_CONSOLIDATE_DISCLOSURES_ENABLED', 'KIRO_FEATURE_MEMORY_EXTERNAL_ENABLED']
+  0.66.145 -> 0.66.153: +['KIRO_FEATURE_IN_APP_NOTIFICATIONS_ENABLED'] -['KIRO_FEATURE_KIRO_CREW_ORIGIN_ENABLED', 'KIRO_FEATURE_MEMORY_IMPORT_FEATURE_EXTERNAL_ENABLED', 'KIRO_FEATURE_MEMORY_IMPORT_FEATURE_INTERNAL_ENABLED', 'KIRO_FEATURE_MEMORY_QUALITY_ENABLED']
+  0.66.153 -> 0.66.159: +[] -['KIRO_FEATURE_GATEWAY_ATTESTATION_ENABLED']
+  0.66.159 -> 0.66.168: +['KIRO_CONFINED', 'KIRO_FEATURE_MCP_OAUTH_KIRO_CALLBACK_ENABLED', 'KIRO_FEATURE_TURN_TIMESTAMPS', 'KIRO_SNAPSHOT_STORE', 'KIRO_STR_REPLACE', 'KIRO_TEXT_WINDOW'] -['KIRO_FEATURE_BACKGROUND_EXECUTION_ENABLED']
+  0.66.168 -> 0.66.176: +['KIRO_FEATURE_COMPACTION_1M_DEFAULT_PERCENT', 'KIRO_MCP_IDLE_LIMIT_MS', 'KIRO_VSCODE'] -[]
+### /process\.env\.([A-Za-z_0-9]+)/ 0.66.91=77 0.66.95=77 0.66.102=77 0.66.111=79 0.66.119=79 0.66.127=79 0.66.127h1=79 0.66.145=79 0.66.153=79 0.66.159=79 0.66.168=79 0.66.176=79
+  0.66.102 -> 0.66.111: +['ACP_WS_AUTH_TOKEN', 'TMPDIR'] -[]
+### /process\.env\[["']([A-Za-z_0-9]+)/ 0.66.91=0 0.66.95=0 0.66.102=0 0.66.111=0 0.66.119=0 0.66.127=0 0.66.127h1=0 0.66.145=0 0.66.153=0 0.66.159=0 0.66.168=0 0.66.176=0
+### /\b(AB_[A-Z0-9_]+)/ 0.66.91=23 0.66.95=25 0.66.102=25 0.66.111=26 0.66.119=26 0.66.127=24 0.66.127h1=24 0.66.145=24 0.66.153=23 0.66.159=23 0.66.168=25 0.66.176=26
+  0.66.91 -> 0.66.95: +['AB_MEMORY_IMPORT_FEATURE_EXTERNAL', 'AB_MEMORY_IMPORT_FEATURE_INTERNAL'] -[]
+  0.66.102 -> 0.66.111: +['AB_KIRO_CREW_ORIGIN'] -[]
+  0.66.119 -> 0.66.127: +[] -['AB_SYSTEM_PROMPT_MIGRATION', 'AB_UNIFIED_AGENT']
+  0.66.127h1 -> 0.66.145: +['AB_GATEWAY_ATTESTATION', 'AB_MEMORY_MIGRATION_EXTERNAL', 'AB_MEMORY_MIGRATION_INTERNAL_V2'] -['AB_CONSOLIDATE_DISCLOSURES', 'AB_MEMORY_EXTERNAL', 'AB_MEMORY_INTERNAL']
+  0.66.145 -> 0.66.153: +[] -['AB_KIRO_CREW_ORIGIN']
+  0.66.159 -> 0.66.168: +['AB_MCP_OAUTH_KIRO_CALLBACK', 'AB_TURN_TIMESTAMPS'] -[]
+  0.66.168 -> 0.66.176: +['AB_COMPACTION_1M_DEFAULT_PERCENT'] -[]
+### /sessionUpdate:"([a-z_]+)"/ 0.66.91=8 0.66.95=8 0.66.102=8 0.66.111=8 0.66.119=8 0.66.127=8 0.66.127h1=8 0.66.145=8 0.66.153=8 0.66.159=8 0.66.168=9 0.66.176=9
+  0.66.159 -> 0.66.168: +['compaction_update'] -[]
+### /"((?:session|fs|terminal)/[a-z_]+)"/ 0.66.91=21 0.66.95=21 0.66.102=21 0.66.111=21 0.66.119=21 0.66.127=21 0.66.127h1=21 0.66.145=21 0.66.153=21 0.66.159=21 0.66.168=21 0.66.176=21

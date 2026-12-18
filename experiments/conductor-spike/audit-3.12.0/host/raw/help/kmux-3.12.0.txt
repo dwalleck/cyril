@@ -1,0 +1,14 @@
+Open a KMUX Project. Requires the KMUX feature to be enabled
+
+Usage: kiro-cli kmux [OPTIONS]
+
+Options:
+      --resume                  Resume the most recently used Project across all directories
+      --resume-id <PROJECT_ID>  Resume exactly this Project ID across all directories
+      --resume-picker           Choose a Project in the full-screen picker without creating one
+                                [aliases: --list]
+      --agent <AGENT>           Start new sessions in this Project with the given agent
+  -a, --trust-all-tools         Run every session in this Project without asking before tools run,
+                                as KMUX settings' Trust all tools does
+  -v, --verbose...              Increase logging verbosity
+  -h, --help                    Print help

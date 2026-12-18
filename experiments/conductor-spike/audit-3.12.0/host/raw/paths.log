@@ -1,0 +1,115 @@
+3.1.0 host {'source_paths': 415, 'module_tokens': 11, 'method_leads': 14, 'kiro_env': 37, 'upper_snake': 404}
+3.2.0 host {'source_paths': 415, 'module_tokens': 11, 'method_leads': 18, 'kiro_env': 37, 'upper_snake': 400}
+3.2.1 host {'source_paths': 418, 'module_tokens': 11, 'method_leads': 20, 'kiro_env': 36, 'upper_snake': 400}
+3.3.0 host {'source_paths': 418, 'module_tokens': 11, 'method_leads': 20, 'kiro_env': 36, 'upper_snake': 400}
+3.4.0 host {'source_paths': 419, 'module_tokens': 11, 'method_leads': 24, 'kiro_env': 38, 'upper_snake': 402}
+3.5.0 host {'source_paths': 423, 'module_tokens': 11, 'method_leads': 23, 'kiro_env': 39, 'upper_snake': 406}
+3.6.0 host {'source_paths': 360, 'module_tokens': 11, 'method_leads': 29, 'kiro_env': 37, 'upper_snake': 363}
+3.6.2 host {'source_paths': 371, 'module_tokens': 11, 'method_leads': 32, 'kiro_env': 42, 'upper_snake': 366}
+3.7.1 host {'source_paths': 374, 'module_tokens': 11, 'method_leads': 31, 'kiro_env': 42, 'upper_snake': 373}
+3.8.0 host {'source_paths': 374, 'module_tokens': 10, 'method_leads': 31, 'kiro_env': 42, 'upper_snake': 369}
+3.8.1 host {'source_paths': 374, 'module_tokens': 11, 'method_leads': 31, 'kiro_env': 42, 'upper_snake': 367}
+3.8.2 host {'source_paths': 374, 'module_tokens': 11, 'method_leads': 32, 'kiro_env': 42, 'upper_snake': 368}
+3.9.0 host {'source_paths': 379, 'module_tokens': 11, 'method_leads': 34, 'kiro_env': 42, 'upper_snake': 370}
+3.10.0 host {'source_paths': 379, 'module_tokens': 11, 'method_leads': 35, 'kiro_env': 42, 'upper_snake': 373}
+3.10.1 host {'source_paths': 381, 'module_tokens': 12, 'method_leads': 35, 'kiro_env': 42, 'upper_snake': 371}
+3.10.2 host {'source_paths': 384, 'module_tokens': 12, 'method_leads': 36, 'kiro_env': 41, 'upper_snake': 372}
+3.10.3 host {'source_paths': 381, 'module_tokens': 12, 'method_leads': 35, 'kiro_env': 42, 'upper_snake': 370}
+3.11.0 host {'source_paths': 386, 'module_tokens': 12, 'method_leads': 36, 'kiro_env': 43, 'upper_snake': 375}
+3.11.1 host {'source_paths': 392, 'module_tokens': 12, 'method_leads': 38, 'kiro_env': 46, 'upper_snake': 383}
+3.12.0 host {'source_paths': 392, 'module_tokens': 12, 'method_leads': 39, 'kiro_env': 46, 'upper_snake': 386}
+3.1.0->3.2.0 host source_paths: +0 -0
+3.1.0->3.2.0 host module_tokens: +0 -0
+3.1.0->3.2.0 host method_leads: +5 -1
+3.1.0->3.2.0 host kiro_env: +1 -1
+3.1.0->3.2.0 host upper_snake: +8 -12
+3.2.0->3.2.1 host source_paths: +3 -0
+3.2.0->3.2.1 host module_tokens: +0 -0
+3.2.0->3.2.1 host method_leads: +5 -3
+3.2.0->3.2.1 host kiro_env: +0 -1
+3.2.0->3.2.1 host upper_snake: +23 -23
+3.2.1->3.3.0 host source_paths: +0 -0
+3.2.1->3.3.0 host module_tokens: +0 -0
+3.2.1->3.3.0 host method_leads: +3 -3
+3.2.1->3.3.0 host kiro_env: +0 -0
+3.2.1->3.3.0 host upper_snake: +3 -3
+3.3.0->3.4.0 host source_paths: +1 -0
+3.3.0->3.4.0 host module_tokens: +0 -0
+3.3.0->3.4.0 host method_leads: +7 -3
+3.3.0->3.4.0 host kiro_env: +2 -0
+3.3.0->3.4.0 host upper_snake: +5 -3
+3.4.0->3.5.0 host source_paths: +4 -0
+3.4.0->3.5.0 host module_tokens: +0 -0
+3.4.0->3.5.0 host method_leads: +5 -6
+3.4.0->3.5.0 host kiro_env: +3 -2
+3.4.0->3.5.0 host upper_snake: +14 -10
+3.5.0->3.6.0 host source_paths: +21 -84
+3.5.0->3.6.0 host module_tokens: +3 -3
+3.5.0->3.6.0 host method_leads: +10 -4
+3.5.0->3.6.0 host kiro_env: +2 -4
+3.5.0->3.6.0 host upper_snake: +17 -60
+3.6.0->3.6.2 host source_paths: +11 -0
+3.6.0->3.6.2 host module_tokens: +1 -1
+3.6.0->3.6.2 host method_leads: +9 -6
+3.6.0->3.6.2 host kiro_env: +5 -0
+3.6.0->3.6.2 host upper_snake: +7 -4
+3.6.2->3.7.1 host source_paths: +3 -0
+3.6.2->3.7.1 host module_tokens: +1 -1
+3.6.2->3.7.1 host method_leads: +3 -4
+3.6.2->3.7.1 host kiro_env: +1 -1
+3.6.2->3.7.1 host upper_snake: +8 -1
+3.7.1->3.8.0 host source_paths: +0 -0
+3.7.1->3.8.0 host module_tokens: +1 -2
+3.7.1->3.8.0 host method_leads: +4 -4
+3.7.1->3.8.0 host kiro_env: +0 -0
+3.7.1->3.8.0 host upper_snake: +2 -6
+3.8.0->3.8.1 host source_paths: +0 -0
+3.8.0->3.8.1 host module_tokens: +2 -1
+3.8.0->3.8.1 host method_leads: +6 -6
+3.8.0->3.8.1 host kiro_env: +0 -0
+3.8.0->3.8.1 host upper_snake: +0 -2
+3.8.1->3.8.2 host source_paths: +0 -0
+3.8.1->3.8.2 host module_tokens: +1 -1
+3.8.1->3.8.2 host method_leads: +4 -3
+3.8.1->3.8.2 host kiro_env: +0 -0
+3.8.1->3.8.2 host upper_snake: +13 -12
+3.8.2->3.9.0 host source_paths: +11 -6
+3.8.2->3.9.0 host module_tokens: +1 -1
+3.8.2->3.9.0 host method_leads: +10 -8
+3.8.2->3.9.0 host kiro_env: +1 -1
+3.8.2->3.9.0 host upper_snake: +18 -16
+3.9.0->3.10.0 host source_paths: +0 -0
+3.9.0->3.10.0 host module_tokens: +1 -1
+3.9.0->3.10.0 host method_leads: +4 -3
+3.9.0->3.10.0 host kiro_env: +0 -0
+3.9.0->3.10.0 host upper_snake: +4 -1
+3.10.0->3.10.1 host source_paths: +2 -0
+3.10.0->3.10.1 host module_tokens: +2 -1
+3.10.0->3.10.1 host method_leads: +3 -3
+3.10.0->3.10.1 host kiro_env: +0 -0
+3.10.0->3.10.1 host upper_snake: +3 -5
+3.10.1->3.10.2 host source_paths: +3 -0
+3.10.1->3.10.2 host module_tokens: +1 -1
+3.10.1->3.10.2 host method_leads: +4 -3
+3.10.1->3.10.2 host kiro_env: +0 -1
+3.10.1->3.10.2 host upper_snake: +8 -7
+3.10.2->3.10.3 host source_paths: +0 -3
+3.10.2->3.10.3 host module_tokens: +1 -1
+3.10.2->3.10.3 host method_leads: +2 -3
+3.10.2->3.10.3 host kiro_env: +1 -0
+3.10.2->3.10.3 host upper_snake: +6 -8
+3.10.3->3.11.0 host source_paths: +5 -0
+3.10.3->3.11.0 host module_tokens: +1 -1
+3.10.3->3.11.0 host method_leads: +11 -10
+3.10.3->3.11.0 host kiro_env: +3 -2
+3.10.3->3.11.0 host upper_snake: +9 -4
+3.11.0->3.11.1 host source_paths: +6 -0
+3.11.0->3.11.1 host module_tokens: +1 -1
+3.11.0->3.11.1 host method_leads: +9 -7
+3.11.0->3.11.1 host kiro_env: +4 -1
+3.11.0->3.11.1 host upper_snake: +14 -6
+3.11.1->3.12.0 host source_paths: +0 -0
+3.11.1->3.12.0 host module_tokens: +1 -1
+3.11.1->3.12.0 host method_leads: +6 -5
+3.11.1->3.12.0 host kiro_env: +0 -0
+3.11.1->3.12.0 host upper_snake: +5 -2

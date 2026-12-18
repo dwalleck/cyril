@@ -1,0 +1,35 @@
+sess_1a883286-a1ec-4039-9a82-8295f459ce70 · vibe · auto
+Connecting to agent...
+Session created: sess_e50c7529-fb81-40f0-a4e8-0099382d828f
+Session created: sess_1a883286-a1ec-4039-9a82-8295f459ce70
+                         ┌ /usage · Overview ─────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ←/→ or Tab pages · ↑/↓ scroll · Esc close                                                                  │
+                         │Turns               3                                                                                       │
+                         │Successes           3                                                                                       │
+                         │Cancelled           0                                                                                       │
+                         │Errors              0                                                                                       │
+                         │Provider requests   5                                                                                       │
+                         │Retries             2                                                                                       │
+                         │Uncached input      n/a (backend-gated)                                                                     │
+                         │Output tokens       n/a (backend-gated)                                                                     │
+                         │Cache read          n/a (backend-gated)                                                                     │
+                         │Cache write         n/a (backend-gated)                                                                     │
+                         │Cache rate          n/a (backend-gated)                                                                     │
+                         │Average TTFT        3434.7ms                                                                                │
+                         │TTFT tail           7454ms p90 · 7454ms max                                                                 │
+                         │Average duration    3498.7ms                                                                                │
+                         │Duration tail       7508ms p90 · 7508ms max                                                                 │
+                         │Output speed        n/a (backend-gated)                                                                     │
+                         │Credits             0.1418 credits                                                                          │
+                         │Monetary cost       n/a (backend-gated)                                                                     │
+                         │                                                                                                            │
+                         │                                                                                                            │
+                         └────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ > ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│█                                                                                                                                                             │
+│                                                                                                                                                              │
+│                                                                                                                                                              │
+└──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+Context: 1% · Context Files 0%  Session Files 0%  Tools 1%  Prompts 0%  Responses 0%
+---
+fresh process + /load of the S2 session, then /usage (trap 49: HOME-wide ledger)

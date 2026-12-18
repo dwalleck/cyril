@@ -1,0 +1,48 @@
+Add or replace a configured server
+
+Usage: kiro-cli mcp add [OPTIONS]
+
+Options:
+      --name <NAME>
+          Name for the server (optional when registry is configured - shows interactive menu)
+
+      --scope <SCOPE>
+          Scope. This parameter is only meaningful in the absence of agent name
+          
+          [possible values: default, workspace, global]
+
+      --command <COMMAND>
+          The command used to launch the server (required for stdio servers, not needed for registry
+          or HTTP servers)
+
+      --url <URL>
+          The URL for HTTP-based MCP server communication (required for HTTP servers)
+
+      --args <ARGS>
+          Arguments to pass to the command. Can be provided as:
+          
+          1. Multiple --args flags: --args arg1 --args arg2 --args "arg,with,commas"
+          2. Comma-separated with escaping: --args "arg1,arg2,arg,with,commas"
+          3. JSON array format: --args '["arg1", "arg2", "arg,with,commas"]'
+
+      --agent <AGENT>
+          Where to add the server to. If an agent name is not supplied, the changes shall be made to
+          the global mcp.json
+
+      --env <ENV>
+          Environment variables to use when launching the server
+
+      --timeout <TIMEOUT>
+          Server launch timeout, in milliseconds
+
+      --disabled
+          Whether the server should be disabled (not loaded)
+
+      --force
+          Overwrite an existing server with the same name
+
+  -v, --verbose...
+          Increase logging verbosity
+
+  -h, --help
+          Print help (see a summary with '-h')

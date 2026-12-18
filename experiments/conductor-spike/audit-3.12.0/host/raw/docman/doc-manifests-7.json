@@ -1,0 +1,1950 @@
+{
+ "path": "/home/dwalleck/.local/share/kiro-research/binaries/3.6.2/extracted/kirocli/bin/kiro-cli",
+ "manifests": [
+  [
+   "2026-11-18T09:56:14.907896",
+   107
+  ]
+ ],
+ "documents": {
+  "commands/acp.md": {
+   "title": "kiro-cli acp",
+   "validated": "2026-04-02",
+   "status": "validated",
+   "category": "command",
+   "description": "Start the Agent Client Protocol (ACP) agent for programmatic client integration",
+   "file": "acp.md",
+   "keywords": [
+    "acp",
+    "agent-client-protocol",
+    "protocol",
+    "integration",
+    "api",
+    "headless"
+   ]
+  },
+  "commands/agent.md": {
+   "title": "kiro-cli agent",
+   "validated": "2026-02-11",
+   "status": "validated",
+   "category": "command",
+   "description": "Manage agent configurations including list, validate, create, edit, migrate, upgrade, and set-default operations",
+   "file": "agent.md",
+   "keywords": [
+    "agent",
+    "config",
+    "manage",
+    "validate",
+    "create",
+    "description",
+    "upgrade",
+    "universal",
+    "migration",
+    "dry-run"
+   ]
+  },
+  "commands/chat.md": {
+   "title": "kiro-cli chat",
+   "validated": "2026-06-04",
+   "status": "validated",
+   "category": "command",
+   "description": "Start AI assistant session with support for agents, models, tool trust, and conversation management",
+   "file": "chat.md",
+   "keywords": [
+    "chat",
+    "conversation",
+    "agent",
+    "model",
+    "effort",
+    "interactive",
+    "headless",
+    "mcp",
+    "log",
+    "logging",
+    "history",
+    "KIRO_LOG_NO_COLOR",
+    "KIRO_HOME",
+    "KIRO_DATA_DIR",
+    "config-directory",
+    "list",
+    "enterprise",
+    "AppLocker",
+    "trust-all-tools"
+   ]
+  },
+  "commands/diagnostic.md": {
+   "title": "kiro-cli diagnostic",
+   "validated": "2026-04-09",
+   "status": "validated",
+   "category": "command",
+   "description": "Run diagnostic tests and generate system information report for troubleshooting",
+   "file": "diagnostic.md",
+   "keywords": [
+    "diagnostic",
+    "diagnostics",
+    "test",
+    "troubleshoot",
+    "debug",
+    "system"
+   ]
+  },
+  "commands/login.md": {
+   "title": "kiro-cli login",
+   "validated": "2026-04-16",
+   "status": "validated",
+   "category": "command",
+   "description": "Authenticate with Kiro CLI service using Builder ID or Identity Center",
+   "file": "login.md",
+   "keywords": [
+    "login",
+    "auth",
+    "authentication",
+    "builder-id",
+    "identity-center",
+    "govcloud",
+    "device-flow",
+    "remote",
+    "headless"
+   ]
+  },
+  "commands/logout.md": {
+   "title": "kiro-cli logout",
+   "validated": "2025-12-19",
+   "status": "validated",
+   "category": "command",
+   "description": "Sign out of Kiro CLI service and clear authentication credentials",
+   "file": "logout.md",
+   "keywords": [
+    "logout",
+    "signout",
+    "clear",
+    "credentials"
+   ]
+  },
+  "commands/mcp.md": {
+   "title": "kiro-cli mcp",
+   "validated": "2026-01-28",
+   "status": "validated",
+   "category": "command",
+   "description": "Manage Model Context Protocol servers with add, remove, list, import, status, and idp operations",
+   "file": "mcp.md",
+   "keywords": [
+    "mcp",
+    "servers",
+    "protocol",
+    "manage",
+    "idp",
+    "organization sign-in",
+    "enterprise-managed authorization",
+    "ema",
+    "id-jag",
+    "okta"
+   ]
+  },
+  "commands/settings.md": {
+   "title": "kiro-cli settings",
+   "validated": "2026-11-05",
+   "status": "draft",
+   "category": "command",
+   "description": "Configure Kiro CLI behavior with get, set, list, open, and delete operations",
+   "file": "settings.md",
+   "keywords": [
+    "settings",
+    "config",
+    "configure",
+    "preferences"
+   ]
+  },
+  "commands/update.md": {
+   "title": "kiro-cli update",
+   "validated": "2026-07-18",
+   "status": "validated",
+   "category": "command",
+   "description": "Check for and install Kiro CLI updates",
+   "file": "update.md",
+   "keywords": [
+    "update",
+    "upgrade",
+    "version",
+    "auto-update",
+    "self-update"
+   ]
+  },
+  "commands/whoami.md": {
+   "title": "kiro-cli whoami",
+   "validated": "2025-12-19",
+   "status": "validated",
+   "category": "command",
+   "description": "Display current login session information including user and authentication method",
+   "file": "whoami.md",
+   "keywords": [
+    "whoami",
+    "user",
+    "login",
+    "info",
+    "status"
+   ]
+  },
+  "features/agent-configuration.md": {
+   "title": "Agent Configuration",
+   "validated": "2026-07-31",
+   "status": "validated",
+   "category": "feature",
+   "description": "Complete guide to agent configuration format including tools, settings, resources, hooks, and MCP servers",
+   "file": "agent-configuration.md",
+   "keywords": [
+    "agent",
+    "configuration",
+    "json",
+    "tools",
+    "settings",
+    "resources",
+    "hooks",
+    "mcp",
+    "keyboardShortcut",
+    "welcomeMessage",
+    "skill",
+    "denyByDefault",
+    "allowedCommands",
+    "oauth",
+    "clientId",
+    "clientSecret",
+    "registry",
+    "web_fetch",
+    "trusted",
+    "blocked",
+    "disableInheritingDefaultResources",
+    "forceAuth",
+    "redirectUri",
+    "env",
+    "headers"
+   ]
+  },
+  "features/api-key-authentication.md": {
+   "title": "API Key Authentication",
+   "validated": "2026-08-12",
+   "status": "validated",
+   "category": "feature",
+   "description": "Authenticate using KIRO_API_KEY environment variable for headless and CI/CD workflows",
+   "file": "api-key-authentication.md",
+   "keywords": [
+    "api-key",
+    "authentication",
+    "headless",
+    "ci",
+    "cd",
+    "automation",
+    "KIRO_API_KEY",
+    "non-interactive"
+   ]
+  },
+  "features/classic-vs-tui.md": {
+   "title": "Classic Mode vs New TUI",
+   "validated": "2026-08-11",
+   "status": "validated",
+   "category": "feature",
+   "description": "Differences between classic mode (V1) and the new TUI experience, including what changed, what's new, and how to switch",
+   "file": "classic-vs-tui.md",
+   "keywords": [
+    "classic",
+    "tui",
+    "v1",
+    "v2",
+    "migration",
+    "legacy",
+    "differences",
+    "new"
+   ]
+  },
+  "features/code-intelligence.md": {
+   "title": "Code Intelligence",
+   "validated": "2026-01-27",
+   "status": "validated",
+   "category": "feature",
+   "description": "Code understanding with tree-sitter (built-in) and LSP integration (optional) for symbol search, pattern matching, and codebase exploration",
+   "file": "code-intelligence.md",
+   "keywords": [
+    "code",
+    "intelligence",
+    "lsp",
+    "semantic",
+    "symbols",
+    "references",
+    "tree-sitter",
+    "pattern",
+    "ast",
+    "codebase-overview"
+   ]
+  },
+  "features/config-hot-reload.md": {
+   "title": "Config Hot-Reload",
+   "validated": "2026-06-22",
+   "status": "validated",
+   "category": "feature",
+   "description": "Live reload of agent configs and MCP servers without restarting or losing conversation context",
+   "file": "config-hot-reload.md",
+   "keywords": [
+    "hot-reload",
+    "reload",
+    "live",
+    "config",
+    "agent",
+    "mcp",
+    "servers",
+    "watch",
+    "file",
+    "change",
+    "edit",
+    "reconcile"
+   ]
+  },
+  "features/default-settings.md": {
+   "title": "Default settings (KIRO_DEFAULT_SETTINGS)",
+   "validated": "2026-11-02",
+   "status": "validated",
+   "category": "feature",
+   "description": "Load a root-owned, read-only file of default settings that your own cli.json and workspace settings override",
+   "file": "default-settings.md",
+   "keywords": [
+    "default settings",
+    "KIRO_DEFAULT_SETTINGS",
+    "managed settings",
+    "cloudshell",
+    "cli.json",
+    "precedence",
+    "read-only"
+   ]
+  },
+  "features/error-recovery.md": {
+   "title": "Error Recovery",
+   "validated": "2026-06-02",
+   "status": "validated",
+   "category": "feature",
+   "description": "Automatic retry and error handling for model response failures",
+   "file": "error-recovery.md",
+   "keywords": [
+    "error",
+    "retry",
+    "empty response",
+    "failure",
+    "recovery",
+    "resilience"
+   ]
+  },
+  "features/exit-codes.md": {
+   "title": "Exit Codes",
+   "validated": "2026-04-09",
+   "status": "validated",
+   "category": "feature",
+   "description": "Exit codes returned by kiro-cli commands for scripting and automation",
+   "file": "exit-codes.md",
+   "keywords": [
+    "exit",
+    "code",
+    "status",
+    "automation",
+    "scripting",
+    "CI",
+    "headless"
+   ]
+  },
+  "features/hooks.md": {
+   "title": "Hooks System",
+   "validated": "2026-07-14",
+   "status": "validated",
+   "category": "feature",
+   "description": "Execute commands at trigger points with JSON input/output and exit code control",
+   "file": "hooks.md",
+   "keywords": [
+    "hooks",
+    "commands",
+    "triggers",
+    "context",
+    "dynamic",
+    "exit",
+    "stdin",
+    "stop",
+    "assistant_response",
+    "KIRO_SESSION_ID",
+    "array",
+    "universal"
+   ]
+  },
+  "features/keyboard-shortcuts.md": {
+   "title": "Keyboard Shortcuts",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "feature",
+   "description": "Readline-style keyboard shortcuts for text editing in the chat prompt",
+   "file": "keyboard-shortcuts.md",
+   "keywords": [
+    "keyboard",
+    "shortcuts",
+    "readline",
+    "emacs",
+    "editing",
+    "kill ring",
+    "yank",
+    "delete",
+    "navigation"
+   ]
+  },
+  "features/knowledge-management.md": {
+   "title": "Knowledge Management",
+   "validated": "2025-12-22",
+   "status": "validated",
+   "category": "feature",
+   "description": "Persistent knowledge base with semantic search, agent isolation, and auto-sync capabilities",
+   "file": "knowledge-management.md",
+   "keywords": [
+    "knowledge",
+    "base",
+    "semantic",
+    "search",
+    "persistent",
+    "agent",
+    "isolation"
+   ]
+  },
+  "features/managed-settings.md": {
+   "title": "Turning Off the V2 Agent (Managed Settings)",
+   "validated": "2026-11-18",
+   "status": "validated",
+   "category": "feature",
+   "description": "How administrators turn off the legacy V2 agent on a device with cli_v2.enabled in managed-settings.json",
+   "file": "managed-settings.md",
+   "keywords": [
+    "managed settings",
+    "managed-settings.json",
+    "administrator",
+    "MDM",
+    "Group Policy",
+    "enterprise",
+    "cli_v2.enabled",
+    "V2",
+    "V3",
+    "disable",
+    "block",
+    "exit code 5",
+    "-32001",
+    "rules"
+   ]
+  },
+  "features/mcp-registry.md": {
+   "title": "MCP Registry",
+   "validated": "2026-07-02",
+   "status": "validated",
+   "category": "feature",
+   "description": "Enterprise MCP server security allowing administrators to control which servers users can access",
+   "file": "mcp-registry.md",
+   "keywords": [
+    "mcp",
+    "registry",
+    "security",
+    "enterprise",
+    "admin",
+    "pro",
+    "governance",
+    "env",
+    "headers",
+    "timeout",
+    "override",
+    "oauth",
+    "clientId",
+    "clientSecret",
+    "redirectUri"
+   ]
+  },
+  "features/model-refusal-alerts.md": {
+   "title": "Model Refusal Alerts",
+   "validated": "2026-07-24",
+   "status": "validated",
+   "category": "feature",
+   "description": "How Kiro CLI surfaces model content-policy refusals and content-filtered responses to users",
+   "file": "model-refusal-alerts.md",
+   "keywords": [
+    "refusal",
+    "content filter",
+    "content policy",
+    "model error",
+    "blocked",
+    "alert",
+    "stop reason"
+   ]
+  },
+  "features/planning-agent.md": {
+   "title": "Planning Agent",
+   "validated": "2026-06-23",
+   "status": "validated",
+   "category": "feature",
+   "description": "Built-in agent that transforms ideas into structured implementation plans with requirements gathering and task breakdown",
+   "file": "planning-agent.md",
+   "keywords": [
+    "planning",
+    "agent",
+    "plan",
+    "requirements",
+    "tasks",
+    "workflow",
+    "loop",
+    "stuck",
+    "unavailable tools"
+   ]
+  },
+  "features/rate-limit-errors.md": {
+   "title": "Rate Limit and Capacity Errors",
+   "validated": "2026-07-15",
+   "status": "validated",
+   "category": "feature",
+   "description": "How Kiro CLI surfaces throttling, model overload, and monthly usage limit errors",
+   "file": "rate-limit-errors.md",
+   "keywords": [
+    "rate limit",
+    "throttling",
+    "model overloaded",
+    "monthly limit",
+    "capacity",
+    "error",
+    "transient alert"
+   ]
+  },
+  "features/research-surveys.md": {
+   "title": "Research Surveys",
+   "validated": "2026-06-03",
+   "status": "validated",
+   "category": "feature",
+   "description": "Optional in-session feedback surveys to help improve Kiro CLI",
+   "file": "research-surveys.md",
+   "keywords": [
+    "survey",
+    "feedback",
+    "rating",
+    "research",
+    "telemetry",
+    "ctrl+y"
+   ]
+  },
+  "features/reverse-search.md": {
+   "title": "Reverse Search",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "feature",
+   "description": "Search command history interactively with Ctrl+R",
+   "file": "reverse-search.md",
+   "keywords": [
+    "history",
+    "search",
+    "ctrl-r",
+    "reverse",
+    "incremental",
+    "readline"
+   ]
+  },
+  "features/session-management.md": {
+   "title": "Session Management",
+   "validated": "2026-05-23",
+   "status": "validated",
+   "category": "feature",
+   "description": "Automatic session saving, resumption, and file-based storage",
+   "file": "session-management.md",
+   "keywords": [
+    "session",
+    "save",
+    "load",
+    "resume",
+    "auto-save",
+    "storage",
+    "history",
+    "conversation",
+    "KIRO_SESSION_ID",
+    "environment",
+    "list"
+   ]
+  },
+  "features/shell-escape.md": {
+   "title": "Shell Escape",
+   "validated": "2026-08-12",
+   "status": "validated",
+   "category": "feature",
+   "description": "Run shell commands directly from the prompt using !command syntax with full interactive support",
+   "file": "shell-escape.md",
+   "keywords": [
+    "shell",
+    "escape",
+    "bang",
+    "command",
+    "terminal",
+    "interactive",
+    "pty",
+    "mwinit",
+    "ssh",
+    "sudo"
+   ]
+  },
+  "features/skills.md": {
+   "title": "Skills",
+   "validated": "2026-08-12",
+   "status": "validated",
+   "category": "feature",
+   "description": "Reusable prompt templates invocable as slash commands from .kiro/skills/",
+   "file": "skills.md",
+   "keywords": [
+    "skill",
+    "skills",
+    "slash command",
+    "prompt",
+    "template",
+    "SKILL.md",
+    "frontmatter"
+   ]
+  },
+  "features/steering-files.md": {
+   "title": "steering-files",
+   "validated": "2026-04-28",
+   "status": "validated",
+   "category": "feature",
+   "description": "Markdown files that provide persistent instructions and rules to guide agent behavior across sessions",
+   "file": "steering-files.md",
+   "keywords": [
+    "steering",
+    "rules",
+    "instructions",
+    "context",
+    "guidelines",
+    "conventions",
+    "kiro",
+    "configuration"
+   ]
+  },
+  "features/trust-configuration.md": {
+   "title": "Trust Configuration",
+   "validated": "2026-06-13",
+   "status": "validated",
+   "category": "feature",
+   "description": "Configure tool auto-approval at session, agent, and directory levels",
+   "file": "trust-configuration.md",
+   "keywords": [
+    "trust",
+    "auto-approve",
+    "allowedTools",
+    "permissions",
+    "tools",
+    "security",
+    "batch",
+    "cascade",
+    "web_fetch",
+    "url",
+    "trusted",
+    "blocked",
+    "rejection",
+    "feedback",
+    "drill-in"
+   ]
+  },
+  "features/voice-mode.md": {
+   "title": "Voice Mode",
+   "validated": "2026-08-05",
+   "status": "draft",
+   "category": "feature",
+   "description": "Hands-free speech-to-text input using local Whisper transcription, engine-agnostic across V2 and KAS",
+   "file": "voice-mode.md",
+   "keywords": [
+    "voice",
+    "speech",
+    "transcription",
+    "whisper",
+    "microphone",
+    "hands-free",
+    "dictation",
+    "audio",
+    "recording",
+    "ptt",
+    "push-to-talk",
+    "remote",
+    "cloud"
+   ]
+  },
+  "settings/api-service-settings.md": {
+   "title": "API and Service Settings",
+   "validated": "2026-10-12",
+   "status": "validated",
+   "category": "settings-group",
+   "description": "Settings for API timeouts and service endpoint configurations",
+   "file": "api-service-settings.md",
+   "keywords": [
+    "settings",
+    "api",
+    "timeout",
+    "service",
+    "network",
+    "endpoint",
+    "codewhisperer",
+    "oidc"
+   ]
+  },
+  "settings/auto-expand-tool-output.md": {
+   "title": "chat.autoExpandToolOutput",
+   "validated": "2026-08-12",
+   "status": "validated",
+   "category": "setting",
+   "description": "Always show full tool output inline without truncation",
+   "file": "auto-expand-tool-output.md",
+   "keywords": [
+    "setting",
+    "tool",
+    "output",
+    "expand",
+    "truncate",
+    "verbose"
+   ]
+  },
+  "settings/chat-ui-settings.md": {
+   "title": "Chat UI and Application Settings",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "settings-group",
+   "description": "Settings for chat interface mode, data cleanup, and auto-updates",
+   "file": "chat-ui-settings.md",
+   "keywords": [
+    "settings",
+    "chat",
+    "ui",
+    "tui",
+    "legacy",
+    "cleanup",
+    "autoupdate"
+   ]
+  },
+  "settings/default-agent.md": {
+   "title": "chat.defaultAgent",
+   "validated": "2026-04-09",
+   "status": "validated",
+   "category": "setting",
+   "description": "Set default agent configuration for new chat sessions",
+   "file": "default-agent.md",
+   "keywords": [
+    "setting",
+    "agent",
+    "default",
+    "configuration"
+   ]
+  },
+  "settings/default-model.md": {
+   "title": "chat.defaultModel",
+   "validated": "2026-07-20",
+   "status": "validated",
+   "category": "setting",
+   "description": "Set default AI model for new chat sessions",
+   "file": "default-model.md",
+   "keywords": [
+    "setting",
+    "model",
+    "default",
+    "ai",
+    "switch"
+   ]
+  },
+  "settings/disable-inheriting-default-resources.md": {
+   "title": "chat.disableInheritingDefaultResources",
+   "validated": "2026-06-25",
+   "status": "validated",
+   "category": "setting",
+   "description": "Disable automatic inheritance of default resources in custom agents",
+   "file": "disable-inheriting-default-resources.md",
+   "keywords": [
+    "setting",
+    "agent",
+    "resources",
+    "inheritance",
+    "steering",
+    "skills",
+    "AGENTS.md",
+    "custom agent"
+   ]
+  },
+  "settings/greeting-setting.md": {
+   "title": "chat.greeting.enabled",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "setting",
+   "description": "Control whether the welcome screen displays when starting a chat session",
+   "file": "greeting-setting.md",
+   "keywords": [
+    "setting",
+    "greeting",
+    "welcome",
+    "startup",
+    "banner"
+   ]
+  },
+  "settings/knowledge-base-settings.md": {
+   "title": "Knowledge Base Settings",
+   "validated": "2026-04-09",
+   "status": "validated",
+   "category": "settings-group",
+   "description": "Settings for knowledge base functionality and indexing",
+   "file": "knowledge-base-settings.md",
+   "keywords": [
+    "settings",
+    "knowledge",
+    "base",
+    "indexing",
+    "patterns"
+   ]
+  },
+  "settings/notification-settings.md": {
+   "title": "Notification Settings",
+   "validated": "2026-08-12",
+   "status": "validated",
+   "category": "settings-group",
+   "description": "Settings for terminal notifications when responses complete or approval is needed",
+   "file": "notification-settings.md",
+   "keywords": [
+    "settings",
+    "notifications",
+    "bell",
+    "osc9",
+    "terminal",
+    "alert"
+   ]
+  },
+  "settings/session-recap.md": {
+   "title": "chat.enableSessionRecap",
+   "validated": "2026-11-10",
+   "status": "draft",
+   "category": "setting",
+   "description": "Show a short recap of the session above the prompt when you return to the terminal after being away",
+   "file": "session-recap.md",
+   "keywords": [
+    "setting",
+    "recap",
+    "summary",
+    "away",
+    "focus",
+    "prompt",
+    "resume",
+    "kas"
+   ]
+  },
+  "settings/show-thinking-tips.md": {
+   "title": "chat.showThinkingTips",
+   "validated": "2026-09-02",
+   "status": "validated",
+   "category": "setting",
+   "description": "Show or hide the feature tip below the thinking indicator while waiting",
+   "file": "show-thinking-tips.md",
+   "keywords": [
+    "setting",
+    "thinking",
+    "tips",
+    "indicator",
+    "waiting",
+    "display",
+    "hint"
+   ]
+  },
+  "settings/show-thinking.md": {
+   "title": "chat.showThinking",
+   "validated": "2026-09-02",
+   "status": "validated",
+   "category": "setting",
+   "description": "Control how agent reasoning blocks are displayed in chat",
+   "file": "show-thinking.md",
+   "keywords": [
+    "setting",
+    "thinking",
+    "reasoning",
+    "extended thinking",
+    "debug",
+    "collapsed",
+    "expanded",
+    "comfort messages"
+   ]
+  },
+  "settings/telemetry-privacy-settings.md": {
+   "title": "Telemetry and Privacy Settings",
+   "validated": "2026-04-09",
+   "status": "validated",
+   "category": "settings-group",
+   "description": "Settings for telemetry collection and privacy controls",
+   "file": "telemetry-privacy-settings.md",
+   "keywords": [
+    "settings",
+    "telemetry",
+    "privacy",
+    "analytics"
+   ]
+  },
+  "settings/terminal-title.md": {
+   "title": "chat.terminalTitle",
+   "validated": "2026-06-05",
+   "status": "validated",
+   "category": "setting",
+   "description": "Update terminal window title with session info",
+   "file": "terminal-title.md",
+   "keywords": [
+    "setting",
+    "terminal",
+    "title",
+    "window",
+    "tab",
+    "display",
+    "OSC"
+   ]
+  },
+  "settings/tool-search-settings.md": {
+   "title": "toolSearch",
+   "validated": "2026-07-29",
+   "status": "validated",
+   "category": "setting",
+   "description": "Configure tool search for on-demand MCP tool discovery",
+   "file": "tool-search-settings.md",
+   "keywords": [
+    "setting",
+    "tool",
+    "search",
+    "mcp",
+    "discovery",
+    "threshold",
+    "enabled",
+    "minPct",
+    "minTokens"
+   ]
+  },
+  "settings/trust-all-confirmation.md": {
+   "title": "chat.disableTrustAllConfirmation",
+   "validated": "2026-08-12",
+   "status": "validated",
+   "category": "setting",
+   "description": "Skip the trust-all-tools confirmation gate on startup",
+   "file": "trust-all-confirmation.md",
+   "keywords": [
+    "setting",
+    "trust",
+    "tools",
+    "confirmation",
+    "gate",
+    "startup"
+   ]
+  },
+  "settings/voice-settings.md": {
+   "title": "Voice Settings",
+   "validated": "2026-08-05",
+   "status": "draft",
+   "category": "setting",
+   "description": "Configuration options for voice input including model size, timeouts, language, and remote server",
+   "file": "voice-settings.md",
+   "keywords": [
+    "voice",
+    "settings",
+    "whisper",
+    "model",
+    "timeout",
+    "language",
+    "transcription",
+    "microphone",
+    "autosubmit",
+    "partial",
+    "server"
+   ]
+  },
+  "slash-commands/agent-create.md": {
+   "title": "/agent create",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Create a new agent configuration",
+   "file": "agent-create.md",
+   "keywords": [
+    "agent",
+    "create",
+    "new",
+    "configuration",
+    "profile"
+   ]
+  },
+  "slash-commands/agent-edit.md": {
+   "title": "/agent edit",
+   "validated": "2026-04-09",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Edit an existing agent configuration",
+   "file": "agent-edit.md",
+   "keywords": [
+    "agent",
+    "edit",
+    "modify",
+    "configuration"
+   ]
+  },
+  "slash-commands/agent-swap.md": {
+   "title": "/agent",
+   "validated": "2026-06-16",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Switch to different agent configuration during chat session",
+   "file": "agent-swap.md",
+   "keywords": [
+    "agent",
+    "switch",
+    "swap",
+    "profile",
+    "description",
+    "model",
+    "autocomplete",
+    "display-name",
+    "built-in",
+    "global",
+    "workspace"
+   ]
+  },
+  "slash-commands/changelog.md": {
+   "title": "/changelog",
+   "validated": "2026-05-14",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "View recent Kiro CLI release notes and updates",
+   "file": "changelog.md",
+   "keywords": [
+    "changelog",
+    "release",
+    "notes",
+    "updates",
+    "version",
+    "history",
+    "news",
+    "features"
+   ]
+  },
+  "slash-commands/chat-load.md": {
+   "title": "/chat load",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Load previously saved conversation from file to resume session",
+   "file": "chat-load.md",
+   "keywords": [
+    "chat",
+    "load",
+    "import",
+    "restore",
+    "resume",
+    "session",
+    "zip",
+    "json"
+   ]
+  },
+  "slash-commands/chat-new.md": {
+   "title": "/chat new",
+   "validated": "2026-03-22",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Start a fresh conversation without restarting the CLI",
+   "file": "chat-new.md",
+   "keywords": [
+    "chat",
+    "new",
+    "fresh",
+    "conversation",
+    "reset",
+    "start over"
+   ]
+  },
+  "slash-commands/chat-save.md": {
+   "title": "/chat save",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Save current conversation to file for later resumption",
+   "file": "chat-save.md",
+   "keywords": [
+    "chat",
+    "save",
+    "export",
+    "persist",
+    "session"
+   ]
+  },
+  "slash-commands/clear.md": {
+   "title": "/clear",
+   "validated": "2026-05-06",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Clear the conversation history within the current session",
+   "file": "clear.md",
+   "keywords": [
+    "clear",
+    "erase",
+    "reset",
+    "history"
+   ]
+  },
+  "slash-commands/code.md": {
+   "title": "/code",
+   "validated": "2026-06-04",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Manage code intelligence with init, status, logs, overview, and summary subcommands",
+   "file": "code.md",
+   "keywords": [
+    "code",
+    "lsp",
+    "intelligence",
+    "init",
+    "status",
+    "logs",
+    "overview",
+    "summary",
+    "documentation"
+   ]
+  },
+  "slash-commands/compact.md": {
+   "title": "/compact",
+   "validated": "2026-04-09",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Summarize conversation history to free context space while preserving essential information",
+   "file": "compact.md",
+   "keywords": [
+    "compact",
+    "summarize",
+    "context",
+    "memory",
+    "history",
+    "compress"
+   ]
+  },
+  "slash-commands/context.md": {
+   "title": "/context",
+   "validated": "2026-07-29",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "View context window usage and manage context files with add, remove, show, and clear operations",
+   "file": "context.md",
+   "keywords": [
+    "context",
+    "files",
+    "usage",
+    "tokens",
+    "window",
+    "manage",
+    "percentage",
+    "skill",
+    "tools",
+    "breakdown"
+   ]
+  },
+  "slash-commands/copy.md": {
+   "title": "/copy",
+   "validated": "2026-11-12",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Copy the latest or Nth-latest response, or the last N messages, to the system clipboard",
+   "file": "copy.md",
+   "keywords": [
+    "copy",
+    "clipboard",
+    "response",
+    "output",
+    "previous",
+    "nth"
+   ]
+  },
+  "slash-commands/editor.md": {
+   "title": "/editor",
+   "validated": "2026-04-08",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Open $EDITOR to compose a multi-line prompt",
+   "file": "editor.md",
+   "keywords": [
+    "editor",
+    "compose",
+    "multi-line",
+    "prompt",
+    "EDITOR",
+    "VISUAL"
+   ]
+  },
+  "slash-commands/effort.md": {
+   "title": "/effort",
+   "validated": "2026-07-20",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Set reasoning effort level for the current model",
+   "file": "effort.md",
+   "keywords": [
+    "effort",
+    "reasoning",
+    "low",
+    "medium",
+    "high",
+    "model",
+    "performance",
+    "output_config",
+    "reasoning.effort",
+    "default",
+    "set-current-as-default"
+   ]
+  },
+  "slash-commands/feedback.md": {
+   "title": "feedback",
+   "validated": "2026-04-08",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Submit feedback, request features, or report issues",
+   "file": "feedback.md",
+   "keywords": [
+    "feedback",
+    "issue",
+    "bug",
+    "feature",
+    "request",
+    "report"
+   ]
+  },
+  "slash-commands/goal.md": {
+   "title": "/goal",
+   "validated": "2026-08-13",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Set a goal with validation criteria for iterative agent completion",
+   "file": "goal.md",
+   "keywords": [
+    "goal",
+    "iterate",
+    "loop",
+    "validation",
+    "criteria",
+    "complete",
+    "autonomous",
+    "agent",
+    "retry",
+    "failure"
+   ]
+  },
+  "slash-commands/guide.md": {
+   "title": "/guide",
+   "validated": "2026-04-08",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Switch to the guide agent for help with Kiro CLI features and commands",
+   "file": "guide.md",
+   "keywords": [
+    "guide",
+    "help",
+    "agent",
+    "documentation",
+    "questions",
+    "kiro_guide"
+   ]
+  },
+  "slash-commands/help.md": {
+   "title": "/help",
+   "validated": "2026-04-08",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Show all available slash commands with descriptions and usage",
+   "file": "help.md",
+   "keywords": [
+    "help",
+    "commands",
+    "list",
+    "usage"
+   ]
+  },
+  "slash-commands/hooks.md": {
+   "title": "/hooks",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "View configured hooks in a searchable panel",
+   "file": "hooks.md",
+   "keywords": [
+    "hooks",
+    "context",
+    "commands",
+    "triggers",
+    "stop",
+    "panel"
+   ]
+  },
+  "slash-commands/knowledge.md": {
+   "title": "/knowledge",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Manage knowledge base with add, remove, show, update, clear, and cancel operations",
+   "file": "knowledge.md",
+   "keywords": [
+    "knowledge",
+    "base",
+    "semantic",
+    "manage",
+    "index"
+   ]
+  },
+  "slash-commands/mcp.md": {
+   "title": "/mcp",
+   "validated": "2026-06-29",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "View MCP server status, authentication requirements, and available tools",
+   "file": "mcp.md",
+   "keywords": [
+    "mcp",
+    "servers",
+    "status",
+    "auth",
+    "tools",
+    "governance",
+    "add",
+    "remove",
+    "persist",
+    "oauth",
+    "authenticate",
+    "clipboard",
+    "logout",
+    "cancel-auth",
+    "force-auth",
+    "reauth",
+    "credentials",
+    "organization sign-in",
+    "idp",
+    "enterprise-managed authorization",
+    "sign out"
+   ]
+  },
+  "slash-commands/model.md": {
+   "title": "/model",
+   "validated": "2026-07-29",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Select AI model for current conversation session",
+   "file": "model.md",
+   "keywords": [
+    "model",
+    "ai",
+    "claude",
+    "select",
+    "switch",
+    "autocomplete",
+    "default",
+    "set-current-as-default",
+    "context"
+   ]
+  },
+  "slash-commands/paste.md": {
+   "title": "/paste",
+   "validated": "2026-04-09",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Paste image from system clipboard into conversation for vision model analysis",
+   "file": "paste.md",
+   "keywords": [
+    "paste",
+    "clipboard",
+    "image",
+    "screenshot",
+    "vision"
+   ]
+  },
+  "slash-commands/plan.md": {
+   "title": "/plan",
+   "validated": "2025-12-19",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Switch to Plan agent for breaking down ideas into implementation plans",
+   "file": "plan.md",
+   "keywords": [
+    "plan",
+    "planning",
+    "agent",
+    "breakdown"
+   ]
+  },
+  "slash-commands/prompts.md": {
+   "title": "/prompts",
+   "validated": "2026-07-22",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Select and execute available prompts from MCP servers and local files",
+   "file": "prompts.md",
+   "keywords": [
+    "prompts",
+    "mcp",
+    "template",
+    "reusable",
+    "select",
+    "at-sign",
+    "@"
+   ]
+  },
+  "slash-commands/quit.md": {
+   "title": "quit",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Exit the chat session and return to terminal",
+   "file": "quit.md",
+   "keywords": [
+    "quit",
+    "exit",
+    "close",
+    "leave"
+   ]
+  },
+  "slash-commands/recap.md": {
+   "title": "/recap",
+   "validated": "2026-11-05",
+   "status": "draft",
+   "category": "slash_command",
+   "description": "Show a short recap of the current session above the prompt",
+   "file": "recap.md",
+   "keywords": [
+    "recap",
+    "summary",
+    "session",
+    "away",
+    "resume"
+   ]
+  },
+  "slash-commands/reply.md": {
+   "title": "/reply",
+   "validated": "2025-12-19",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Open $EDITOR with most recent assistant message quoted for reply",
+   "file": "reply.md",
+   "keywords": [
+    "reply",
+    "editor",
+    "quote",
+    "response"
+   ]
+  },
+  "slash-commands/rewind.md": {
+   "title": "/rewind",
+   "validated": "2026-06-08",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Fork conversation at an earlier turn to explore a different path",
+   "file": "rewind.md",
+   "keywords": [
+    "rewind",
+    "fork",
+    "branch",
+    "undo",
+    "history",
+    "turn",
+    "rollback",
+    "session"
+   ]
+  },
+  "slash-commands/settings.md": {
+   "title": "/settings",
+   "validated": "2026-11-02",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Open the settings menu to configure theme, keybindings, terminal, and other preferences",
+   "file": "settings.md",
+   "keywords": [
+    "settings",
+    "preferences",
+    "config",
+    "theme",
+    "keybindings",
+    "terminal",
+    "history",
+    "verbosity",
+    "output details",
+    "output style",
+    "configure",
+    "multi-line",
+    "shift-enter",
+    "tmux",
+    "title",
+    "display",
+    "ascii",
+    "accessibility"
+   ]
+  },
+  "slash-commands/spawn.md": {
+   "title": "/spawn",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Spawn a new agent session with a task to run in parallel",
+   "file": "spawn.md",
+   "keywords": [
+    "spawn",
+    "session",
+    "parallel",
+    "agent",
+    "task",
+    "background"
+   ]
+  },
+  "slash-commands/stats.md": {
+   "title": "/stats",
+   "validated": "2026-05-05",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Show request IDs and timings for debugging slow turns",
+   "file": "stats.md",
+   "keywords": [
+    "stats",
+    "performance",
+    "debugging",
+    "latency",
+    "request-id",
+    "timing"
+   ]
+  },
+  "slash-commands/theme.md": {
+   "title": "/theme",
+   "validated": "2026-11-12",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Select and customize terminal colors, or enable experimental Themes 2.0 for themes and palettes",
+   "file": "theme.md",
+   "keywords": [
+    "theme",
+    "colors",
+    "classic",
+    "themes",
+    "palettes",
+    "base16",
+    "monokai-alt",
+    "dark",
+    "light",
+    "safe",
+    "auto",
+    "custom",
+    "appearance",
+    "prompt",
+    "diff",
+    "chat.theme",
+    "NO_COLOR",
+    "KIRO_THEME",
+    "KIRO_THEME_VARIANT",
+    "KIRO_TERMINAL_THEME"
+   ]
+  },
+  "slash-commands/title.md": {
+   "title": "/title",
+   "validated": "2026-06-03",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Set, clear, or show the terminal window title for the current session",
+   "file": "title.md",
+   "keywords": [
+    "title",
+    "terminal",
+    "window",
+    "OSC",
+    "session",
+    "workspace",
+    "display"
+   ]
+  },
+  "slash-commands/tools.md": {
+   "title": "/tools",
+   "validated": "2026-06-09",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "View available tools and manage tool permissions with trust, untrust, and reset operations",
+   "file": "tools.md",
+   "keywords": [
+    "tools",
+    "permissions",
+    "trust",
+    "approve",
+    "governance",
+    "web-tools",
+    "disabled"
+   ]
+  },
+  "slash-commands/transcript.md": {
+   "title": "/transcript",
+   "validated": "2026-05-27",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "View or save the full conversation transcript in multiple formats",
+   "file": "transcript.md",
+   "keywords": [
+    "transcript",
+    "conversation",
+    "pager",
+    "review",
+    "history",
+    "less",
+    "save",
+    "export",
+    "plaintext",
+    "json",
+    "markdown"
+   ]
+  },
+  "slash-commands/usage.md": {
+   "title": "/usage",
+   "validated": "2026-06-29",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Show account-level usage limits, add-on credits, and subscription plan information",
+   "file": "usage.md",
+   "keywords": [
+    "usage",
+    "billing",
+    "credits",
+    "plan",
+    "limits",
+    "subscription",
+    "add-on",
+    "overages",
+    "pooled"
+   ]
+  },
+  "slash-commands/voice.md": {
+   "title": "/voice",
+   "validated": "2026-07-30",
+   "status": "validated",
+   "category": "slash_command",
+   "description": "Start voice input using local Whisper speech-to-text transcription",
+   "file": "voice.md",
+   "keywords": [
+    "voice",
+    "speech",
+    "whisper",
+    "microphone",
+    "dictation",
+    "ptt",
+    "push-to-talk",
+    "recording",
+    "integrity",
+    "sha256"
+   ]
+  },
+  "tools/code.md": {
+   "title": "code",
+   "validated": "2026-05-06",
+   "status": "validated",
+   "category": "tool",
+   "description": "Code intelligence with tree-sitter (built-in) and LSP (optional) for symbol search, pattern matching, and codebase exploration",
+   "file": "code.md",
+   "keywords": [
+    "code",
+    "lsp",
+    "symbols",
+    "references",
+    "definition",
+    "diagnostics",
+    "intelligence",
+    "tree-sitter",
+    "pattern",
+    "ast",
+    "codebase-overview",
+    "permissions"
+   ]
+  },
+  "tools/glob.md": {
+   "title": "glob",
+   "validated": "2025-12-19",
+   "status": "validated",
+   "category": "tool",
+   "description": "Find files and directories matching glob patterns with .gitignore support",
+   "file": "glob.md",
+   "keywords": [
+    "glob",
+    "find",
+    "files",
+    "pattern",
+    "search",
+    "wildcard"
+   ]
+  },
+  "tools/goal.md": {
+   "title": "goal",
+   "validated": "2026-06-05",
+   "status": "validated",
+   "category": "tool",
+   "description": "Built-in tool for signaling goal completion or checking progress",
+   "file": "goal.md",
+   "keywords": [
+    "goal",
+    "complete",
+    "iteration",
+    "loop",
+    "verification",
+    "retry",
+    "failure"
+   ]
+  },
+  "tools/grep.md": {
+   "title": "grep",
+   "validated": "2025-12-19",
+   "status": "validated",
+   "category": "tool",
+   "description": "Fast regex pattern search in files with configurable output modes and limits",
+   "file": "grep.md",
+   "keywords": [
+    "grep",
+    "search",
+    "regex",
+    "pattern",
+    "find",
+    "text"
+   ]
+  },
+  "tools/introspect.md": {
+   "title": "introspect",
+   "validated": "2026-04-08",
+   "status": "validated",
+   "category": "tool",
+   "description": "Self-awareness tool providing information about Kiro CLI capabilities and documentation",
+   "file": "introspect.md",
+   "keywords": [
+    "introspect",
+    "help",
+    "documentation",
+    "capabilities",
+    "features",
+    "search"
+   ]
+  },
+  "tools/knowledge.md": {
+   "title": "knowledge",
+   "validated": "2026-04-09",
+   "status": "validated",
+   "category": "tool",
+   "description": "Store and retrieve information across chat sessions with semantic search capabilities",
+   "file": "knowledge.md",
+   "keywords": [
+    "knowledge",
+    "store",
+    "search",
+    "semantic",
+    "persistent",
+    "memory"
+   ]
+  },
+  "tools/read.md": {
+   "title": "read",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "tool",
+   "description": "Read files, directories, and images with support for line ranges and batch operations",
+   "file": "read.md",
+   "keywords": [
+    "fs_read",
+    "read",
+    "file",
+    "directory",
+    "image",
+    "batch",
+    "line",
+    "offset",
+    "limit",
+    "trust",
+    "permission"
+   ]
+  },
+  "tools/session-management.md": {
+   "title": "session-management",
+   "validated": "2026-07-22",
+   "status": "validated",
+   "category": "tool",
+   "description": "Agent-to-agent orchestration tool for spawning sessions, managing groups, and controlling lifecycle",
+   "file": "session-management.md",
+   "keywords": [
+    "session",
+    "orchestration",
+    "spawn",
+    "group",
+    "agent",
+    "interrupt",
+    "revive",
+    "persistent"
+   ]
+  },
+  "tools/shell.md": {
+   "title": "shell",
+   "validated": "2026-04-08",
+   "status": "validated",
+   "category": "tool",
+   "description": "Execute shell commands with output capture. Also known as execute_bash (legacy alias).",
+   "file": "shell.md",
+   "keywords": [
+    "execute_bash",
+    "shell",
+    "bash",
+    "command",
+    "terminal",
+    "run",
+    "working_dir"
+   ]
+  },
+  "tools/subagent.md": {
+   "title": "subagent",
+   "validated": "2026-06-22",
+   "status": "validated",
+   "category": "tool",
+   "description": "Spawn and coordinate multiple AI agents in a pipeline (DAG) with dependency management",
+   "file": "subagent.md",
+   "keywords": [
+    "subagent",
+    "agent_crew",
+    "crew",
+    "pipeline",
+    "DAG",
+    "stages",
+    "parallel",
+    "blocking",
+    "use_subagent",
+    "trust",
+    "turn-limit",
+    "fail-fast"
+   ]
+  },
+  "tools/summary.md": {
+   "title": "summary",
+   "validated": "2026-06-25",
+   "status": "validated",
+   "category": "tool",
+   "description": "Mandatory subagent tool for reporting task results back to the main agent",
+   "file": "summary.md",
+   "keywords": [
+    "summary",
+    "subagent",
+    "task",
+    "result",
+    "report",
+    "agent-crew",
+    "pipeline",
+    "mandatory"
+   ]
+  },
+  "tools/switch-to-execution.md": {
+   "title": "switch_to_execution",
+   "validated": "2025-12-19",
+   "status": "validated",
+   "category": "tool",
+   "description": "Internal tool for execution mode transitions (not user-facing)",
+   "file": "switch-to-execution.md",
+   "keywords": [
+    "switch",
+    "execution",
+    "internal",
+    "mode"
+   ]
+  },
+  "tools/task.md": {
+   "title": "task",
+   "validated": "2026-04-08",
+   "status": "validated",
+   "category": "tool",
+   "description": "Task list tool for tracking multi-step work with create, complete, add, remove, and list commands",
+   "file": "task.md",
+   "keywords": [
+    "todo_list",
+    "todo",
+    "task",
+    "task_list",
+    "plan",
+    "checklist",
+    "tracking"
+   ]
+  },
+  "tools/tool-search.md": {
+   "title": "tool_search",
+   "validated": "2026-07-29",
+   "status": "validated",
+   "category": "tool",
+   "description": "Find and load MCP tools on demand to reduce context window usage",
+   "file": "tool-search.md",
+   "keywords": [
+    "tool",
+    "search",
+    "mcp",
+    "discovery",
+    "load",
+    "context",
+    "bm25"
+   ]
+  },
+  "tools/use-aws.md": {
+   "title": "use_aws",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "tool",
+   "description": "Make AWS CLI API calls with service, operation, and parameters",
+   "file": "use-aws.md",
+   "keywords": [
+    "use_aws",
+    "aws",
+    "cli",
+    "api",
+    "cloud",
+    "readonly",
+    "auto-approve"
+   ]
+  },
+  "tools/web-fetch.md": {
+   "title": "web_fetch",
+   "validated": "2026-06-09",
+   "status": "validated",
+   "category": "tool",
+   "description": "Fetch and extract content from specific URLs with selective, truncated, or full modes",
+   "file": "web-fetch.md",
+   "keywords": [
+    "web_fetch",
+    "fetch",
+    "url",
+    "web",
+    "content",
+    "extract",
+    "governance",
+    "enterprise"
+   ]
+  },
+  "tools/web-search.md": {
+   "title": "web_search",
+   "validated": "2026-06-09",
+   "status": "validated",
+   "category": "tool",
+   "description": "Search the web for current information with automatic source citation",
+   "file": "web-search.md",
+   "keywords": [
+    "web_search",
+    "search",
+    "web",
+    "internet",
+    "research",
+    "governance",
+    "enterprise"
+   ]
+  },
+  "tools/write.md": {
+   "title": "write",
+   "validated": "2026-04-24",
+   "status": "validated",
+   "category": "tool",
+   "description": "Create and modify text files with create, strReplace, and insert operations",
+   "file": "write.md",
+   "keywords": [
+    "fs_write",
+    "write",
+    "create",
+    "edit",
+    "modify",
+    "file",
+    "strReplace",
+    "insert",
+    "append",
+    "replaceAll",
+    "trust",
+    "permission"
+   ]
+  }
+ }
+}

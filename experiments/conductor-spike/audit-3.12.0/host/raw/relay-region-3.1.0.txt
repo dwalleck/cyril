@@ -1,0 +1,57 @@
+@105160042: exit 1
+@105160054: log_verbose "[ROOT] Running as root with required flags"
+@105160115: if [ ! -L "$0" ]; then
+@105160139: # if path is not a symlink, find relatively
+@105160184: VSCODE_PATH="$(dirname "$0")/.."
+@105160217: else
+@105160223: if command -v readlink >/dev/null; then
+@105160265: # if readlink exists, follow the symlink and find relatively
+@105160328: VSCODE_PATH="$(dirname "$(readlink -f "$0")")/.."
+@105160379: else
+@105160386: # else use the standard install location
+@105160429: VSCODE_PATH="/usr/share/kiro"
+@105160467: # Fall back to standard locations when no IDE binary sits beside this script,
+@105160545: # as when the router is installed on its own at /usr/local/bin/kiro
+@105160613: if [ ! -x "$VSCODE_PATH/kiro" ]; then
+@105160652: for path in "/usr/share/kiro" "/opt/kiro" "/usr/local/share/kiro"; do
+@105160724: if [ -x "$path/kiro" ]; then
+@105160756: VSCODE_PATH="$path"
+@105160779: log_verbose "[PATH] Found IDE: $VSCODE_PATH (fallback location)"
+@105160847: break
+@105160859: done
+@105160865: if [ ! -x "$VSCODE_PATH/kiro" ]; then
+@105160905: if [ -n "$fallback" ] && [ -x "$CLI" ]; then
+@105160953: log_verbose "[ROUTE] IDE not available, falling back to CLI"
+@105161017: log_verbose "[EXEC] CLI: $CLI $*"
+@105161054: exec "$CLI" "$@"
+@105161078: log_verbose "[ERROR] IDE not found"
+@105161116: echo "Error: Kiro IDE not found in /usr/share/kiro, /opt/kiro or /usr/local/share/kiro" >&2
+@105161210: exit 1
+@105161221: else
+@105161227: log_verbose "[PATH] Found IDE: $VSCODE_PATH"
+@105161276: ELECTRON="$VSCODE_PATH/kiro"
+@105161305: CLI="$VSCODE_PATH/resources/app/out/cli.js"
+@105161349: log_verbose "[EXEC] IDE: $ELECTRON $CLI $*"
+@105161393: ELECTRON_RUN_AS_NODE=1 "$ELECTRON" "$CLI" "$@"
+@105161440: exit $?
+@105161448: event crates/chat-cli/src/cli/integrations.rs:198chat_cli::cli::integrationscrates/chat-cli/src/cli/integrations.rskiro router is up to datekiro-routerkiro-router-temp.shNot installedInstalledInstalled!
+@105161651: The 'kiro' command now routes between CLI and IDE. Use 'kiro set-default cli' to make CLI the default.Not installed
+@105161767: Uninstalled!
+@105161780: /_meta/kirosessionSourceremoteevent crates/chat-cli/src/cli/kas_acp_relay.rs:1858chat_cli::cli::kas_acp_relayelapsed_secscrates/chat-cli/src/cli/kas_acp_relay.rsthe v3 engine's stdin is closedslow write to the v3 engine's stdin is still in progressfailed to spawn ACP stdout writerfailed to register SIGINT handlerfailed to register SIGTERM handlerfailed to register SIGHUP handlerevent crates/chat-cli/src/cli/kas_acp_relay.rs:695the v3 engine process-tree tracker panickedfailed to reap the v3 engine process after clean exitfailed to reap the v3 engine processfailed to terminate the complete process tree for the v3 enginetimed out reaping the v3 engine process after clean exittimed out reaping the v3 engine process after SIGKILLfailed to inspect the v3 engine process before process-tree trackingfailed to serialize the authentication response for the v3 engineevent crates/chat-cli/src/cli/kas_acp_relay.rs:1954event crates/chat-cli/src/cli/kas_acp_relay.rs:1960forwarding unchanged an initialize request the CLI host marker would push past the frame limitforwarding unchanged an initialize request whose metadata is not an objectJSON value is serializableevent crates/chat-cli/src/cli/kas_acp_relay.rs:1734the v3 engine's stdoutreceived a malformed v3 engine authentication callback requestfailed to return the invalid-request response to the v3 enginefailed to forward the v3 engine's output to ACP stdoutfailed to forward the queued ACP response to the v3 enginefailed to return the CLI authentication response to the v3 engineinternal error: entered unreachable code: failed to match bindfailed to flush ACP stdoutCLI auth task ended without a responseevent crates/chat-cli/src/cli/kas_acp_relay.rs:1671event crates/chat-cli/src/cli/kas_acp_relay.rs:1666ACP stdinfailed to forward ACP input to the v3 enginefailed to forward the ACP response to the v3 enginedropping external response without an exposed v3 engine requestdropping malformed external ACP frameevent crates/chat-cli/src/cli/kas_acp_relay.rs:1602event crates/chat-cli/src/cli/kas_acp_relay.rs:1608event crates/chat-cli/src/cli/kas_acp_relay.rs:1607imported a local session into the v3 engine before loading itno local session import neededfailed to import a local session into the v3 enginefailed to signal the v3 engine process groupacp-auth-process-treefailed to spawn the process-tree tracker for the v3 engineevent crates/chat-cli/src/cli/kas_acp_relay.rs:808the v3 engine process-tree tracker changed its intervalevent crates/chat-cli/src/cli/kas_acp_relay.rs:1382timeout_secstimed out draining CLI authentication tasks after relay shutdownmachineIdfailed to signal a tracked descendant process of the v3 engine by pidfdfailed to signal a tracked descendant process of the v3 engineevent crates/chat-cli/src/cli/kas_acp_relay.rs:1365event crates/chat-cli/src/cli/kas_acp_relay.rs:1368failed to terminate the v3 engine process after relay setup errortimed out reaping the v3 engine process after relay setup errorfailed to inspect the v3 engine's exit status without reaping the processevent crates/chat-cli/src/cli/kas_acp_relay.rs:1349cleanup_errorthe v3 engine exited before the ACP relay startedfailed to capture the v3 engine's stdinfailed to capture the v3 engine's stdoutfailed to clean up the v3 engine process after relay failureevent crates/chat-cli/src/cli/kas_acp_relay.rs:1307external ACP stdin closed; draining accepted v3 engine responsesACP stdin reader stopped before reporting its resultfailed to read ACP stdinYesNo You are not logged in. Login now?Login is required to use chatinternal error: entered unreachable code: user group commands are resolved before dispatch`kiro-cli doctor` has been removed. Run `kiro-cli diagnostic` for system info, or `kiro-cli issue` to report a problem.engine resolution fills agent_engine for acpWarning: sandbox.json requests a sandbox, but `kiro-cli acp` does not apply sandbox isolation on this launch path.
+@105165724: readymissingstaleunavailablerepairNeededobservationUnknownpackage.jsonevent crates/chat-cli/src/cli/mod.rs:1503Warning: sandbox.json requests a sandbox, but `kiro-cli serve` does not apply sandbox isolation on this launch path.
+@105165952: --experimental-wasm-modules--transport=ws--auth=acp-callbackACP_WS_PORTlinuxKIRO_CUSTOM_USER_AGENTKIRO_TELEMETRY_IS_INTERNAL_AMAZONCannot resolve the server for the v3 engine: KIRO_KAS_SERVER_PATH is not set and the embedded server is unavailableCannot resolve the node binary for the v3 engine: KIRO_KAS_NODE_PATH is not set and the embedded node binary is unavailableWarning: sandbox.json requests a local sandbox, which does not apply to a cloud session; its tools run in the cloud sandbox.
+@105166446: --cloud/--repo start a new cloud session and cannot be combined with --resume/--resume-id; to continue a cloud session pass only --resume-id <id>--sandbox applies to local sessions and cannot be combined with --cloudInvalid owned-process control tokenOwned Windows process control is only available on Windows--Owned Windows KAS supervision is only available on Windows--agent--model--trust-all-tools--trust-toolsevent crates/chat-cli/src/cli/mod.rs:1455event crates/chat-cli/src/cli/mod.rs:1413spawning KAS process--transport=stdiolog file not shared with the engine: only its owner may write its directory--auth-method is only supported with --agent-engine=v3--login is not supported with --auth-method=client, which leaves sign-in to the ACP client--sessions requires an interactive terminal and cannot run with --no-interactive or piped stdinThe v3 engine is currently not supported on this system.--resume-picker requires an interactive terminal and cannot run with --no-interactive or piped stdin--sessions requires the TUI, but TUI assets are not available in this build--sessions requires an interactive TUI supported by the current platformmemory.enabledread_onlyread_writeChangelog for all versions:
+@105167656: No changelog information available.
+@105167692:   No changes recorded for this version.
+@105167732: ChangedFixedAdded--repo--cloudevent crates/chat-cli/src/cli/mod.rs:1884host_logging_readyCommand being ranhost_os_readylogs dir must be setkiro-chat.loghttps://kiro.dev/docs/cli/mcp/security/
+@105167924: No MCP server configurations found.
+@105168002: \,Failed to parse arguments as JSON array. Expected format: '["arg1", "arg2", "arg,with,commas"]'
+@105168103:  Interactive mode: Select servers to add (you can add multiple servers, press ESC when done)
+@105168201:  Agent configuration updated successfully
+@105168243: Check your network connection and try again.
+@105168289: Registry contains invalid data. Contact your administrator.
+@105168350: { "mcpServers": {} }Press (
+@105168383: ) to navigate 
+@105168399:  Enter(
+@105168409: ) to add a server
+@105168437: Cannot specify both --agent and --scopeevent crates/chat-cli/src/cli/mcp.rs:820chat_cli::cli::mcpcrates/chat-cli/src/cli/mcp.rsFailed to check MCP configuration, defaulting to disabled

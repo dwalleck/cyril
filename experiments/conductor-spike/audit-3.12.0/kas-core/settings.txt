@@ -1,0 +1,61 @@
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.1.0/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2387 chars, keys=61
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.2.0/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2515 chars, keys=62
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.2.1/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2561 chars, keys=63
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.4.0/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2561 chars, keys=63
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.5.0/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2561 chars, keys=63
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.6.0/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2568 chars, keys=62
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.6.2/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2568 chars, keys=62
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.7.1/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2593 chars, keys=63
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.9.0/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2624 chars, keys=64
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.10.0/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2856 chars, keys=69
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.10.3/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=2850 chars, keys=69
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+### /home/dwalleck/.local/share/kiro-research/kas-carves/3.12.0/node_modules/@kiro/agent/dist/server/acp-server.js
+  block=3071 chars, keys=74
+  known-extra-keys: "c2s","verifyFirstWorkflow","sessionRecap","steeringReminders","memoryEnable","userMemoryOptIn","evalStrategy","evalTreatments"
+
+=== 3.1.0 -> 3.2.0: +['contentCollection']  -[]
+
+=== 3.2.0 -> 3.2.1: +['mode']  -[]
+
+=== 3.2.1 -> 3.4.0: +[]  -[]
+
+=== 3.4.0 -> 3.5.0: +[]  -[]
+
+=== 3.5.0 -> 3.6.0: +['autoMoveToBackground']  -['mode', 'unifiedAgent']
+
+=== 3.6.0 -> 3.6.2: +[]  -[]
+
+=== 3.6.2 -> 3.7.1: +['codeReview']  -[]
+
+=== 3.7.1 -> 3.9.0: +['launch']  -[]
+
+=== 3.9.0 -> 3.10.0: +['isContentCollectionOptIn', 'local', 'localSessions', 'maxChildren', 'maxDepth']  -[]
+
+=== 3.10.0 -> 3.10.3: +['instructions']  -['backgroundExecution']
+
+=== 3.10.3 -> 3.12.0: +['approveForMe', 'breakerConsecutiveSteps', 'breakerTotalBlocks', 'conductor', 'lastLineVerdict']  -[]
+
+--- last block ---
+Fd=E.object({enabled:E.boolean()});a(sJ,"createToolConfigSchema");JEc=sJ({minPct:E.number().min(0).max(100).optional(),minTokens:E.number().min(0).optional(),neverDefer:E.array(E.string()).optional()}),YEc=sJ({includePatterns:E.array(E.string()).optional(),excludePatterns:E.array(E.string()).optional(),maxFiles:E.number().min(1).optional(),chunkSize:E.number().min(64).optional(),chunkOverlap:E.number().min(0).optional(),indexType:E.enum(["fast","best","accurate"]).optional()}),k1t=0,LKe=80,qI=LKe,RDi=Object.freeze({min:k1t,max:LKe,default:qI}),ADi=E.number().finite().min(k1t).max(LKe),JHn=4e3,FKe=E.string().max(JHn),KHn=sJ({autoCompactionThreshold:ADi.optional(),excludePercent:E.number().min(0).max(100).optional(),excludeMessages:E.number().min(0).optional(),instructions:FKe.optional()}),XEc=sJ({maxBytes:E.number().int().min(1).optional()}),Oye=["low","medium","high","xhigh","max"],ZEc=sJ({creatorEffort:E.string().optional()}),QEc=sJ({launch:E.string().optional()}),eTc=1e3,YHn=18e5,tTc=E.number().int().min(eTc).max(YHn).optional(),IDi=sJ({commandTimeoutMs:tTc}),PDi=50,x1t=1,C1t=500,nTc=E.object({deliveryLimit:E.number().int().optional()}),MDi=100,R1t=1,A1t=1e3,NDi=2,I1t=1,P1t=10,rTc=E.object({maxChildren:E.number().int().optional(),maxDepth:E.number().int().optional()}),M1t=10,N1t=100,iTc=E.object({breakerConsecutiveSteps:E.number().int().optional(),breakerTotalBlocks:E.number().int().optional(),lastLineVerdict:E.boolean().optional()}),ODi="_kiro/terminal/settings_changed",DDi=E.object({terminal:IDi.strict()}).strict(),LDi=sJ({isContentCollectionOptIn:E.boolean().optional()}),FDi="_kiro/contentCollection/settings_changed",$Di=E.object({contentCollection:LDi}),UDi=E.object({memory:VOi.optional(),_parallelTasks:Fd.optional(),_steeringReminders:Fd.optional(),_sessionRecap:Fd.optional(),_suggestedPrompts:Fd.optional(),_requirementAnalyzer:Fd.optional(),_c2s:Fd.optional(),_quickSpec:Fd.optional(),_subagent:Fd.optional(),_delegate:Fd.optional(),tangentMode:Fd.optional(),disableAutoCompaction:Fd.optional(),codeIntelligence:Fd.optional(),codeReview:QEc.optional(),checkpoint:Fd.optional(),semanticReview:Fd.optional(),fta:Fd.optional(),goal:Fd.optional(),workflows:ZEc.optional(),sessionTools:E.object({awareness:Fd.optional(),messaging:Fd.optional(),cloud:Fd.optional(),local:Fd.optional(),conductor:Fd.optional()}).optional(),universalBackgroundTool:sJ({autoMoveToBackground:E.boolean().optional()}).optional(),vibeToDefaultV2Routing:Fd.optional(),validation:Fd.optional(),cascade:Fd.optional(),specPlan:Fd.extend({workflow:E.enum(["quick","full"]).optional(),skipClarification:E.boolean().optional()}).optional(),steeringSupervisor:Fd.optional(),infraSafetyMonitor:Fd.optional(),infraSafetyEnforce:Fd.optional(),_providerPowers:Fd.optional(),toolSearch:JEc.optional(),knowledge:YEc.optional(),sessionEviction:XEc.optional(),compaction:KHn.optional(),terminal:IDi.optional(),sendMessage:nTc.optional(),localSessions:rTc.optional(),approveForMe:iTc.optional(),contentCollection:LDi.optional()}),BDi=UDi.catchall(E.unknown()),oTc=new Map(Objec

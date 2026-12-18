@@ -1,0 +1,14 @@
+downloading https://desktop-release.q.us-east-1.amazonaws.com/3.6.1/kirocli-x86_64-linux.tar.zst
+curl: (28) Operation timed out after 1200001 milliseconds with 114894425 out of 124694967 bytes received
+sha256 1f402d5ed42a78047e202acc5ab4ef906d3f3a6fb813066ae659a760e5491e99
+manifest is for 3.12.0, not 3.6.1: sha recorded, not verified
+BUILD_DATE=2026-11-25T03:00:55.110434+00:00
+BUILD_HASH=b608ee21b4e2e46d3362fa6431150a793add5ffc
+BUILD_TARGET_TRIPLE=x86_64-unknown-linux-gnu
+BUILD_VERSION=3.6.1
+
+total 203772
+drwxr-xr-x 1 dwalleck dwalleck        16 Nov 24 21:14 .
+drwxr-xr-x 1 dwalleck dwalleck        58 Nov 24 21:14 ..
+-rwxr-xr-x 1 dwalleck dwalleck 208659144 Nov 24 21:13 kiro-cli
+ACQUIRE-OK 3.6.1

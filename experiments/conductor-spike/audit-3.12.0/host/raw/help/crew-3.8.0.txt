@@ -1,0 +1,13 @@
+Launch Kiro Crew, installing it if it is not already installed
+
+Usage: kiro-cli crew [OPTIONS] [ARGS]...
+
+Arguments:
+  [ARGS]...  Arguments forwarded to the Kiro Crew CLI
+
+Options:
+  -y, --yes         Install Kiro Crew without prompting if it is not already installed. Only applies
+                    before the first trailing argument; use "--" to forward a literal --yes to Kiro
+                    Crew
+  -v, --verbose...  Increase logging verbosity
+  -h, --help        Print help

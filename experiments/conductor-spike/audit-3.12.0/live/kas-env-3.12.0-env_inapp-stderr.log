@@ -1,0 +1,28 @@
+[INFO] kas.server.starting {"product":"KAS (Kiro Agent Server)","version":"0.66.176"}
+[INFO] acp.workspace_trust.resolved {"workspaceTrusted":true}
+[INFO] Auth: --auth=acp-callback (host-mediated refresh via _kiro/auth/getAccessToken)
+[INFO] acp.content_collection.resolved {"enabled":false}
+[INFO] sandbox.remote.call_payload.intake {"enabled":false}
+[DEBUG] [ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/settings/account-written
+[DEBUG] configuration.cloudLayerAssertions.restated {"assertions":0}
+[INFO] [AgentTelemetry] Initialized {"serviceName":"kiroAgent"}
+[DEBUG] [ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/steering
+[DEBUG] [ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/agents
+[DEBUG] [ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/workflows
+[DEBUG] fs.workflow.recipeCatalog.refreshShared.start {"system":"fs","trigger":"startup"}
+[INFO] [KiroAgent] MCP subsystem initialized
+[DEBUG] fs.workflow.recipes.readDir.start {"system":"fs","tier":"user"}
+[ERROR] (node:39335) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[INFO] fs.workflow.recipes.readDir.ok {"system":"fs","tier":"user","durationMs":3}
+[DEBUG] fs.workflow.recipes.readDir.start {"system":"fs","tier":"cloud"}
+[INFO] fs.workflow.recipes.readDir.ok {"system":"fs","tier":"cloud","durationMs":15}
+[INFO] fs.workflow.recipeCatalog.refreshShared.ok {"system":"fs","trigger":"startup","durationMs":25}
+[DEBUG] [ConfigFileWatcher] Reseating sentinel: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v → /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro (target: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/settings/account-written)
+[DEBUG] [ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/settings/account-written
+[DEBUG] [ConfigFileWatcher] Reseating sentinel: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v → /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro (target: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/steering)
+[DEBUG] [ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/steering
+[DEBUG] [ConfigFileWatcher] Reseating sentinel: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v → /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro (target: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/agents)
+[DEBUG] [ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/agents
+[DEBUG] [ConfigFileWatcher] Reseating sentinel: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v → /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro (target: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/workflows)
+[DEBUG] [ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/live/tmp/env_inapp-home-3t_t689v/.kiro/workflows

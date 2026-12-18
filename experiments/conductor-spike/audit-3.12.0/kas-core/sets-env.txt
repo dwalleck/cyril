@@ -1,0 +1,24 @@
+### /["`](--[a-z][a-z0-9-]+)/ 0.66.91=144 0.66.95=153 0.66.102=154 0.66.111=154 0.66.119=158 0.66.127=159 0.66.127h1=159 0.66.145=179 0.66.153=187 0.66.159=187 0.66.168=188 0.66.176=188
+  0.66.91 -> 0.66.95: +['--bind-try', '--config-env', '--exec-path', '--git-dir', '--namespace', '--perms', '--remount-ro', '--ro-bind-try', '--super-prefix', '--work-tree'] -['--follow']
+  0.66.95 -> 0.66.102: +['--home-dir'] -[]
+  0.66.111 -> 0.66.119: +['--acl-state-dir', '--admin', '--interactive', '--max-old-space-size'] -[]
+  0.66.119 -> 0.66.127: +['--workspace-trust'] -[]
+  0.66.127h1 -> 0.66.145: +['--abbrev-ref', '--config', '--dev-bind-try', '--dst-prefix', '--end-of-options', '--error-unmatch', '--eval', '--format', '--name-only', '--no-color', '--no-env-file', '--no-ext-diff', '--no-install', '--no-textconv', '--porcelain', '--short', '--show-toplevel', '--src-prefix', '--untracked-files', '--verify'] -[]
+  0.66.145 -> 0.66.153: +['--directory', '--exclude-standard', '--ignore-submodules', '--ignored', '--no-renames', '--others', '--relative', '--show-prefix'] -[]
+  0.66.159 -> 0.66.168: +['--seccomp'] -[]
+### /\b(ACP_[A-Z_]+)/ 0.66.91=2 0.66.95=2 0.66.102=2 0.66.111=3 0.66.119=3 0.66.127=3 0.66.127h1=3 0.66.145=3 0.66.153=3 0.66.159=3 0.66.168=3 0.66.176=3
+  0.66.102 -> 0.66.111: +['ACP_WS_AUTH_TOKEN'] -[]
+### /\b(KIRO_[A-Z0-9_]+)/ 0.66.91=77 0.66.95=80 0.66.102=79 0.66.111=83 0.66.119=83 0.66.127=82 0.66.127h1=82 0.66.145=83 0.66.153=80 0.66.159=79 0.66.168=84 0.66.176=87
+  0.66.91 -> 0.66.95: +['KIRO_FEATURE_MEMORY_IMPORT_FEATURE_EXTERNAL_ENABLED', 'KIRO_FEATURE_MEMORY_IMPORT_FEATURE_INTERNAL_ENABLED', 'KIRO_SESSION_AWARENESS_READS'] -[]
+  0.66.95 -> 0.66.102: +[] -['KIRO_C2S_TOOL_TIMEOUT_MS']
+  0.66.102 -> 0.66.111: +['KIRO_CREW', 'KIRO_FEATURE_KIRO_CREW_ORIGIN_ENABLED', 'KIRO_FEATURE_SANDBOX_ORG_SETTINGS_ENABLED', 'KIRO_FEATURE_SANDBOX_UNIFIED_RULES_ENABLED'] -[]
+  0.66.119 -> 0.66.127: +[] -['KIRO_FEATURE_SESSION_TITLE_LLM_ENABLED']
+  0.66.127h1 -> 0.66.145: +['KIRO_EXPLORE', 'KIRO_FEATURE_GATEWAY_ATTESTATION_ENABLED', 'KIRO_FEATURE_MODEL_PICKER_ENABLED'] -['KIRO_FEATURE_CONSOLIDATE_DISCLOSURES_ENABLED', 'KIRO_FEATURE_MEMORY_EXTERNAL_ENABLED']
+  0.66.145 -> 0.66.153: +['KIRO_FEATURE_IN_APP_NOTIFICATIONS_ENABLED'] -['KIRO_FEATURE_KIRO_CREW_ORIGIN_ENABLED', 'KIRO_FEATURE_MEMORY_IMPORT_FEATURE_EXTERNAL_ENABLED', 'KIRO_FEATURE_MEMORY_IMPORT_FEATURE_INTERNAL_ENABLED', 'KIRO_FEATURE_MEMORY_QUALITY_ENABLED']
+  0.66.153 -> 0.66.159: +[] -['KIRO_FEATURE_GATEWAY_ATTESTATION_ENABLED']
+  0.66.159 -> 0.66.168: +['KIRO_CONFINED', 'KIRO_FEATURE_MCP_OAUTH_KIRO_CALLBACK_ENABLED', 'KIRO_FEATURE_TURN_TIMESTAMPS', 'KIRO_SNAPSHOT_STORE', 'KIRO_STR_REPLACE', 'KIRO_TEXT_WINDOW'] -['KIRO_FEATURE_BACKGROUND_EXECUTION_ENABLED']
+  0.66.168 -> 0.66.176: +['KIRO_FEATURE_COMPACTION_1M_DEFAULT_PERCENT', 'KIRO_MCP_IDLE_LIMIT_MS', 'KIRO_VSCODE'] -[]
+### /[a-zA-Z]\.env\.([A-Z][A-Z0-9_]+)/ 0.66.91=72 0.66.95=72 0.66.102=72 0.66.111=74 0.66.119=74 0.66.127=74 0.66.127h1=74 0.66.145=74 0.66.153=74 0.66.159=74 0.66.168=74 0.66.176=74
+  0.66.102 -> 0.66.111: +['ACP_WS_AUTH_TOKEN', 'TMPDIR'] -[]
+### /env\??\.([A-Z][A-Z0-9_]{2,})\b/ 0.66.91=76 0.66.95=76 0.66.102=76 0.66.111=78 0.66.119=78 0.66.127=78 0.66.127h1=78 0.66.145=78 0.66.153=78 0.66.159=78 0.66.168=78 0.66.176=78
+  0.66.102 -> 0.66.111: +['ACP_WS_AUTH_TOKEN', 'TMPDIR'] -[]

@@ -1,0 +1,13 @@
+Export a session to a portable zip archive
+
+Usage: kiro-cli chat _ export-session [OPTIONS] --id <ID> --cwd <CWD> --out <OUT>
+
+Options:
+      --id <ID>                Session id to export
+      --cwd <CWD>              Workspace path whose bucket is searched first; other buckets are
+                               searched on a miss
+      --out <OUT>              Output zip path. .zip is appended if no extension is present
+      --base-path <BASE_PATH>  Sessions root. Defaults to KIRO_HOME/.kiro/sessions
+      --force                  Overwrite an existing output file
+  -v, --verbose...             Increase logging verbosity
+  -h, --help                   Print help

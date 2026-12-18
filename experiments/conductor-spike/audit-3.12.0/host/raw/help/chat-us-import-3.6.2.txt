@@ -1,0 +1,10 @@
+Import a session from a portable zip archive
+
+Usage: kiro-cli chat _ import-session [OPTIONS] --archive <ARCHIVE> --cwd <CWD>
+
+Options:
+      --archive <ARCHIVE>      Archive path
+      --cwd <CWD>              Workspace path the imported session will be bucketed under
+      --base-path <BASE_PATH>  Sessions root. Defaults to KIRO_HOME/.kiro/sessions
+  -v, --verbose...             Increase logging verbosity
+  -h, --help                   Print help

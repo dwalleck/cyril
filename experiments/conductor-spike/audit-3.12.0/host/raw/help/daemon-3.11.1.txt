@@ -1,0 +1,15 @@
+Manage the Kiro daemon, which TUIs share
+
+Usage: kiro-cli daemon [OPTIONS] <COMMAND>
+
+Commands:
+  serve    Run the daemon in the foreground
+  status   Show whether the daemon is running
+  stop     Stop the running daemon
+  disable  Stop the daemon and keep one from starting until daemon enable
+  enable   Let the daemon start again after daemon disable
+  help     Print this message or the help of the given subcommand(s)
+
+Options:
+  -v, --verbose...  Increase logging verbosity
+  -h, --help        Print help

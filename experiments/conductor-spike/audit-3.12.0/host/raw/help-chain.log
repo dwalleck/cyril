@@ -1,0 +1,263 @@
+### help-all 3.1.0 -> 3.2.0
+28,29c28,30
+<       --v3                      Launch the next generation Kiro agent
+<       --v2                      Use the V2 agent engine (the pre-3.0 default)
+---
+>       --v3                      Launch the next generation Kiro agent (v3), the default for
+>                                 interactive chat where it can run
+>       --v2                      Use the V2 agent engine
+### help-all 3.3.0 -> 3.4.0
+1d0
+< The Kiro CLI
+### help-all 3.5.0 -> 3.6.0
+19d18
+<   serve         Start a persistent WebSocket server for the v3 engine
+### acp 3.1.0 -> 3.2.0
+7c7
+<           Name of the agent to use when starting the first session
+---
+>           Name of the agent to use when starting the first session (v2 engine only)
+10c10
+<           Model ID to use when starting the first session
+---
+>           Model ID to use when starting the first session (v2 engine only)
+13c13
+<           Initial effort level (e.g. low, medium, high, xhigh, max)
+---
+>           Initial effort level (e.g. low, medium, high, xhigh, max) (v2 engine only)
+16c16
+<           Auto-approve all tool permission requests
+---
+>           Auto-approve all tool permission requests (v2 engine only)
+19c19
+<           Trust only this set of tools
+---
+>           Trust only this set of tools (v2 engine only)
+22,23c22,24
+<           Agent engine to use: "v1", "v2", or "v3". Overrides the acp.agentEngine setting; v2 when
+<           neither is set
+---
+>           Agent engine to use: "v2" or "v3" ("v1" runs v2). Overrides the acp.agentEngine setting.
+>           When neither is set: v3, or v2 when a v2-only flag is given, for ACP clients known to need
+>           v2, and on systems that cannot run v3
+### acp 3.8.2 -> 3.9.0
+38a39,47
+>       --workspace-trust <TRUST>
+>           Whether the ACP client trusts the workspace: "trusted" or "untrusted". The client decides,
+>           and the value is passed to the v3 engine as given; without the flag the workspace is
+>           trusted, as before (v3 engine only)
+> 
+>           Possible values:
+>           - trusted:   The client trusts the workspace, so its hooks, agents and MCP servers load
+>           - untrusted: The client does not trust the workspace
+> 
+### acp 3.10.3 -> 3.11.0
+45,46c45,46
+<           - trusted:   The client trusts the workspace, so its hooks, agents and MCP servers load
+<           - untrusted: The client does not trust the workspace
+---
+>           - trusted:   The workspace is trusted, so its hooks, agents and MCP servers load
+>           - untrusted: The workspace is not trusted
+### chat 3.1.0 -> 3.2.0
+106c106,114
+<           Agent engine to use: "v1", "v2" (default), or "v3"
+---
+>           Agent engine to use: "v1", "v2", or "v3".
+>           
+>           Classic (v1) no longer runs: "v1" and a Classic UI choice (--legacy-ui, or KIRO_CHAT_UI or
+>           chat.ui set to anything but tui) ask to upgrade interactively and take the headless
+>           default otherwise. A v2 or v3 chat.agentEngine setting takes their place, except that "v1"
+>           ignores one from a KIRO_DEFAULT_SETTINGS file. When nothing selects an engine: v3
+>           interactively, where a 2.0 user is asked to choose first and stays on v2 while that prompt
+>           cannot be shown; v2 with --no-interactive or piped stdin (v3 with --trust-all-tools); v2
+>           for a --resume-id of a v1 or v2 session and on systems that cannot run v3
+117c125
+<           Use the V2 agent engine (the pre-3.0 default)
+---
+>           Use the V2 agent engine
+### chat 3.2.1 -> 3.3.0
+37c37,42
+<           trust no tools: '--trust-tools='
+---
+>           trust no tools: '--trust-tools='. An entry is a tool name, '@server' or '@server/tool' for
+>           MCP tools, '@builtin', or a '*'/'?' pattern, and trusts a tool on any path it would ask
+>           about, outside the workspace too. With --no-interactive the v3 engine also takes V2 names,
+>           and V2 the v3 shell ids and patterns naming them; on v3 a V2 name such as fs_write trusts
+>           every tool in its permission capability, deleting files included, but fs_read never trusts
+>           the code tool, and grep, glob, code and introspect trust only their own tools
+### chat 3.4.0 -> 3.5.0
+11c11,12
+<           Resume the most recent conversation from this directory
+---
+>           Resume the most recent conversation from this directory. Plain --resume is local only;
+>           with --cloud it continues the newest cloud session, and --resume-id any one
+53c54,55
+<           List all saved chat sessions for the current directory
+---
+>           List all saved chat sessions for the current directory. Cloud sessions are account-wide,
+>           so they are listed from any directory (--resume picks one only with --cloud)
+100c102,103
+<           Require all enabled MCP servers to start successfully; exit with code 3 if any fail
+---
+>           Require all enabled MCP servers to start successfully; exit with code 3 if any fail. With 
+>           --cloud it checks the sandbox's own servers: local MCP config is not uploaded
+133c136,138
+<           Mode to use with the V3 agent: "default" or "spec"
+---
+>           Mode to use with the V3 agent: "default" or "spec". With --no-interactive, a mode the
+>           session does not offer stops the run (exit 4). An agent selects the mode instead and wins: 
+>           --agent, or the chat.defaultAgent setting on a new session
+139c144,146
+<           Sends _meta.kiro.executionTarget on session/new
+---
+>           The sandbox starts empty (or with --repo): this directory, its .kiro/ config, AGENTS.md
+>           and local MCP servers are not uploaded. Its tools run without approval prompts, with or
+>           without --trust-all-tools
+### chat 3.5.0 -> 3.6.0
+109c109
+<           Use the legacy harness
+---
+>           Show the Classic upgrade prompt (Classic no longer runs)
+126,128d125
+<   -v, --verbose...
+<           Increase logging verbosity
+< 
+130a128,130
+> 
+>   -v, --verbose...
+>           Increase logging verbosity
+### chat 3.10.2 -> 3.10.3
+43c43
+<           the code tool, and grep, glob, code and introspect trust only their own tools
+---
+>           the code tool, and grep, glob, code, introspect and knowledge trust only their own tools
+### chat 3.10.3 -> 3.11.0
+49,51c49,61
+<           Skip the "Trust this workspace?" prompt for this launch only (V3 only). Hooks, agents, MCP
+<           servers and workflows from this folder load without asking; the decision is not saved, so
+<           a folder that is not already trusted asks again next launch
+---
+>           Trust this workspace for this launch only. An interactive V3 launch skips the "Trust this
+>           workspace?" prompt: hooks, agents, MCP servers and workflows from this folder load without
+>           asking, and the decision is not saved, so a folder that is not already trusted asks again
+>           next launch. A non-interactive run takes it as --workspace-trust=trusted
+> 
+>       --workspace-trust <TRUST>
+>           Workspace trust for a non-interactive run: "trusted" loads this folder's MCP servers,
+>           hooks, agents and other workspace config, "untrusted" loads none of it and runs only on
+>           the V3 engine. Without it the run is trusted, as before
+> 
+>           Possible values:
+>           - trusted:   The workspace is trusted, so its hooks, agents and MCP servers load
+>           - untrusted: The workspace is not trusted
+126,128d135
+<       --v3
+<           Launch the next generation Kiro agent
+< 
+130a138,140
+> 
+>       --v3
+>           Launch the next generation Kiro agent
+### chat-us 3.2.0 -> 3.2.1
+27a28,32
+>   composite-run              Exec a composite store entry holding shared maintenance participation
+>   composite-repair           Exec the composite repair entry holding exclusive maintenance
+>                              participation
+>   composite-host-run         Supervise one composite host shell activity over version-1 stdio frames
+>   composite-identity         Print one process's boot and start identity, or that it is gone
+### us 3.5.0 -> 3.6.0
+10a11,15
+>   bundled-skills                  Print the verified bundled skill pack as one JSON document on
+>                                   stdout
+>   validate-theme                  Check a user theme with the TUI's loader and print the result as
+>                                   JSON
+>   theme                           Read or change the theme in use and its colours, printing JSON
+### mcp 3.4.0 -> 3.5.0
+10a11
+>   idp     Set up the organization sign-in that MCP servers in enterprise or auto mode use
+### mcp-add 3.4.0 -> 3.5.0
+43a44,59
+>       --oauth-mode <OAUTH_MODE>
+>           How the Kiro agent gets the server's access token: enterprise uses only the organization
+>           sign-in (see mcp idp setup), auto uses it when the server supports it. HTTP servers only
+> 
+>           Possible values:
+>           - browser:    A browser sign-in to the server
+>           - enterprise: The organization sign-in (Enterprise-Managed Authorization) only; never a
+>             browser
+>           - auto:       The organization sign-in when the server supports it, otherwise a browser
+>             sign-in
+> 
+>       --oauth-client-id <OAUTH_CLIENT_ID>
+>           Kiro's client ID at the server's authorization server, for a server whose owner issued one
+>           instead of supporting dynamic client registration or a client metadata document. HTTP
+>           servers only
+> 
+### mcp-add 3.10.0 -> 3.10.1
+46c46,49
+<           sign-in (see mcp idp setup), auto uses it when the server supports it. HTTP servers only
+---
+>           sign-in (see mcp idp setup), auto uses it when the server supports it, and 
+>           client-credentials signs in as the --oauth-client-id client with no user, at 
+>           --oauth-issuer, with a client secret you enter from /mcp in a local V3 chat session (never
+>           on the command line or in the config file). HTTP servers only
+49,53c52,58
+<           - browser:    A browser sign-in to the server
+<           - enterprise: The organization sign-in (Enterprise-Managed Authorization) only; never a
+<             browser
+<           - auto:       The organization sign-in when the server supports it, otherwise a browser
+<             sign-in
+---
+>           - browser:            A browser sign-in to the server
+>           - enterprise:         The organization sign-in (Enterprise-Managed Authorization) only;
+>             never a browser
+>           - auto:               The organization sign-in when the server supports it, otherwise a
+>             browser sign-in
+>           - client-credentials: The OAuth client credentials grant: Kiro signs in as the client,
+>             with no user and no browser
+58a64,68
+> 
+>       --oauth-issuer <OAUTH_ISSUER>
+>           Issuer URL of the only authorization server Kiro signs in with for this server: https, or
+>           http on localhost. Required in client-credentials mode, and not used in enterprise mode.
+>           HTTP servers only
+### mcp-idp 3.4.0 -> 3.5.0
+1c1
+< error: unrecognized subcommand 'idp'
+---
+> Set up the organization sign-in that MCP servers in enterprise or auto mode use
+3c3
+< Usage: kiro-cli mcp [OPTIONS] <COMMAND>
+---
+> Usage: kiro-cli mcp idp [OPTIONS] <COMMAND>
+5c5,9
+< For more information, try '--help'.
+---
+> Commands:
+>   setup   Name the identity provider that MCP servers in enterprise or auto mode sign in through
+>   show    Show the configured identity provider
+>   remove  Remove the identity provider; servers that use it then fail until it is set up again
+>   help    Print this message or the help of the given subcommand(s)
+7c11,13
+< This command may be valid in newer versions of the Kiro CLI. Try running kiro-cli update.
+---
+> Options:
+>   -v, --verbose...  Increase logging verbosity
+>   -h, --help        Print help
+### login 3.10.3 -> 3.11.0
+14c14,20
+<           Identity provider URL (for Identity Center)
+---
+>           For device-code login, use your IAM Identity Center start URL, or use your work email or
+>           Kiro start URL to find your organization's identity provider.
+>           
+>           Examples:
+>             --identity-provider user@example.com
+>             --identity-provider kiro.dev/start/K-AAEXAMPLE
+>             --identity-provider https://my-org.awsapps.com/start --region us-east-1
+17c23,25
+<           Region (for Identity Center)
+---
+>           AWS region for device-code login. Required for IAM Identity Center. A Kiro start URL
+>           includes its region. For a work email, the region is optional with the Kiro sign-in
+>           portal; with a custom portal, supply it unless your administrator has configured it

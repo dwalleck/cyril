@@ -1,0 +1,7 @@
+Print the verified bundled skill pack as one JSON document on stdout
+
+Usage: kiro-cli _ bundled-skills [OPTIONS]
+
+Options:
+  -v, --verbose...  Increase logging verbosity
+  -h, --help        Print help

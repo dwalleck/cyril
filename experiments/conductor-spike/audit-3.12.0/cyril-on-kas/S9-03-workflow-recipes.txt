@@ -1,0 +1,30 @@
+sess_1948081e-704b-4f1b-a33a-dc0c71e44dcc · vibe · auto
+Connecting to agent...
+Session created: sess_1948081e-704b-4f1b-a33a-dc0c71e44dcc
+No workflow runs in this workspace.
+Usage: /workflow recipes | list | run <ref> [key=value …] | attach <id> | status [<id>] | cancel <id> | resume <id>
+Refs: a bare name is a bundled recipe; bundled://… and generated://… pass verbatim; anything with a / or a .workflow.json suffix is a recipe file (arguments
+are whitespace-separated — paths with spaces are not supported).
+Workflow recipes (8):
+  wsrecipe — workspace recipe
+      from /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S9-ws/.kiro/workflows/wsrecipe.workflow.json
+  autoresearch — Repeatedly proposes and applies one experiment at a time, runs the benchmark, and keeps changes only when they beat the current best result.
+  feature-pipeline — Full feature pipeline in the given workdir: requirements, reviewed design loop, plan, implement-and-review loop with two-model review,
+fail-closed validation gate. Heavy; for hard multi-file tasks.
+  goal — Iterative agent loop toward a single verifiable goal until self-verified complete or the iteration budget is exhausted; no external progress state,
+each iteration re-derives progress from the repo.
+  investigate — Single-step read-only investigation. The orchestrator supplies a self-contained brief; a planner agent investigates and writes a findings
+report.
+  publish-pr — Opens a PR from a branch (reuses an existing open PR), then watches and responds to feedback until a terminal state. run_dir: required per-run
+artifact dir; repo_dir: target repo (optional).
+  ralph — Loops one coding agent through a JSON checklist file, one item per iteration, until every item is done; progress is durable and inspectable mid-run.
+For a single non-decomposable outcome, use goal.
+  semantic-review-multi-model — Reviews a change with two independent semantic reviewers in parallel on different models, then aggregates into one issues-only
+report under <workdir>/.agents/reviews/. Reviewers never see each other.
+(/workflow run <name> launches one)
+┌ > ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│█                                                                                                                                                             │
+│                                                                                                                                                              │
+│                                                                                                                                                              │
+└──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+Context: 1% · Context Files 0%  Session Files 0%  Tools 0%  Prompts 0%  Responses 0%

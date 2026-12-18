@@ -1,0 +1,165 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-12-07",
+   "version": "3.9.0",
+   "title": "Version 3.9.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Long shell commands and subagents can keep running as background jobs while you work"
+    },
+    {
+     "type": "added",
+     "description": "Agent Plugin `hooks.json` handlers now run on `SessionStart`, `UserPromptSubmit`, tool use and `Stop`"
+    },
+    {
+     "type": "added",
+     "description": "Agent Plugin MCP servers can set Kiro options such as `disabled` in a `dev.kiro` extension"
+    },
+    {
+     "type": "added",
+     "description": "`oauth.issuer` in `mcp.json` pins an MCP server's sign-in to that authorization server"
+    },
+    {
+     "type": "added",
+     "description": "`kiro-cli acp` accepts `--workspace-trust` so an ACP client can open a workspace as untrusted"
+    },
+    {
+     "type": "changed",
+     "description": "Redesigned `/model` picker with search, sort and a page to choose which models it lists"
+    },
+    {
+     "type": "changed",
+     "description": "Ctrl+Z inside a full-screen `!` command now pauses and resumes only that command, not Kiro CLI"
+    },
+    {
+     "type": "changed",
+     "description": "A `PreCompact` or `PostCompact` hook `matcher` now selects the compaction reason, such as `manual`"
+    },
+    {
+     "type": "changed",
+     "description": "An Agent Plugin 1.1 manifest with a mistyped field now stops the plugin from loading"
+    },
+    {
+     "type": "changed",
+     "description": "Spec mode no longer starts a subagent for each spec document"
+    },
+    {
+     "type": "changed",
+     "description": "An Agent Plugin with an invalid `hooks.json` no longer loads, skills and MCP servers included"
+    },
+    {
+     "type": "fixed",
+     "description": "[V2] MCP tool calls now honor the server's `timeoutMs` instead of waiting forever"
+    },
+    {
+     "type": "fixed",
+     "description": "Windows updates no longer break the install, and sessions say when an update is waiting or failed"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli logout` now reports an error when a stored credential cannot be deleted"
+    },
+    {
+     "type": "fixed",
+     "description": "In `--no-interactive` runs, the agent is told when a tool is not allowed instead of getting an error"
+    },
+    {
+     "type": "fixed",
+     "description": "Typing no longer lags while a very long reply streams in the chat"
+    },
+    {
+     "type": "fixed",
+     "description": "[V2] A prompt sent right after a turn ends no longer reports finished before it runs"
+    },
+    {
+     "type": "fixed",
+     "description": "Improved mouse and clipboard support inside GNU screen"
+    },
+    {
+     "type": "fixed",
+     "description": "Ctrl+C in `!less`, `!top` or the `/transcript` pager no longer quits Kiro CLI"
+    },
+    {
+     "type": "fixed",
+     "description": "Starting Kiro CLI inside tmux or GNU screen no longer drops typed keys or shows stray text"
+    },
+    {
+     "type": "fixed",
+     "description": "Pressing the left arrow in a tool approval prompt no longer declines the tool; Esc still does"
+    },
+    {
+     "type": "fixed",
+     "description": "A temporary token refresh failure no longer signs you out of Builder ID or IAM Identity Center"
+    },
+    {
+     "type": "fixed",
+     "description": "If the agent engine exits unexpectedly, the chat restarts it instead of refusing every prompt"
+    },
+    {
+     "type": "fixed",
+     "description": "Pasted images now show correctly in the prompt and the chat, including resumed sessions"
+    },
+    {
+     "type": "fixed",
+     "description": "Chats opened from the startup `--sessions` or `--resume-picker` list now show agent-started replies"
+    },
+    {
+     "type": "fixed",
+     "description": "Running tool calls in a folded batch now shimmer in step, also while an approval waits"
+    },
+    {
+     "type": "fixed",
+     "description": "A memory sync choice made in the Kiro IDE on the same machine now reaches Kiro CLI without a restart"
+    },
+    {
+     "type": "fixed",
+     "description": "A message sent while a tool runs no longer makes the agent stop early with a placeholder reply"
+    },
+    {
+     "type": "fixed",
+     "description": "`/memories` import and export work for every user instead of saying they are coming soon"
+    },
+    {
+     "type": "fixed",
+     "description": "`PreCompact` and `PostCompact` hooks on a manual `/compact` now run for their full `timeout`"
+    },
+    {
+     "type": "fixed",
+     "description": "Quitting while the agent is still stopping no longer lets another terminal open the session early"
+    },
+    {
+     "type": "security",
+     "description": "`kiro-cli acp` with `--workspace-trust=untrusted` no longer loads Agent Plugins that have hooks"
+    },
+    {
+     "type": "security",
+     "description": "On Linux, a sandboxed MCP server can no longer read a denied file through a symlinked path"
+    },
+    {
+     "type": "security",
+     "description": "Sandboxed commands can no longer write the `.kiro` agents, hooks, workflows and powers folders"
+    },
+    {
+     "type": "security",
+     "description": "Spec task tools refuse a `tasks.md` outside the workspace instead of reading or writing it"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-12-03",
+   "version": "3.8.2",
+   "title": "Version 3.8.2",
+   "changes": [
+    {
+     "type": "fixed",
+     "description": "Bug fixes and stability improvements"
+    }
+   ]
+  }
+ ]
+}

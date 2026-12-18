@@ -1,0 +1,203 @@
+{"timestamp":"2026-12-18T03:03:03.473Z","level":"info","message":"File logging initialized at /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/logs/20261218T030303451-31080"}
+{"timestamp":"2026-12-18T03:03:03.473Z","level":"info","message":"agent.telemetry.startup {\"mode\":\"standalone\",\"outcome\":\"started\"}"}
+{"timestamp":"2026-12-18T03:03:03.473Z","level":"info","message":"Initializing persistence at /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/sessions"}
+{"timestamp":"2026-12-18T03:03:03.474Z","level":"info","message":"[SessionPersistence] Initialized persistence at /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/sessions"}
+{"timestamp":"2026-12-18T03:03:03.474Z","level":"info","message":"Persistence initialized"}
+{"timestamp":"2026-12-18T03:03:03.474Z","level":"debug","message":"fs.ownerOnlySweep.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.474Z","level":"debug","message":"fs.enterpriseManagementCacheSweep.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.475Z","level":"info","message":"[KiroAgent] Remote MCP client initialized"}
+{"timestamp":"2026-12-18T03:03:03.475Z","level":"info","message":"[KiroAgent] remote-tools-discovery.create {\"client\":\"kiro-ide\"}"}
+{"timestamp":"2026-12-18T03:03:03.475Z","level":"debug","message":"fs.enterpriseManagementCacheSweep.ok {\"system\":\"fs\",\"durationMs\":1}"}
+{"timestamp":"2026-12-18T03:03:03.475Z","level":"info","message":"[KiroAgent] Cleared stale task execution statuses"}
+{"timestamp":"2026-12-18T03:03:03.476Z","level":"info","message":"[KiroAgent] Platform initialized"}
+{"timestamp":"2026-12-18T03:03:03.476Z","level":"info","message":"[KiroAgent] Wired ACP callback auth provider to active connection"}
+{"timestamp":"2026-12-18T03:03:03.476Z","level":"info","message":"[KiroAgent] Resolved capabilities: {\"fsReadTextFile\":true,\"fsWriteTextFile\":true,\"kiroFsReadFile\":true,\"kiroFsWriteFile\":true,\"kiroFsStat\":true,\"kiroFsReadDirectory\":true,\"kiroFsDelete\":true,\"terminal\":true,\"secretStorage\":false,\"openExternalUrl\":true,\"knowledge\":false,\"infrastructureSafety\":false,\"c2sViews\":false,\"textSearch\":false,\"findFiles\":false,\"streamingShellContent\":false,\"diagrams\":false,\"approveForMeOption\":false,\"subagentSessions\":false,\"sharedModelPicker\":false,\"mcpApps\":false} {\"compactionSelectTimeoutMs\":null}"}
+{"timestamp":"2026-12-18T03:03:03.476Z","level":"info","message":"[RemoteToolsDiscovery] Fetching available Remote tools"}
+{"timestamp":"2026-12-18T03:03:03.476Z","level":"debug","message":"acp-peer.refreshToken.start {\"system\":\"acp-peer\"}"}
+{"timestamp":"2026-12-18T03:03:03.476Z","level":"info","message":"[KiroAgent] Client supports ACP openExternalUrl"}
+{"timestamp":"2026-12-18T03:03:03.477Z","level":"debug","message":"configuration.intake.unknown-key {\"key\":\"setting/thinking\",\"layer\":\"client-connection\"}"}
+{"timestamp":"2026-12-18T03:03:03.477Z","level":"debug","message":"configuration.intake.unknown-key {\"key\":\"setting/subagentOrchestration\",\"layer\":\"client-connection\"}"}
+{"timestamp":"2026-12-18T03:03:03.477Z","level":"info","message":"[KiroAgent] Stored clientInfo.name {\"reportedClientName\":\"kiro-cli\",\"clientAttribution\":\"kiro-cli\",\"client\":\"kiro-cli\",\"serverOrigin\":\"KIRO_CLI\"}"}
+{"timestamp":"2026-12-18T03:03:03.478Z","level":"debug","message":"network.listAvailableModels.start {\"system\":\"network\"}"}
+{"timestamp":"2026-12-18T03:03:03.479Z","level":"info","message":"[KiroAgent] Active experiments changed {\"activeExperiments\":\"\"}"}
+{"timestamp":"2026-12-18T03:03:03.479Z","level":"debug","message":"infra-safety.gate.resolved {\"enabled\":false,\"previousEnabled\":false,\"enforce\":false,\"monitorSource\":\"none\",\"clientSupportsSafety\":false,\"trigger\":\"initialize\"}"}
+{"timestamp":"2026-12-18T03:03:03.479Z","level":"info","message":"[KiroAgent] InfraSafety gate skipped {\"clientSupportsSafety\":false}"}
+{"timestamp":"2026-12-18T03:03:03.479Z","level":"info","message":"[KiroAgent] v1 ACP hook providers wired"}
+{"timestamp":"2026-12-18T03:03:03.479Z","level":"info","message":"Handshake: returning logging config with 3 channels at /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/logs/20261218T030303451-31080"}
+{"timestamp":"2026-12-18T03:03:03.484Z","level":"info","message":"client.initialize.activated {\"clientId\":\"\"}"}
+{"timestamp":"2026-12-18T03:03:03.486Z","level":"debug","message":"fs.observedFiles.flush.start {\"system\":\"fs\",\"query\":\"session_relationship_links\"}"}
+{"timestamp":"2026-12-18T03:03:03.489Z","level":"info","message":"[KiroAgent] ACP session/new sessionId=sess_fe44324e-ef3f-4c56-a910-a6bc017c544f modeId=vibe idempotent=false"}
+{"timestamp":"2026-12-18T03:03:03.489Z","level":"debug","message":"fs.loadSession.start {\"system\":\"fs\",\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\"}"}
+{"timestamp":"2026-12-18T03:03:03.491Z","level":"debug","message":"sessionPersistence.resolveBucket.miss {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\"}"}
+{"timestamp":"2026-12-18T03:03:03.491Z","level":"info","message":"fs.loadSession.ok {\"system\":\"fs\",\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"durationMs\":2}"}
+{"timestamp":"2026-12-18T03:03:03.491Z","level":"debug","message":"fs.session.lease.acquire.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.493Z","level":"info","message":"fs.session.lease.acquire.ok {\"system\":\"fs\",\"durationMs\":2}"}
+{"timestamp":"2026-12-18T03:03:03.493Z","level":"debug","message":"fs.loadSession.start {\"system\":\"fs\",\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\"}"}
+{"timestamp":"2026-12-18T03:03:03.494Z","level":"debug","message":"sessionPersistence.resolveBucket.miss {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\"}"}
+{"timestamp":"2026-12-18T03:03:03.494Z","level":"info","message":"fs.loadSession.ok {\"system\":\"fs\",\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"durationMs\":1}"}
+{"timestamp":"2026-12-18T03:03:03.495Z","level":"debug","message":"configuration.intake.unread-key {\"key\":\"setting/knowledge\",\"layer\":\"session\"}"}
+{"timestamp":"2026-12-18T03:03:03.495Z","level":"debug","message":"configuration.intake.unknown-key {\"key\":\"setting/thinking\",\"layer\":\"session\"}"}
+{"timestamp":"2026-12-18T03:03:03.495Z","level":"debug","message":"configuration.intake.unknown-key {\"key\":\"setting/subagentOrchestration\",\"layer\":\"session\"}"}
+{"timestamp":"2026-12-18T03:03:03.495Z","level":"info","message":"shellType.probe {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"method\":\"_kiro/terminal/shell_type\",\"source\":\"client\",\"elapsedMs\":0,\"timeoutMs\":2000}"}
+{"timestamp":"2026-12-18T03:03:03.496Z","level":"debug","message":"acp-peer.shellType.start {\"system\":\"acp-peer\",\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"method\":\"_kiro/terminal/shell_type\"}"}
+{"timestamp":"2026-12-18T03:03:03.497Z","level":"info","message":"acp-peer.shellType.ok {\"system\":\"acp-peer\",\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"method\":\"_kiro/terminal/shell_type\",\"durationMs\":2}"}
+{"timestamp":"2026-12-18T03:03:03.497Z","level":"info","message":"shellType.resolved {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"method\":\"_kiro/terminal/shell_type\",\"source\":\"client\",\"elapsedMs\":2}"}
+{"timestamp":"2026-12-18T03:03:03.497Z","level":"debug","message":"policy.shell.type.resolved {\"shellName\":\"fish\",\"shellParser\":\"fish\"}"}
+{"timestamp":"2026-12-18T03:03:03.498Z","level":"info","message":"fs.ownerOnlySweep.ok {\"system\":\"fs\",\"durationMs\":24}"}
+{"timestamp":"2026-12-18T03:03:03.498Z","level":"info","message":"ownerOnlySweep.completed {\"kiroHomeTightened\":true,\"kiroHomeFailed\":false,\"roots\":1,\"tightened\":2,\"failures\":0}"}
+{"timestamp":"2026-12-18T03:03:03.500Z","level":"debug","message":"fs.observedFiles.flush.ok {\"system\":\"fs\",\"query\":\"session_relationship_links\",\"durationMs\":14}"}
+{"timestamp":"2026-12-18T03:03:03.500Z","level":"debug","message":"fs.session_relationship.links.read.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.501Z","level":"debug","message":"fs.session_relationship.links.read.ok {\"system\":\"fs\",\"durationMs\":1}"}
+{"timestamp":"2026-12-18T03:03:03.502Z","level":"info","message":"acp-peer.refreshToken.ok {\"system\":\"acp-peer\",\"durationMs\":26}"}
+{"timestamp":"2026-12-18T03:03:03.502Z","level":"info","message":"[AcpCallbackAuthProvider] Profile ARN rotated: <none> -> <ARN-REDACTED>"}
+{"timestamp":"2026-12-18T03:03:03.502Z","level":"debug","message":"proxy.resolved {\"endpoint\":\"https://runtime.us-east-1.kiro.dev\",\"proxy\":\"direct\"}"}
+{"timestamp":"2026-12-18T03:03:03.505Z","level":"debug","message":"proxy.resolved {\"endpoint\":\"https://management.us-east-1.kiro.dev\",\"proxy\":\"direct\"}"}
+{"timestamp":"2026-12-18T03:03:03.508Z","level":"debug","message":"network.getModelPreferences.start {\"system\":\"network\"}"}
+{"timestamp":"2026-12-18T03:03:03.509Z","level":"debug","message":"network.getFeatureConfiguration.start {\"system\":\"network\"}"}
+{"timestamp":"2026-12-18T03:03:03.510Z","level":"debug","message":"bff.userSettings.noBffAddress"}
+{"timestamp":"2026-12-18T03:03:03.511Z","level":"debug","message":"network.getProfile.start {\"system\":\"network\"}"}
+{"timestamp":"2026-12-18T03:03:03.512Z","level":"debug","message":"fs.enterpriseManagementCacheLoad.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.528Z","level":"debug","message":"fs.enterpriseManagementCacheLoad.ok {\"system\":\"fs\",\"durationMs\":16}"}
+{"timestamp":"2026-12-18T03:03:03.529Z","level":"debug","message":"network.getEnterpriseManagement.start {\"system\":\"network\"}"}
+{"timestamp":"2026-12-18T03:03:03.689Z","level":"debug","message":"auth.kiroUser.lookupSettled {\"outcome\":\"resolved\",\"attempts\":1}"}
+{"timestamp":"2026-12-18T03:03:03.690Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/identities/<sha256-userId-REDACTED>/settings/kiro-agent.json"}
+{"timestamp":"2026-12-18T03:03:03.690Z","level":"debug","message":"auth.kiroUser.firstAttemptWaitEnded {\"purpose\":\"sessionStart\",\"outcome\":\"named\",\"durationMs\":180}"}
+{"timestamp":"2026-12-18T03:03:03.725Z","level":"debug","message":"network.getEnterpriseManagement.ok {\"system\":\"network\",\"durationMs\":196}"}
+{"timestamp":"2026-12-18T03:03:03.740Z","level":"debug","message":"network.getModelPreferences.ok {\"system\":\"network\",\"durationMs\":232}"}
+{"timestamp":"2026-12-18T03:03:03.740Z","level":"debug","message":"modelFallback.chains.read {\"models\":1}"}
+{"timestamp":"2026-12-18T03:03:03.817Z","level":"info","message":"network.listAvailableModels.ok {\"system\":\"network\",\"durationMs\":339}"}
+{"timestamp":"2026-12-18T03:03:03.817Z","level":"debug","message":"model.config.refresh.loaded {\"models\":23}"}
+{"timestamp":"2026-12-18T03:03:03.834Z","level":"debug","message":"fs.observedFiles.flush.start {\"system\":\"fs\",\"query\":\"session_relationship_links\"}"}
+{"timestamp":"2026-12-18T03:03:03.836Z","level":"debug","message":"fs.observedFiles.flush.ok {\"system\":\"fs\",\"query\":\"session_relationship_links\",\"durationMs\":2}"}
+{"timestamp":"2026-12-18T03:03:03.864Z","level":"info","message":"network.getProfile.ok {\"system\":\"network\",\"durationMs\":353}"}
+{"timestamp":"2026-12-18T03:03:03.865Z","level":"debug","message":"fs.enterpriseManagementCacheStore.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.866Z","level":"info","message":"network.getFeatureConfiguration.ok {\"system\":\"network\",\"durationMs\":357}"}
+{"timestamp":"2026-12-18T03:03:03.867Z","level":"info","message":"[ExperimentConfigService] Resolved {\"origin\":\"KIRO_CLI\",\"version\":\"0.2.0-alpha.1\",\"keyCount\":16}"}
+{"timestamp":"2026-12-18T03:03:03.867Z","level":"info","message":"[KiroAgent] Active experiments changed {\"activeExperiments\":\"create_response_api=create_response,create_response_api_auxiliary=create_response,memory_import_feature_external_enabled=true,memory_migration_external_enabled=true,memory_quality_external_enabled=true,memory_sync_external_enabled=true,vibe_to_default_v2_routing_enabled=true\",\"previous\":\"\"}"}
+{"timestamp":"2026-12-18T03:03:03.868Z","level":"info","message":"userAgent.gate.decided {\"enabled\":false,\"customUserAgent\":\"KiroAgent 0.1.0 KAS/0.66.176 acp-client/kiro-cli\"}"}
+{"timestamp":"2026-12-18T03:03:03.868Z","level":"debug","message":"configuration.memoryMigration.selected {\"migration\":\"deviceMemory-v2\",\"reason\":\"allocated\",\"phase\":\"treatment\"}"}
+{"timestamp":"2026-12-18T03:03:03.869Z","level":"debug","message":"fs.configuration.import.readClientSettings.start {\"system\":\"fs\",\"client\":\"kiro-cli\"}"}
+{"timestamp":"2026-12-18T03:03:03.871Z","level":"debug","message":"fs.configuration.import.readClientSettings.ok {\"system\":\"fs\",\"client\":\"kiro-cli\",\"durationMs\":2}"}
+{"timestamp":"2026-12-18T03:03:03.871Z","level":"debug","message":"configuration.import {\"migration\":\"deviceMemory-v2\",\"outcome\":\"nothingFound\",\"sources\":[]}"}
+{"timestamp":"2026-12-18T03:03:03.871Z","level":"debug","message":"fs.configuration.userLocalSettings.import.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.872Z","level":"debug","message":"[ConfigFileWatcher] Reseating sentinel: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro → /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/identities/<sha256-userId-REDACTED>/settings (target: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/identities/<sha256-userId-REDACTED>/settings/kiro-agent.json)"}
+{"timestamp":"2026-12-18T03:03:03.872Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/identities/<sha256-userId-REDACTED>/settings for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/identities/<sha256-userId-REDACTED>/settings/kiro-agent.json"}
+{"timestamp":"2026-12-18T03:03:03.874Z","level":"info","message":"fs.configuration.userLocalSettings.import.ok {\"system\":\"fs\",\"durationMs\":3}"}
+{"timestamp":"2026-12-18T03:03:03.875Z","level":"debug","message":"memory.session.originResolved {\"chatSessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"origin\":\"defaults\"}"}
+{"timestamp":"2026-12-18T03:03:03.875Z","level":"debug","message":"[ConfigFileWatcher] Promoting sentinel: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/identities/<sha256-userId-REDACTED>/settings → /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/identities/<sha256-userId-REDACTED>/settings/kiro-agent.json"}
+{"timestamp":"2026-12-18T03:03:03.876Z","level":"debug","message":"fs.enterpriseManagementCacheStore.ok {\"system\":\"fs\",\"durationMs\":11}"}
+{"timestamp":"2026-12-18T03:03:03.876Z","level":"info","message":"[ProfileSource] Enterprise Management resolved {\"status\":\"enabled\",\"surface\":\"CLI\",\"versionId\":\"v1:3cc6ea62835ace97ea44ae6873a3bc1fa24dd76b5d7f805133c9eaaa6280dd32\",\"entries\":18,\"rules\":0,\"mcp\":{\"value\":\"on\",\"compose\":\"locked\"},\"webTools\":{\"value\":\"on\",\"compose\":\"locked\"},\"codeReferenceTracker\":{\"value\":\"on\",\"compose\":\"locked\"},\"promptLogging\":{\"value\":\"on\",\"compose\":\"locked\"},\"usageAnalytics\":{\"value\":\"on\",\"compose\":\"locked\"},\"mcpRegistryUrl\":{\"value\":\"\",\"compose\":\"locked\"},\"gatewayStatus\":{\"value\":\"disabled\",\"compose\":\"locked\"},\"gatewayUrl\":{\"value\":\"\",\"compose\":\"locked\"},\"gatewayEnforcedDate\":{\"value\":\"\",\"compose\":\"locked\"},\"gatewayHeaders\":{\"value\":[],\"compose\":\"locked\"},\"cloudMemory\":{\"value\":\"on\",\"compose\":\"ceiling\"},\"sandbox\":{\"compose\":\"locked\"},\"mcpSandboxing\":{\"compose\":\"locked\"},\"sandboxFailClosed\":{\"compose\":\"locked\"},\"sandboxNetworkMode\":{\"compose\":\"locked\"},\"sandboxFsMode\":{\"compose\":\"locked\"}}"}
+{"timestamp":"2026-12-18T03:03:03.877Z","level":"info","message":"[ProfileSource] Resolved {\"enterprise\":true,\"provider\":\"Enterprise\",\"profileArn\":\"<ARN-REDACTED>",\"mcp\":{\"value\":\"on\",\"compose\":\"locked\"},\"webTools\":{\"value\":\"on\",\"compose\":\"locked\"},\"autonomousAgents\":{\"value\":\"on\",\"compose\":\"locked\"},\"usageAnalytics\":{\"value\":\"on\",\"compose\":\"locked\"},\"promptLogging\":{\"value\":\"on\",\"compose\":\"locked\"},\"codeReferenceTracker\":{\"value\":\"on\",\"compose\":\"locked\"},\"mcpRegistryUrl\":{\"value\":\"\",\"compose\":\"locked\"},\"gatewayStatus\":{\"value\":\"disabled\",\"compose\":\"locked\"},\"gatewayUrl\":{\"value\":\"\",\"compose\":\"locked\"},\"gatewayEnforcedDate\":{\"value\":\"\",\"compose\":\"locked\"},\"gatewayHeaders\":{\"value\":[],\"compose\":\"locked\"},\"cloudMemory\":{\"value\":\"on\",\"compose\":\"ceiling\"},\"sandbox\":{\"compose\":\"locked\"},\"mcpSandboxing\":{\"compose\":\"locked\"},\"sandboxFailClosed\":{\"compose\":\"locked\"},\"sandboxNetworkMode\":{\"compose\":\"locked\"},\"sandboxFsMode\":{\"compose\":\"locked\"},\"catalogSize\":0}"}
+{"timestamp":"2026-12-18T03:03:03.878Z","level":"debug","message":"[ExperimentConfigService] resolve skipped (identity unchanged, within refresh window) {\"untilMs\":899988,\"keyCount\":16}"}
+{"timestamp":"2026-12-18T03:03:03.878Z","level":"info","message":"createResponseArm.pinned {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"arm\":\"create_response\",\"source\":\"experiment\",\"auxiliaryArm\":\"create_response\",\"auxiliarySource\":\"experiment\",\"decided\":true,\"phase\":\"start\"}"}
+{"timestamp":"2026-12-18T03:03:03.879Z","level":"debug","message":"session.turnTimestamps.resolved {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"format\":\"off\",\"source\":\"new\"}"}
+{"timestamp":"2026-12-18T03:03:03.879Z","level":"debug","message":"memory.gate.resolved {\"decision\":\"enabled\"}"}
+{"timestamp":"2026-12-18T03:03:03.879Z","level":"debug","message":"experiment_gate.resolved {\"gate\":\"vibeToDefaultV2Routing\",\"enabled\":true,\"source\":\"experiment\"}"}
+{"timestamp":"2026-12-18T03:03:03.885Z","level":"debug","message":"fs.loadAgentProfiles.start {\"system\":\"fs\",\"scope\":\"user\"}"}
+{"timestamp":"2026-12-18T03:03:03.889Z","level":"info","message":"[ProfileLoader] profile.loaded {\"agentId\":\"helper\"}"}
+{"timestamp":"2026-12-18T03:03:03.889Z","level":"info","message":"fs.loadAgentProfiles.ok {\"system\":\"fs\",\"scope\":\"user\",\"durationMs\":4}"}
+{"timestamp":"2026-12-18T03:03:03.890Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro/agents"}
+{"timestamp":"2026-12-18T03:03:03.890Z","level":"debug","message":"fs.resolveWorkspaceAgentRoots.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.891Z","level":"info","message":"fs.resolveWorkspaceAgentRoots.ok {\"system\":\"fs\",\"durationMs\":0}"}
+{"timestamp":"2026-12-18T03:03:03.891Z","level":"debug","message":"fs.loadAgentProfiles.start {\"system\":\"fs\",\"scope\":\"workspace\"}"}
+{"timestamp":"2026-12-18T03:03:03.891Z","level":"info","message":"fs.loadAgentProfiles.ok {\"system\":\"fs\",\"scope\":\"workspace\",\"durationMs\":0}"}
+{"timestamp":"2026-12-18T03:03:03.892Z","level":"debug","message":"agent.register.file {\"agentId\":\"helper\",\"source\":\"user-profile\"}"}
+{"timestamp":"2026-12-18T03:03:03.893Z","level":"debug","message":"fs.policy.shared_layer.load.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.894Z","level":"debug","message":"fs.policy.shared_layer.load.ok {\"system\":\"fs\",\"durationMs\":1}"}
+{"timestamp":"2026-12-18T03:03:03.896Z","level":"debug","message":"fs.policy.ignore.load.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.897Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro/steering"}
+{"timestamp":"2026-12-18T03:03:03.897Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/AGENTS.md"}
+{"timestamp":"2026-12-18T03:03:03.897Z","level":"debug","message":"[SteeringManager] Session created: sess_fe44324e-ef3f-4c56-a910-a6bc017c544f"}
+{"timestamp":"2026-12-18T03:03:03.901Z","level":"debug","message":"memory.placement.decided {\"reason\":\"memoryOff\"}"}
+{"timestamp":"2026-12-18T03:03:03.901Z","level":"debug","message":"memory.policy.resolved {\"chatSessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"gateEnabled\":true,\"choice\":\"known\",\"source\":\"legacy\",\"mode\":\"disabled\",\"reflection\":false,\"cloudLearnings\":\"on\",\"permission\":\"allow\",\"injectIndex\":false,\"toolEnabled\":false,\"allowWrites\":false,\"autoExtraction\":false}"}
+{"timestamp":"2026-12-18T03:03:03.903Z","level":"info","message":"acp.foreground_host.selected {\"host\":\"client\",\"reason\":\"terminal_capability\"}"}
+{"timestamp":"2026-12-18T03:03:03.903Z","level":"info","message":"[AdapterFactory] read=ACP, write=ACP, stat=ACP, readDir=ACP, delete=ACP, terminal=ACP"}
+{"timestamp":"2026-12-18T03:03:03.903Z","level":"info","message":"acp.workspace.client_tools_resolved {\"clientToolCount\":0,\"hasClientIOTools\":false,\"injectedHost\":false,\"commandHost\":\"client\",\"sessionRunsJobs\":false}"}
+{"timestamp":"2026-12-18T03:03:03.905Z","level":"debug","message":"session.new.phase {\"phase\":\"createACPWorkspaceConnection\",\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"durationMs\":5}"}
+{"timestamp":"2026-12-18T03:03:03.906Z","level":"debug","message":"[ConfigFileWatcher] Watching paths: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/prompts"}
+{"timestamp":"2026-12-18T03:03:03.906Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro/prompts"}
+{"timestamp":"2026-12-18T03:03:03.906Z","level":"debug","message":"session.new.phase {\"phase\":\"createSessionState\",\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"durationMs\":28}"}
+{"timestamp":"2026-12-18T03:03:03.907Z","level":"debug","message":"agent.newSession.repositories {\"execEnv\":\"local\",\"repoCount\":0,\"authMethod\":\"[REDACTED]\"}"}
+{"timestamp":"2026-12-18T03:03:03.907Z","level":"debug","message":"kiroAgent.validation.arm {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"arm\":\"control\",\"source\":\"experiment\"}"}
+{"timestamp":"2026-12-18T03:03:03.907Z","level":"debug","message":"fs.saveSession.start {\"system\":\"fs\",\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"messageCount\":0}"}
+{"timestamp":"2026-12-18T03:03:03.924Z","level":"info","message":"[RemoteToolsDiscovery] Discovered 5 Remote tools"}
+{"timestamp":"2026-12-18T03:03:03.926Z","level":"debug","message":"fs.policy.ignore.load.ok {\"system\":\"fs\",\"durationMs\":30}"}
+{"timestamp":"2026-12-18T03:03:03.926Z","level":"debug","message":"fs.scanNestedAgentsMd.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.927Z","level":"debug","message":"fs.repoResolver.statGitPath.start {\"system\":\"fs\",\"targetId\":\"351cb305d656\"}"}
+{"timestamp":"2026-12-18T03:03:03.928Z","level":"debug","message":"fs.repoResolver.statGitPath.ok {\"system\":\"fs\",\"targetId\":\"351cb305d656\",\"durationMs\":1}"}
+{"timestamp":"2026-12-18T03:03:03.930Z","level":"debug","message":"steering.agentsMdScan.complete {\"dirsScanned\":1,\"found\":0}"}
+{"timestamp":"2026-12-18T03:03:03.930Z","level":"info","message":"fs.scanNestedAgentsMd.ok {\"system\":\"fs\",\"durationMs\":4}"}
+{"timestamp":"2026-12-18T03:03:03.930Z","level":"debug","message":"fs.sessionIndexRmw.start {\"system\":\"fs\",\"bucket\":\"82e9cb83b6fe85f9\"}"}
+{"timestamp":"2026-12-18T03:03:03.932Z","level":"debug","message":"sessionIndex.rmw.noManifest {\"bucket\":\"82e9cb83b6fe85f9\"}"}
+{"timestamp":"2026-12-18T03:03:03.932Z","level":"info","message":"fs.sessionIndexRmw.ok {\"system\":\"fs\",\"bucket\":\"82e9cb83b6fe85f9\",\"durationMs\":2}"}
+{"timestamp":"2026-12-18T03:03:03.933Z","level":"info","message":"fs.saveSession.ok {\"system\":\"fs\",\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"messageCount\":0,\"durationMs\":26}"}
+{"timestamp":"2026-12-18T03:03:03.934Z","level":"debug","message":"[ProgressiveContextManager] Session created: sess_fe44324e-ef3f-4c56-a910-a6bc017c544f"}
+{"timestamp":"2026-12-18T03:03:03.934Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/steering"}
+{"timestamp":"2026-12-18T03:03:03.935Z","level":"debug","message":"[ConfigFileWatcher] Watching paths: /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/skills"}
+{"timestamp":"2026-12-18T03:03:03.935Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.agents/skills"}
+{"timestamp":"2026-12-18T03:03:03.935Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro/skills"}
+{"timestamp":"2026-12-18T03:03:03.935Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro/steering"}
+{"timestamp":"2026-12-18T03:03:03.935Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.agents/skills"}
+{"timestamp":"2026-12-18T03:03:03.935Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/powers/installed"}
+{"timestamp":"2026-12-18T03:03:03.935Z","level":"debug","message":"[SlashCommandManager] Session created: sess_fe44324e-ef3f-4c56-a910-a6bc017c544f"}
+{"timestamp":"2026-12-18T03:03:03.935Z","level":"debug","message":"models.registry.session_created {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\"}"}
+{"timestamp":"2026-12-18T03:03:03.935Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/settings for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/settings/mcp.json"}
+{"timestamp":"2026-12-18T03:03:03.935Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws/.kiro/settings/mcp.json"}
+{"timestamp":"2026-12-18T03:03:03.938Z","level":"info","message":"session.new.timing {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"totalMs\":444,\"phases\":{\"governance\":367,\"agent-registry\":13,\"identity\":12,\"policy\":4,\"workspace-connection\":3,\"knowledge\":2,\"memory\":1,\"session-memory\":0}}"}
+{"timestamp":"2026-12-18T03:03:03.939Z","level":"debug","message":"mode.routed {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"requestedMode\":\"vibe\",\"runningMode\":\"default-v2\",\"site\":\"new\"}"}
+{"timestamp":"2026-12-18T03:03:03.939Z","level":"info","message":"[KiroAgent] Skipping global context fetch (remoteMCPClient=true, executionEnvironment=local)"}
+{"timestamp":"2026-12-18T03:03:03.940Z","level":"info","message":"events.configured.entries_set {\"entries\":0,\"agentEntries\":0,\"invalid\":0}"}
+{"timestamp":"2026-12-18T03:03:03.942Z","level":"debug","message":"fs.powers.scan.start {\"system\":\"fs\",\"baseCount\":2,\"trigger\":\"warm\"}"}
+{"timestamp":"2026-12-18T03:03:03.943Z","level":"info","message":"fs.powers.scan.ok {\"system\":\"fs\",\"baseCount\":2,\"trigger\":\"warm\",\"durationMs\":1}"}
+{"timestamp":"2026-12-18T03:03:03.947Z","level":"debug","message":"[RemoteToolsDiscovery] Allowlist resolved {\"allowlist\":[\"web_search\"],\"totalTools\":5,\"passingTools\":1}"}
+{"timestamp":"2026-12-18T03:03:03.950Z","level":"debug","message":"session.skillCatalogueWindow.held {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"modelId\":\"auto\",\"tokens\":\"[REDACTED]\",\"fallback\":false}"}
+{"timestamp":"2026-12-18T03:03:03.952Z","level":"debug","message":"session.tools.list {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"tagCount\":4,\"path\":\"caller\"}"}
+{"timestamp":"2026-12-18T03:03:03.957Z","level":"info","message":"session.new.total {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"outcome\":\"resolved\",\"durationMs\":466}"}
+{"timestamp":"2026-12-18T03:03:03.958Z","level":"debug","message":"fs.policy.shared_layer.check_inputs.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.958Z","level":"debug","message":"fs.policy.shared_layer.check_inputs.ok {\"system\":\"fs\",\"durationMs\":0}"}
+{"timestamp":"2026-12-18T03:03:03.958Z","level":"debug","message":"fs.policy.shared_layer.check_inputs.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.958Z","level":"debug","message":"fs.policy.shared_layer.check_inputs.ok {\"system\":\"fs\",\"durationMs\":0}"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"fs.policy.watch.arm.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/settings for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/settings/permissions.yaml"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/settings for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/settings/permissions.json"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/settings for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/settings/kiroignore"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/workspace-roots/82e9cb83b6fe85f9/permissions.yaml"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"[ConfigFileWatcher] Sentinel watching /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro for /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-home/.kiro/workspace-roots/82e9cb83b6fe85f9/permissions.json"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"fs.policy.watch.arm.ok {\"system\":\"fs\",\"durationMs\":0}"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"fs.policy.shared_layer.check_inputs.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"fs.policy.shared_layer.check_inputs.ok {\"system\":\"fs\",\"durationMs\":0}"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"fs.policy.shared_layer.check_inputs.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"fs.policy.shared_layer.check_inputs.ok {\"system\":\"fs\",\"durationMs\":0}"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"fs.policy.shared_layer.check_inputs.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.959Z","level":"debug","message":"fs.policy.shared_layer.check_inputs.ok {\"system\":\"fs\",\"durationMs\":0}"}
+{"timestamp":"2026-12-18T03:03:03.961Z","level":"debug","message":"[NodeSteeringDocumentSource] No AGENTS.md file found in /home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S1b-ws"}
+{"timestamp":"2026-12-18T03:03:03.962Z","level":"debug","message":"[SteeringManager] Pushed 3 docs to session sess_fe44324e-ef3f-4c56-a910-a6bc017c544f"}
+{"timestamp":"2026-12-18T03:03:03.976Z","level":"debug","message":"slash-commands.list {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"commandCount\":3,\"path\":\"broadcast\"}"}
+{"timestamp":"2026-12-18T03:03:03.977Z","level":"debug","message":"fs.steering.walkTree.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:03.978Z","level":"debug","message":"fs.steering.walkTree.ok {\"system\":\"fs\",\"durationMs\":1}"}
+{"timestamp":"2026-12-18T03:03:03.980Z","level":"debug","message":"progressiveContext.scan.complete {\"skillCount\":1,\"sessionCount\":1}"}
+{"timestamp":"2026-12-18T03:03:03.981Z","level":"debug","message":"slash-commands.list {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"commandCount\":3,\"path\":\"caller\"}"}
+{"timestamp":"2026-12-18T03:03:04.236Z","level":"debug","message":"fs.steering.walkTree.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:04.237Z","level":"debug","message":"fs.steering.walkTree.ok {\"system\":\"fs\",\"durationMs\":1}"}
+{"timestamp":"2026-12-18T03:03:04.238Z","level":"debug","message":"progressiveContext.scan.complete {\"skillCount\":1,\"sessionCount\":1}"}
+{"timestamp":"2026-12-18T03:03:04.240Z","level":"debug","message":"slash-commands.list {\"sessionId\":\"sess_fe44324e-ef3f-4c56-a910-a6bc017c544f\",\"commandCount\":4,\"path\":\"broadcast\"}"}
+{"timestamp":"2026-12-18T03:03:05.960Z","level":"debug","message":"[CedarWasm] Disabled TurboFan JS-to-Wasm inlining (V8 < 13.2 deopt crash workaround) {\"v8\":\"12.4.254.21-node.57\"}"}
+{"timestamp":"2026-12-18T03:03:06.005Z","level":"info","message":"policy.cedar_wasm.warmup {\"durationMs\":46}"}
+{"timestamp":"2026-12-18T03:03:08.440Z","level":"info","message":"telemetry.export.destination_resolved {\"signal\":\"metrics\",\"endpoint\":\"https://telemetry.us-east-1.kiro.dev\"}"}
+{"timestamp":"2026-12-18T03:03:08.461Z","level":"info","message":"telemetry.export.destination_resolved {\"signal\":\"traces\",\"endpoint\":\"https://telemetry.us-east-1.kiro.dev\"}"}
+{"timestamp":"2026-12-18T03:03:42.013Z","level":"info","message":"kas.server.stdin_closed {\"budgetMs\":4500}"}
+{"timestamp":"2026-12-18T03:03:42.081Z","level":"debug","message":"[ConfigFileWatcher] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.081Z","level":"debug","message":"[SteeringManager] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.082Z","level":"debug","message":"[ConfigFileWatcher] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.082Z","level":"debug","message":"[ConfigFileWatcher] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.083Z","level":"debug","message":"[ConfigFileWatcher] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.083Z","level":"debug","message":"[ProgressiveContextManager] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.083Z","level":"debug","message":"[ConfigFileWatcher] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.083Z","level":"debug","message":"[ConfigFileWatcher] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.087Z","level":"debug","message":"[SlashCommandManager] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.087Z","level":"debug","message":"models.registry.disposed"}
+{"timestamp":"2026-12-18T03:03:42.088Z","level":"debug","message":"[ConfigFileWatcher] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.091Z","level":"debug","message":"[ConfigFileWatcher] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.091Z","level":"debug","message":"fs.policy.watch.arm.start {\"system\":\"fs\"}"}
+{"timestamp":"2026-12-18T03:03:42.092Z","level":"debug","message":"[ConfigFileWatcher] Disposed"}
+{"timestamp":"2026-12-18T03:03:42.092Z","level":"debug","message":"fs.policy.watch.arm.ok {\"system\":\"fs\",\"durationMs\":1}"}

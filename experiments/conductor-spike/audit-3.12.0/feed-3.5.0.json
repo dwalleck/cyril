@@ -1,0 +1,321 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-11-17",
+   "version": "3.5.0",
+   "title": "Version 3.5.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Headless run errors name the backend error type, as `errorType`/`retryErrorType` in `stream-json`"
+    },
+    {
+     "type": "added",
+     "description": "`auth.portalUrl` setting chooses the sign-in portal for `kiro-cli login`"
+    },
+    {
+     "type": "added",
+     "description": "Administrators can set the sign-in portal with the `AuthPortalUrl` policy or managed-settings.json"
+    },
+    {
+     "type": "added",
+     "description": "`--oauth-client-id` on `kiro-cli mcp add` for servers whose owner issued Kiro a client ID"
+    },
+    {
+     "type": "added",
+     "description": "Organization sign-in for MCP servers, set up with `kiro-cli mcp idp setup` and used from `/mcp`"
+    },
+    {
+     "type": "added",
+     "description": "`kiro-cli.exe` file properties on Windows now show description, company, product name and version"
+    },
+    {
+     "type": "added",
+     "description": "MCP servers from your organization registry that run as Docker images now connect"
+    },
+    {
+     "type": "added",
+     "description": "Cloud sessions connected to your organization's VPC name it under the input and in `/session-id`"
+    },
+    {
+     "type": "added",
+     "description": "`--no-interactive --cloud` runs name the session's VPC connection on stderr or in `stream-json`"
+    },
+    {
+     "type": "changed",
+     "description": "Sign-in ignores `auth.portalUrl` and `KIRO_AUTH_PORTAL_URL` when `managed-settings.json` is unreadable"
+    },
+    {
+     "type": "changed",
+     "description": "Model availability errors now say how to set a fallback model for that model"
+    },
+    {
+     "type": "changed",
+     "description": "The bundled `publish-pr` workflow now recovers a PR the merge queue removed without merging"
+    },
+    {
+     "type": "fixed",
+     "description": "[V2] Agent no longer hangs when many `preToolUse` hooks run across a batch of parallel tool calls"
+    },
+    {
+     "type": "fixed",
+     "description": "`--mode` now applies to `--no-interactive` runs with no agent; an unoffered mode stops the run"
+    },
+    {
+     "type": "fixed",
+     "description": "A `--no-interactive --cloud` run refused before its first prompt deletes the sandbox it created"
+    },
+    {
+     "type": "fixed",
+     "description": "A headless `--cloud` prompt that names a local file by path now sends the file to the sandbox"
+    },
+    {
+     "type": "fixed",
+     "description": "A cloud session refuses an agent or mode it cannot run as unavailable there, with no upgrade hint"
+    },
+    {
+     "type": "fixed",
+     "description": "`/sessions rename` now renames a cloud session instead of refusing it as an unknown subcommand"
+    },
+    {
+     "type": "fixed",
+     "description": "Logging no longer fails on shared Linux hosts where another user owns `/tmp/kiro-log`"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli acp` sessions now start with your `chat.defaultAgent` and `chat.defaultModel`"
+    },
+    {
+     "type": "fixed",
+     "description": "Resuming a V2 or Classic conversation by its id keeps turns added in V3 unless it changed outside V3"
+    },
+    {
+     "type": "fixed",
+     "description": "An edited stdio MCP server that holds a port or lock file now restarts instead of failing to spawn"
+    },
+    {
+     "type": "fixed",
+     "description": "`/spec`: asking to mark a task done updates the task instead of getting a prose reply"
+    },
+    {
+     "type": "fixed",
+     "description": "An invalid file attachment no longer makes every later prompt in the session fail"
+    },
+    {
+     "type": "fixed",
+     "description": "Re-attaching a corrected file under the same name now sends the new upload, not the old one"
+    },
+    {
+     "type": "fixed",
+     "description": "Updates no longer install a hidden per-user copy over a Kiro CLI installed for all users on Windows"
+    },
+    {
+     "type": "fixed",
+     "description": "Enter on a `/model` setting steps its value as in `/settings`, not back to the model list"
+    },
+    {
+     "type": "fixed",
+     "description": "Switching modes in a cloud session no longer shows a false warning that the switch was undone"
+    },
+    {
+     "type": "fixed",
+     "description": "A model request retried after a long wait no longer fails with `Token expired`"
+    },
+    {
+     "type": "fixed",
+     "description": "A power skill the model read keeps applying after the conversation is summarized"
+    },
+    {
+     "type": "fixed",
+     "description": "A shell command that never confirms it stopped no longer leaves the session stuck"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP sign-in no longer fails to refresh when the server token endpoint answers with a redirect"
+    },
+    {
+     "type": "fixed",
+     "description": "Requirements analysis on a bugfix spec now explains that it applies only to feature specs"
+    },
+    {
+     "type": "fixed",
+     "description": "The first prompt no longer hangs in a home folder that links to cloud storage such as OneDrive"
+    },
+    {
+     "type": "fixed",
+     "description": "A cloud session loads again after its sandbox restarts instead of reporting it is held elsewhere"
+    },
+    {
+     "type": "fixed",
+     "description": "`/spec` checkpoints now run where `tasks.md` places them instead of after every other task"
+    },
+    {
+     "type": "security",
+     "description": "Warn when an agent's V2 `toolsSettings` deny has no matching V3 `permissions` deny rule"
+    },
+    {
+     "type": "security",
+     "description": "`kiro-cli serve` requires the bearer token it prints at startup on every connection"
+    },
+    {
+     "type": "security",
+     "description": "Remote MCP sign-in no longer lets a malicious server obtain a code issued to another app"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-11-16",
+   "version": "3.4.0",
+   "title": "Version 3.4.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Agent hooks can rewrite a tool call's inputs before it runs"
+    },
+    {
+     "type": "added",
+     "description": "Agent hooks can answer a tool call's permission prompt"
+    },
+    {
+     "type": "changed",
+     "description": "`/memories` config offers four memory choices, from use and create automatically to off"
+    },
+    {
+     "type": "changed",
+     "description": "`--cloud --resume` continues your newest cloud session in `--no-interactive` runs too"
+    },
+    {
+     "type": "changed",
+     "description": "`--no-interactive --cloud` runs say the servers in your local `mcp.json` are not used"
+    },
+    {
+     "type": "changed",
+     "description": "Cloud `/knowledge` add and update say the indexed path is inside the cloud sandbox"
+    },
+    {
+     "type": "changed",
+     "description": "Cloud sessions hide the commands, subcommands and tips for features they cannot run"
+    },
+    {
+     "type": "changed",
+     "description": "Ctrl+C twice in a cloud session asks whether the agent keeps working, as `/quit` does"
+    },
+    {
+     "type": "changed",
+     "description": "`/effort` no longer shows a deprecation notice when invoked"
+    },
+    {
+     "type": "fixed",
+     "description": "New `--no-interactive` sessions now fail when the prompt does not fit the model's context window"
+    },
+    {
+     "type": "fixed",
+     "description": "Startup no longer replaces a `cli.json` that another tool created while Kiro CLI was starting"
+    },
+    {
+     "type": "fixed",
+     "description": "`/help` no longer suggests `/guide` when the current engine does not offer it"
+    },
+    {
+     "type": "fixed",
+     "description": "Headless runs no longer end early when you merge their errors into stdout with `2>&1`"
+    },
+    {
+     "type": "fixed",
+     "description": "\"Compacting conversation...\" no longer stays on screen after a turn ends without a compaction result"
+    },
+    {
+     "type": "fixed",
+     "description": "Agent recovers when a request exceeds the model context window instead of failing the turn"
+    },
+    {
+     "type": "fixed",
+     "description": "Context usage indicator refreshes after `/compact`"
+    },
+    {
+     "type": "fixed",
+     "description": "`file_search` stops after 30 seconds and returns partial results instead of hanging on large trees"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP servers with `oauth` settings in an agent config keep them and can sign in"
+    },
+    {
+     "type": "fixed",
+     "description": "Search tools honor nested `.gitignore` rules"
+    },
+    {
+     "type": "fixed",
+     "description": "Search tools refuse to scan your home folder"
+    },
+    {
+     "type": "fixed",
+     "description": "Going back from a `/tangent` repaints the whole conversation, with its answers instead of `Cancelled`"
+    },
+    {
+     "type": "fixed",
+     "description": "In fullscreen, `/rewind` no longer shows a stale turn above the forked conversation"
+    },
+    {
+     "type": "fixed",
+     "description": "`/goal` works without turning on Workflows"
+    },
+    {
+     "type": "fixed",
+     "description": "`--list-sessions` lists your cloud sessions in their own group, after this directory's sessions"
+    },
+    {
+     "type": "fixed",
+     "description": "`--resume` with no session to resume now says so in the TUI"
+    },
+    {
+     "type": "fixed",
+     "description": "A cloud session with no repository attaches the `./` and `../` files a prompt names"
+    },
+    {
+     "type": "fixed",
+     "description": "An unknown `--resume-id` now stops with an error instead of opening an empty session"
+    },
+    {
+     "type": "fixed",
+     "description": "Typing a command this session hides, such as `/sandbox`, now says why it will not run"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP servers honor nested OAuth scopes when top-level scopes are not configured"
+    },
+    {
+     "type": "fixed",
+     "description": "MCP servers honor the `timeoutMs` connection timeout"
+    },
+    {
+     "type": "fixed",
+     "description": "Sandboxed commands and MCP servers on macOS can use POSIX semaphores"
+    },
+    {
+     "type": "fixed",
+     "description": "`/memories` config shows the memory default a `KIRO_DEFAULT_SETTINGS` file sets, not the built-in one"
+    },
+    {
+     "type": "fixed",
+     "description": "Agent monitor output stays at the latest content when its pane shrinks"
+    },
+    {
+     "type": "fixed",
+     "description": "In fullscreen, the scroll-to-bottom pill keeps an accurate new-message count in long conversations"
+    },
+    {
+     "type": "security",
+     "description": "`@` file suggestions are dropped when a folder is swapped for a symlink during the search"
+    },
+    {
+     "type": "security",
+     "description": "A failed file read no longer retries without approval as a path in your home folder"
+    }
+   ]
+  }
+ ]
+}

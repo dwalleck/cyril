@@ -1,0 +1,74 @@
+Add or replace a configured server
+
+Usage: kiro-cli mcp add [OPTIONS]
+
+Options:
+      --name <NAME>
+          Name for the server (optional when registry is configured - shows interactive menu)
+
+      --scope <SCOPE>
+          Scope. This parameter is only meaningful in the absence of agent name
+          
+          [possible values: default, workspace, global]
+
+      --command <COMMAND>
+          The command used to launch the server (required for stdio servers, not needed for registry
+          or HTTP servers)
+
+      --url <URL>
+          The URL for HTTP-based MCP server communication (required for HTTP servers)
+
+      --args <ARGS>
+          Arguments to pass to the command. Can be provided as:
+          
+          1. Multiple --args flags: --args arg1 --args arg2 --args "arg,with,commas"
+          2. Comma-separated with escaping: --args "arg1,arg2,arg,with,commas"
+          3. JSON array format: --args '["arg1", "arg2", "arg,with,commas"]'
+
+      --agent <AGENT>
+          Where to add the server to. If an agent name is not supplied, the changes shall be made to
+          the global mcp.json
+
+      --env <ENV>
+          Environment variables to use when launching the server
+
+      --timeout <TIMEOUT>
+          Server launch timeout, in milliseconds
+
+      --disabled
+          Whether the server should be disabled (not loaded)
+
+      --force
+          Overwrite an existing server with the same name
+
+      --oauth-mode <OAUTH_MODE>
+          How the Kiro agent gets the server's access token: enterprise uses only the organization
+          sign-in (see mcp idp setup), auto uses it when the server supports it, and 
+          client-credentials signs in as the --oauth-client-id client with no user, at 
+          --oauth-issuer, with a client secret you enter from /mcp in a local V3 chat session (never
+          on the command line or in the config file). HTTP servers only
+
+          Possible values:
+          - browser:            A browser sign-in to the server
+          - enterprise:         The organization sign-in (Enterprise-Managed Authorization) only;
+            never a browser
+          - auto:               The organization sign-in when the server supports it, otherwise a
+            browser sign-in
+          - client-credentials: The OAuth client credentials grant: Kiro signs in as the client,
+            with no user and no browser
+
+      --oauth-client-id <OAUTH_CLIENT_ID>
+          Kiro's client ID at the server's authorization server, for a server whose owner issued one
+          instead of supporting dynamic client registration or a client metadata document. HTTP
+          servers only
+
+      --oauth-issuer <OAUTH_ISSUER>
+          Issuer URL of the only authorization server Kiro signs in with for this server: https, or
+          http on localhost. Required in client-credentials mode, and not used in enterprise mode.
+          HTTP servers only
+
+  -v, --verbose...
+          Increase logging verbosity
+
+  -h, --help
+          Print help (see a summary with '-h')

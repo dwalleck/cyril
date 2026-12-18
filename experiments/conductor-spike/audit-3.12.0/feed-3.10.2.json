@@ -1,0 +1,89 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-12-10",
+   "version": "3.10.2",
+   "title": "Version 3.10.2",
+   "changes": [
+    {
+     "type": "changed",
+     "description": "ASCII typed at the end of the prompt now appears immediately"
+    },
+    {
+     "type": "fixed",
+     "description": "Errors in turns the agent starts itself, such as after a background job ends, now show in the chat"
+    },
+    {
+     "type": "fixed",
+     "description": "Shell escape (`!`) commands that start with `-` or `+` run as commands instead of shell options"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli login` shows a readable sign-in code on light backgrounds and prints errors on a new line"
+    },
+    {
+     "type": "fixed",
+     "description": "The Workflows row in `/settings` says a change takes effect after a restart"
+    },
+    {
+     "type": "fixed",
+     "description": "Double-clicks no longer sometimes register as two single clicks"
+    },
+    {
+     "type": "fixed",
+     "description": "An emoji typed right after Esc then O in the prompt no longer shows as a replacement character"
+    },
+    {
+     "type": "fixed",
+     "description": "Windows launches reuse the extracted bundled runtime instead of extracting it again each time"
+    },
+    {
+     "type": "security",
+     "description": "On Windows, system tools and clipboard copy run from System32, never from the current folder"
+    },
+    {
+     "type": "security",
+     "description": "`kiro-cli crew` installs Kiro Crew without piping a `curl` download into a shell"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-12-09",
+   "version": "3.10.1",
+   "title": "Version 3.10.1",
+   "changes": [
+    {
+     "type": "added",
+     "description": "`/mcp` can add, replace or remove an MCP server's OAuth client secret"
+    },
+    {
+     "type": "added",
+     "description": "`kiro-cli mcp add --oauth-mode client-credentials` for MCP servers that sign in without a browser"
+    },
+    {
+     "type": "added",
+     "description": "In jj repositories, the status line shows the change ID and nearest bookmark"
+    },
+    {
+     "type": "changed",
+     "description": "Thinking and tool calls fold into a row above each answer; `Ctrl+O` shows the latest turn's steps"
+    },
+    {
+     "type": "fixed",
+     "description": "Pressing a `/settings` toggle twice quickly now changes it twice"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli acp` sessions now respect the saved `chat.enableKnowledge` setting"
+    },
+    {
+     "type": "fixed",
+     "description": "cmux, Herdr and other OSC 7501 terminals keep showing Kiro as working while a background job runs"
+    }
+   ]
+  }
+ ]
+}

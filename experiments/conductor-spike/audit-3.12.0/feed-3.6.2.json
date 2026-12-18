@@ -1,0 +1,61 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-11-25",
+   "version": "3.6.2",
+   "title": "Version 3.6.2",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Permission prompts offer \"Allow once and enable Approve for me\" to turn it on for the workspace"
+    },
+    {
+     "type": "changed",
+     "description": "The lean density preset shows why each tool call runs"
+    },
+    {
+     "type": "changed",
+     "description": "Esc no longer collapses expanded tool output; Ctrl+O does"
+    },
+    {
+     "type": "fixed",
+     "description": "Approval and question notifications now work in terminals that don't report focus, such as tmux with focus-events off or Windows"
+    },
+    {
+     "type": "fixed",
+     "description": "Ctrl+O no longer hides the prompt or leaves a \"Viewing detailed tool output\" hint"
+    },
+    {
+     "type": "fixed",
+     "description": "An expired Social login is retried during client setup when its refresh returns HTTP 503, before falling back to `KIRO_API_KEY` or reporting no usable login"
+    },
+    {
+     "type": "fixed",
+     "description": "Keys typed while Kiro CLI starts outside tmux or screen no longer go missing or show up as \ufffd"
+    },
+    {
+     "type": "fixed",
+     "description": "A voice helper that fails while Space is held now shows an error notice instead of crashing the TUI to \"Something went wrong\""
+    },
+    {
+     "type": "fixed",
+     "description": "Calls that roll out of a live tool batch's three rows now fold into its top row, not vanish"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-11-25",
+   "version": "3.6.1",
+   "title": "Version 3.6.1",
+   "changes": [
+    {
+     "type": "fixed",
+     "description": "MCP sign-in works again with identity providers that allow only the `/oauth/callback` redirect path"
+    }
+   ]
+  }
+ ]
+}

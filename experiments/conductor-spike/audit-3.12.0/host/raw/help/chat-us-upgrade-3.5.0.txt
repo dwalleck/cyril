@@ -1,0 +1,21 @@
+Scan or run the agent-config universal-format migration. Wire surface for the /upgrade-agent TUI
+panels
+
+Usage: kiro-cli chat _ upgrade-agent [OPTIONS] --action <ACTION> --cwd <CWD>
+
+Options:
+      --action <ACTION>
+          [possible values: scan, run, conflicts]
+      --cwd <CWD>
+          Workspace path the scan's local agent dir is resolved against
+      --classification <CLASSIFICATION>
+          Classification to upgrade. Required for run [possible values: v2-only,
+          universal-out-of-sync, universal-in-sync, v3-only]
+      --scope <SCOPE>
+          Scope to upgrade. Required for run [possible values: local, global]
+      --agent <AGENT>
+          Restrict conflicts to one agent, by name; absent lists every conflicting agent
+  -v, --verbose...
+          Increase logging verbosity
+  -h, --help
+          Print help

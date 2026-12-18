@@ -1,0 +1,233 @@
+/home/dwalleck/.local/share/kiro-research/binaries/3.1.0/extracted/kirocli/bin/kiro-cli [('2026-11-04T00:59:08.047316', 105, 105), ('2026-11-03T11:57:44.357417', 142, 142)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.2.0/extracted/kirocli/bin/kiro-cli [('2026-11-05T02:33:12.697015', 106, 106), ('2026-11-03T11:57:44.357417', 142, 142)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.2.1/extracted/kirocli/bin/kiro-cli [('2026-11-09T11:40:23.256375', 106, 106), ('2026-11-03T11:57:44.357417', 142, 142)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.3.0/extracted/kirocli/bin/kiro-cli [('2026-11-09T11:40:23.256375', 106, 106), ('2026-11-03T11:57:44.357417', 142, 142)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.4.0/extracted/kirocli/bin/kiro-cli [('2026-11-09T11:40:23.256375', 106, 106), ('2026-11-03T11:57:44.357417', 142, 142)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.5.0/extracted/kirocli/bin/kiro-cli [('2026-11-15T18:09:50.787606', 106, 106), ('2026-11-03T11:57:44.357417', 142, 142)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.6.0/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.6.2/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.7.1/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.8.0/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.8.1/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.8.2/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.9.0/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.10.0/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.10.1/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.10.2/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.10.3/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.11.0/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.11.1/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+/home/dwalleck/.local/share/kiro-research/binaries/3.12.0/extracted/kirocli/bin/kiro-cli [('2026-11-18T09:56:14.907896', 107, 107)]
+===== 3.1.0 -> 3.2.0
+added 1
+  + slash-commands/recap.md | /recap | slash_command | 2026-11-05
+removed 0
+changed 1
+  ~ settings/session-recap.md {'validated': ('2026-11-03', '2026-11-05'), 'status': ('validated', 'draft'), 'description': ('Show a short recap of the session above the prompt after the agent has been idle for a few seconds', 'Show a short recap of the session above the prompt when you return to the terminal after being away'), 'keywords': ("['setting', 'recap', 'summary', 'idle', 'prompt', 'resume', 'kas']", "['setting', 'recap', 'summary', 'away', 'focus', 'prompt', 'resume', 'kas']")}
+===== 3.2.0 -> 3.2.1
+added 0
+removed 0
+changed 2
+  ~ settings/session-recap.md {'validated': ('2026-11-05', '2026-11-06')}
+  ~ slash-commands/settings.md {'keywords': ("['settings', 'preferences', 'config', 'theme', 'keybindings', 'terminal', 'history', 'verbosity', 'o", "['settings', 'preferences', 'config', 'theme', 'keybindings', 'terminal', 'history', 'verbosity', 'o")}
+===== 3.2.1 -> 3.3.0
+added 0
+removed 0
+changed 0
+===== 3.3.0 -> 3.4.0
+added 0
+removed 0
+changed 0
+===== 3.4.0 -> 3.5.0
+added 0
+removed 0
+changed 2
+  ~ settings/session-recap.md {'validated': ('2026-11-06', '2026-11-10')}
+  ~ slash-commands/theme.md {'validated': ('2026-07-13', '2026-11-12'), 'description': ('Select and customize the terminal color theme', 'Select and customize terminal colors, or enable experimental Themes 2.0 for themes and palettes'), 'keywords': ("['theme', 'colors', 'dark', 'light', 'safe', 'auto', 'custom', 'appearance', 'prompt', 'diff', 'NO_C", "['theme', 'colors', 'classic', 'themes', 'palettes', 'base16', 'monokai-alt', 'dark', 'light', 'safe")}
+===== 3.5.0 -> 3.6.0
+added 1
+  + features/managed-settings.md | Turning Off the V2 Agent (Managed Settings) | feature | 2026-11-18
+removed 62
+  - features/cmux-integration.md | cmux Integration
+  - features/diff-tool.md | Custom diff tool
+  - features/experiments.md | Experiments
+  - features/file-references.md | File References
+  - features/help-agent.md | Help Agent
+  - features/input-editing.md | Input Editing
+  - features/mid-turn-steering.md | Mid-Turn Steering
+  - features/midway-session-indicator.md | Midway Session Indicator
+  - features/paste-chips.md | Paste Chips
+  - features/path-tab-completion.md | Path Tab Completion
+  - features/tangent-mode.md | Tangent Mode
+  - features/terminal-program-status.md | Terminal program status
+  - features/terminal-progress-indicator.md | Terminal progress indicator
+  - features/tool-approval-flow.md | Tool Approval Flow
+  - features/tool-search.md | Tool Search
+  - features/turn-usage-summary.md | Turn Usage Summary
+  - settings/app-disable-autoupdates.md | app.disableAutoupdates
+  - settings/chat-interface-settings.md | Chat Interface Settings
+  - settings/cleanup-period-days.md | cleanup.periodDays
+  - settings/context-usage-indicator.md | chat.enableContextUsageIndicator
+  - settings/default-interrupt-mode.md | chat.defaultInterruptBehavior
+  - settings/diff-tool-settings.md | chat.diffTool
+  - settings/disable-markdown-rendering.md | chat.disableMarkdownRendering
+  - settings/disable-trust-all-confirmation.md | chat.disableTrustAllConfirmation
+  - settings/disable-wrap.md | chat.disableWrap
+  - settings/enable-checkpoint.md | chat.enableCheckpoint
+  - settings/enable-code-intelligence.md | chat.enableCodeIntelligence
+  - settings/enable-knowledge.md | chat.enableKnowledge
+  - settings/enable-tangent-mode.md | chat.enableTangentMode
+  - settings/enable-thinking.md | chat.enableThinking
+  - settings/enable-todo-list.md | chat.enableTodoList
+  - settings/greeting-enabled.md | chat.greeting.enabled
+  - settings/hooks-show-status.md | hooks.showStatus
+  - settings/introspect-progressive-mode.md | introspect.progressiveMode
+  - settings/introspect-tangent-mode.md | chat.introspectTangentMode
+  - settings/key-bindings-settings.md | Key Bindings Settings
+  - settings/mcp-settings.md | MCP Settings
+  - settings/model-defaults.md | chat.modelDefaults
+  - settings/tangent-mode-key.md | chat.tangentModeKey
+  - settings/tool-search-enabled.md | toolSearch.enabled
+  - settings/tool-search-min-pct.md | toolSearch.minPct
+  - settings/tool-search-min-tokens.md | toolSearch.minTokens
+  - slash-commands/agent-generate.md | /agent generate
+  - slash-commands/agent-schema.md | /agent schema
+  - slash-commands/agent-set-default.md | /agent set-default
+  - slash-commands/agent-show.md | /agent show
+  - slash-commands/chat-save-via-script.md | /chat save-via-script
+  - slash-commands/checkpoint.md | /checkpoint
+  - slash-commands/experiment.md | /experiment
+  - slash-commands/issue.md | /issue
+  - slash-commands/kiro-cli chat-delete-session.md | /chat delete
+  - slash-commands/kiro-cli-chat-list.md | /chat list
+  - slash-commands/logdump.md | /logdump
+  - slash-commands/memories.md | /memories
+  - slash-commands/tangent.md | /tangent
+  - slash-commands/todo.md | /todo
+  - tools/delegate.md | delegate
+  - tools/report-issue.md | report_issue
+  - tools/session.md | session
+  - tools/thinking.md | thinking
+  - tools/todo-list.md | todo_list
+  - tools/use-subagent.md | use_subagent
+changed 67
+  ~ commands/agent.md {'keywords': ("['agent', 'config', 'manage', 'validate', 'create', 'schema', 'description', 'upgrade', 'universal',", "['agent', 'config', 'manage', 'validate', 'create', 'description', 'upgrade', 'universal', 'migratio")}
+  ~ commands/chat.md {'validated': ('2026-08-11', '2026-06-04'), 'keywords': ("['chat', 'conversation', 'agent', 'model', 'effort', 'interactive', 'headless', 'mcp', 'require-mcp-", "['chat', 'conversation', 'agent', 'model', 'effort', 'interactive', 'headless', 'mcp', 'log', 'loggi")}
+  ~ commands/diagnostic.md {'validated': ('2025-12-19', '2026-04-09'), 'keywords': ("['diagnostic', 'test', 'troubleshoot', 'debug', 'system']", "['diagnostic', 'diagnostics', 'test', 'troubleshoot', 'debug', 'system']")}
+  ~ commands/login.md {'validated': ('2026-07-17', '2026-04-16'), 'description': ('Authenticate with Kiro CLI service using Builder ID, Social (Google/GitHub), or Identity Center', 'Authenticate with Kiro CLI service using Builder ID or Identity Center'), 'keywords': ("['login', 'auth', 'authentication', 'builder-id', 'identity-center', 'govcloud', 'social', 'google',", "['login', 'auth', 'authentication', 'builder-id', 'identity-center', 'govcloud', 'device-flow', 'rem")}
+  ~ commands/logout.md {'validated': ('2026-07-17', '2025-12-19'), 'keywords': ("['logout', 'signout', 'clear', 'credentials', 'api-key']", "['logout', 'signout', 'clear', 'credentials']")}
+  ~ commands/mcp.md {'description': ('Manage Model Context Protocol servers with add, remove, list, import, and status operations', 'Manage Model Context Protocol servers with add, remove, list, import, status, and idp operations'), 'keywords': ("['mcp', 'servers', 'protocol', 'manage']", "['mcp', 'servers', 'protocol', 'manage', 'idp', 'organization sign-in', 'enterprise-managed authoriz")}
+  ~ commands/settings.md {'validated': ('2026-11-02', '2026-11-05'), 'status': ('validated', 'draft'), 'description': ('Configure Kiro CLI behavior at global and workspace levels with get, set, list, open, and delete ope', 'Configure Kiro CLI behavior with get, set, list, open, and delete operations'), 'keywords': ("['settings', 'config', 'configure', 'preferences', 'workspace', 'global', 'interrupt', 'steer', 'que", "['settings', 'config', 'configure', 'preferences']")}
+  ~ features/agent-configuration.md {'validated': ('2026-05-07', '2026-07-31'), 'keywords': ("['agent', 'configuration', 'json', 'tools', 'settings', 'resources', 'hooks', 'mcp', 'keyboardShortc", "['agent', 'configuration', 'json', 'tools', 'settings', 'resources', 'hooks', 'mcp', 'keyboardShortc")}
+  ~ features/api-key-authentication.md {'validated': ('2026-04-24', '2026-08-12'), 'description': ('Authenticate with Kiro CLI using KIRO_API_KEY environment variable for headless and CI/CD use', 'Authenticate using KIRO_API_KEY environment variable for headless and CI/CD workflows'), 'keywords': ("['api-key', 'authentication', 'headless', 'ci-cd', 'automation', 'KIRO_API_KEY', 'non-interactive']", "['api-key', 'authentication', 'headless', 'ci', 'cd', 'automation', 'KIRO_API_KEY', 'non-interactive")}
+  ~ features/exit-codes.md {'validated': ('2026-01-28', '2026-04-09'), 'description': ('CLI exit codes for scripting and CI/CD integration', 'Exit codes returned by kiro-cli commands for scripting and automation'), 'keywords': ("['exit', 'code', 'status', 'error', 'ci', 'cd', 'automation', 'script', 'mcp']", "['exit', 'code', 'status', 'automation', 'scripting', 'CI', 'headless']")}
+  ~ features/hooks.md {'validated': ('2026-04-24', '2026-07-14'), 'keywords': ("['hooks', 'commands', 'triggers', 'context', 'dynamic', 'exit', 'stdin', 'stop', 'assistant_response", "['hooks', 'commands', 'triggers', 'context', 'dynamic', 'exit', 'stdin', 'stop', 'assistant_response")}
+  ~ features/knowledge-management.md {'validated': ('2026-04-24', '2025-12-22')}
+  ~ features/mcp-registry.md {'validated': ('2026-04-24', '2026-07-02'), 'description': ('Enterprise MCP server governance allowing administrators to control which servers users can access', 'Enterprise MCP server security allowing administrators to control which servers users can access'), 'keywords': ("['mcp', 'registry', 'governance', 'enterprise', 'admin', 'pro']", "['mcp', 'registry', 'security', 'enterprise', 'admin', 'pro', 'governance', 'env', 'headers', 'timeo")}
+  ~ features/planning-agent.md {'validated': ('2025-12-22', '2026-06-23'), 'keywords': ("['planning', 'agent', 'plan', 'requirements', 'tasks', 'workflow']", "['planning', 'agent', 'plan', 'requirements', 'tasks', 'workflow', 'loop', 'stuck', 'unavailable too")}
+  ~ features/research-surveys.md {'validated': ('2026-05-11', '2026-06-03'), 'description': ('Optional in-session surveys to rate your experience with Kiro CLI, plan quality, and implementation ', 'Optional in-session feedback surveys to help improve Kiro CLI'), 'keywords': ("['survey', 'feedback', 'rating', 'research', 'aperture']", "['survey', 'feedback', 'rating', 'research', 'telemetry', 'ctrl+y']")}
+  ~ features/reverse-search.md {'title': ('Reverse Incremental Search', 'Reverse Search'), 'description': ('Search command history with Ctrl+R, similar to bash/readline', 'Search command history interactively with Ctrl+R'), 'keywords': ("['ctrl-r', 'reverse search', 'history', 'search', 'readline', 'bash']", "['history', 'search', 'ctrl-r', 'reverse', 'incremental', 'readline']")}
+  ~ features/session-management.md {'validated': ('2026-08-12', '2026-05-23'), 'description': ('Automatic session saving, resumption, and custom storage via scripts', 'Automatic session saving, resumption, and file-based storage'), 'keywords': ("['session', 'save', 'load', 'resume', 'auto-save', 'storage', 'queue', 'queuing', 'slash commands', ", "['session', 'save', 'load', 'resume', 'auto-save', 'storage', 'history', 'conversation', 'KIRO_SESSI")}
+  ~ features/shell-escape.md {'validated': ('2026-04-24', '2026-08-12'), 'description': ('Run shell commands directly from chat using !command syntax', 'Run shell commands directly from the prompt using !command syntax with full interactive support'), 'keywords': ("['shell', 'escape', 'command', 'terminal', 'bash', 'interactive', 'pty']", "['shell', 'escape', 'bang', 'command', 'terminal', 'interactive', 'pty', 'mwinit', 'ssh', 'sudo']")}
+  ~ features/voice-mode.md {'validated': ('2026-06-04', '2026-08-05'), 'status': ('validated', 'draft'), 'description': ('Hands-free speech-to-text input for chat using local Whisper transcription', 'Hands-free speech-to-text input using local Whisper transcription, engine-agnostic across V2 and KAS'), 'keywords': ("['voice', 'speech', 'transcription', 'whisper', 'microphone', 'hands-free', 'dictation', 'audio', 'r", "['voice', 'speech', 'transcription', 'whisper', 'microphone', 'hands-free', 'dictation', 'audio', 'r")}
+  ~ settings/api-service-settings.md {'validated': ('2026-02-25', '2026-10-12'), 'description': ('Settings for API timeouts and service configurations', 'Settings for API timeouts and service endpoint configurations'), 'keywords': ("['settings', 'api', 'timeout', 'service', 'network']", "['settings', 'api', 'timeout', 'service', 'network', 'endpoint', 'codewhisperer', 'oidc']")}
+  ~ settings/auto-expand-tool-output.md {'validated': ('2026-04-24', '2026-08-12')}
+  ~ settings/default-agent.md {'validated': ('2025-12-19', '2026-04-09')}
+  ~ settings/default-model.md {'validated': ('2025-12-19', '2026-07-20'), 'keywords': ("['setting', 'model', 'default', 'ai']", "['setting', 'model', 'default', 'ai', 'switch']")}
+  ~ settings/knowledge-base-settings.md {'validated': ('2026-01-05', '2026-04-09')}
+  ~ settings/notification-settings.md {'title': ('chat.enableNotifications', 'Notification Settings'), 'validated': ('2026-04-24', '2026-08-12'), 'category': ('setting', 'settings-group'), 'description': ('Configure terminal notifications when responses complete or tool approval is needed', 'Settings for terminal notifications when responses complete or approval is needed'), 'keywords': ("['setting', 'notification', 'bell', 'alert', 'sound', 'osc9', 'terminal']", "['settings', 'notifications', 'bell', 'osc9', 'terminal', 'alert']")}
+  ~ settings/show-thinking.md {'validated': ('2026-06-03', '2026-09-02'), 'description': ('Control how reasoning/thinking blocks are displayed (collapsed, expanded, or off)', 'Control how agent reasoning blocks are displayed in chat'), 'keywords': ("['setting', 'thinking', 'reasoning', 'display', 'tui', 'collapsed', 'expanded']", "['setting', 'thinking', 'reasoning', 'extended thinking', 'debug', 'collapsed', 'expanded', 'comfort")}
+  ~ settings/telemetry-privacy-settings.md {'validated': ('2026-01-05', '2026-04-09')}
+  ~ settings/terminal-title.md {'keywords': ("['setting', 'terminal', 'title', 'window', 'tab', 'display']", "['setting', 'terminal', 'title', 'window', 'tab', 'display', 'OSC']")}
+  ~ settings/voice-settings.md {'validated': ('2026-06-04', '2026-08-05'), 'status': ('validated', 'draft'), 'description': ('Configuration options for voice input mode including model size, timeouts, and language', 'Configuration options for voice input including model size, timeouts, language, and remote server'), 'keywords': ("['voice', 'settings', 'whisper', 'model', 'timeout', 'language', 'transcription', 'microphone']", "['voice', 'settings', 'whisper', 'model', 'timeout', 'language', 'transcription', 'microphone', 'aut")}
+  ~ slash-commands/agent-create.md {'description': ('Create a new agent with AI assistance or manual mode', 'Create a new agent configuration'), 'keywords': ("['agent', 'create', 'new', 'configuration', 'generate', 'ai']", "['agent', 'create', 'new', 'configuration', 'profile']")}
+  ~ slash-commands/agent-edit.md {'validated': ('2026-02-17', '2026-04-09')}
+  ~ slash-commands/agent-swap.md {'validated': ('2026-04-24', '2026-06-16'), 'keywords': ("['agent', 'switch', 'swap', 'profile', 'description']", "['agent', 'switch', 'swap', 'profile', 'description', 'model', 'autocomplete', 'display-name', 'buil")}
+  ~ slash-commands/changelog.md {'validated': ('2026-05-07', '2026-05-14'), 'description': ('Show recent release notes inline in the terminal', 'View recent Kiro CLI release notes and updates'), 'keywords': ('[\'changelog\', \'version\', \'history\', \'releases\', \'updates\', \'release notes\', "what\'s new"]', "['changelog', 'release', 'notes', 'updates', 'version', 'history', 'news', 'features']")}
+  ~ slash-commands/chat-load.md {'keywords': ("['chat', 'load', 'import', 'restore', 'resume', 'session']", "['chat', 'load', 'import', 'restore', 'resume', 'session', 'zip', 'json']")}
+  ~ slash-commands/chat-save.md {'description': ('Save current conversation to file or database for later resumption', 'Save current conversation to file for later resumption')}
+  ~ slash-commands/clear.md {'keywords': ("['clear', 'erase', 'reset', 'history', 'fresh']", "['clear', 'erase', 'reset', 'history']")}
+  ~ slash-commands/code.md {'validated': ('2026-04-24', '2026-06-04')}
+  ~ slash-commands/compact.md {'validated': ('2026-01-27', '2026-04-09'), 'keywords': ("['compact', 'summarize', 'context', 'memory', 'space']", "['compact', 'summarize', 'context', 'memory', 'history', 'compress']")}
+  ~ slash-commands/context.md {'validated': ('2026-04-24', '2026-07-29'), 'keywords': ("['context', 'files', 'usage', 'tokens', 'window', 'manage', 'percentage', 'skill']", "['context', 'files', 'usage', 'tokens', 'window', 'manage', 'percentage', 'skill', 'tools', 'breakdo")}
+  ~ slash-commands/copy.md {'validated': ('2026-04-24', '2026-11-12'), 'description': ('Copy the last assistant response to the system clipboard', 'Copy the latest or Nth-latest response, or the last N messages, to the system clipboard'), 'keywords': ("['copy', 'clipboard', 'response', 'paste', 'export']", "['copy', 'clipboard', 'response', 'output', 'previous', 'nth']")}
+  ~ slash-commands/editor.md {'validated': ('2025-12-19', '2026-04-08'), 'description': ('Open $EDITOR to compose multi-line prompts with optional initial text', 'Open $EDITOR to compose a multi-line prompt'), 'keywords': ("['editor', 'compose', 'multiline', 'vim', 'text']", "['editor', 'compose', 'multi-line', 'prompt', 'EDITOR', 'VISUAL']")}
+  ~ slash-commands/guide.md {'validated': ('2026-04-24', '2026-04-08'), 'description': ('Switch to the Kiro guide agent for help with CLI features', 'Switch to the guide agent for help with Kiro CLI features and commands'), 'keywords': ("['guide', 'help', 'kiro', 'agent', 'swap', 'toggle', 'features', 'documentation']", "['guide', 'help', 'agent', 'documentation', 'questions', 'kiro_guide']")}
+  ~ slash-commands/help.md {'validated': ('2026-03-27', '2026-04-08'), 'description': ('Switch to the Help Agent to ask questions about Kiro CLI features and commands', 'Show all available slash commands with descriptions and usage'), 'keywords': ("['help', 'agent', 'documentation', 'commands', 'features', 'questions', 'legacy']", "['help', 'commands', 'list', 'usage']")}
+  ~ slash-commands/hooks.md {'description': ('View configured hooks in a searchable panel with trigger, command, and matcher info', 'View configured hooks in a searchable panel'), 'keywords': ("['hooks', 'context', 'commands', 'triggers', 'stop', 'panel', 'preToolUse', 'postToolUse', 'agentSpa", "['hooks', 'context', 'commands', 'triggers', 'stop', 'panel']")}
+  ~ slash-commands/knowledge.md {'description': ('Manage knowledge base with add, search, remove, show, and clear operations', 'Manage knowledge base with add, remove, show, update, clear, and cancel operations'), 'keywords': ("['knowledge', 'base', 'search', 'semantic', 'manage']", "['knowledge', 'base', 'semantic', 'manage', 'index']")}
+  ~ slash-commands/mcp.md {'validated': ('2026-04-24', '2026-06-29'), 'keywords': ("['mcp', 'servers', 'status', 'auth', 'tools']", "['mcp', 'servers', 'status', 'auth', 'tools', 'governance', 'add', 'remove', 'persist', 'oauth', 'au")}
+  ~ slash-commands/model.md {'validated': ('2026-05-07', '2026-07-29'), 'keywords': ("['model', 'ai', 'claude', 'select', 'switch', 'autocomplete', 'hide', 'edit']", "['model', 'ai', 'claude', 'select', 'switch', 'autocomplete', 'default', 'set-current-as-default', '")}
+  ~ slash-commands/paste.md {'validated': ('2025-12-19', '2026-04-09')}
+  ~ slash-commands/prompts.md {'validated': ('2026-08-11', '2026-07-22'), 'description': ('Manage local and MCP prompts with list, get, create, edit, and remove operations', 'Select and execute available prompts from MCP servers and local files'), 'keywords': ("['prompts', 'templates', 'mcp', 'local', 'global', 'manage', 'autocomplete', 'search', 'substring', ", "['prompts', 'mcp', 'template', 'reusable', 'select', 'at-sign', '@']")}
+  ~ slash-commands/quit.md {'title': ('/quit', 'quit')}
+  ~ slash-commands/rewind.md {'validated': ('2026-05-13', '2026-06-08'), 'description': ('Fork conversation at an earlier turn into a new session', 'Fork conversation at an earlier turn to explore a different path'), 'keywords': ("['rewind', 'fork', 'branch', 'undo', 'history', 'turn', 'session']", "['rewind', 'fork', 'branch', 'undo', 'history', 'turn', 'rollback', 'session']")}
+  ~ slash-commands/stats.md {'keywords': ("['stats', 'debug', 'timing', 'latency', 'request-id', 'performance', 'slow', 'ttfc']", "['stats', 'performance', 'debugging', 'latency', 'request-id', 'timing']")}
+  ~ slash-commands/title.md {'validated': ('2026-05-27', '2026-06-03'), 'description': ('Set, clear, or show the terminal window title', 'Set, clear, or show the terminal window title for the current session'), 'keywords': ("['title', 'terminal', 'window', 'tab', 'workspace', 'settings']", "['title', 'terminal', 'window', 'OSC', 'session', 'workspace', 'display']")}
+  ~ slash-commands/tools.md {'validated': ('2026-04-24', '2026-06-09'), 'keywords': ("['tools', 'permissions', 'trust', 'schema', 'approve', 'tokens']", "['tools', 'permissions', 'trust', 'approve', 'governance', 'web-tools', 'disabled']")}
+  ~ slash-commands/usage.md {'validated': ('2026-04-24', '2026-06-29'), 'description': ('Show billing and credits information for current plan', 'Show account-level usage limits, add-on credits, and subscription plan information'), 'keywords': ("['usage', 'billing', 'credits', 'cost', 'limit', 'overage', 'subscription', 'plan']", "['usage', 'billing', 'credits', 'plan', 'limits', 'subscription', 'add-on', 'overages', 'pooled']")}
+  ~ slash-commands/voice.md {'validated': ('2026-06-04', '2026-07-30'), 'description': ('Start voice input mode for hands-free speech-to-text prompts', 'Start voice input using local Whisper speech-to-text transcription'), 'keywords': ("['voice', 'speech', 'microphone', 'recording', 'transcription', 'whisper', 'dictation']", "['voice', 'speech', 'whisper', 'microphone', 'dictation', 'ptt', 'push-to-talk', 'recording', 'integ")}
+  ~ tools/code.md {'validated': ('2026-04-30', '2026-05-06'), 'keywords': ("['code', 'lsp', 'symbols', 'references', 'definition', 'diagnostics', 'intelligence', 'tree-sitter',", "['code', 'lsp', 'symbols', 'references', 'definition', 'diagnostics', 'intelligence', 'tree-sitter',")}
+  ~ tools/glob.md {'validated': ('2026-04-24', '2025-12-19')}
+  ~ tools/grep.md {'validated': ('2026-04-24', '2025-12-19')}
+  ~ tools/introspect.md {'validated': ('2025-12-19', '2026-04-08'), 'keywords': ("['introspect', 'help', 'documentation', 'capabilities', 'features']", "['introspect', 'help', 'documentation', 'capabilities', 'features', 'search']")}
+  ~ tools/knowledge.md {'validated': ('2025-12-19', '2026-04-09')}
+  ~ tools/read.md {'title': ('fs_read', 'read'), 'validated': ('2026-08-11', '2026-04-24'), 'description': ('Read files, directories, and images with support for line ranges, pattern search, and batch operatio', 'Read files, directories, and images with support for line ranges and batch operations'), 'keywords': ("['fs_read', 'read', 'file', 'directory', 'image', 'search', 'batch']", "['fs_read', 'read', 'file', 'directory', 'image', 'batch', 'line', 'offset', 'limit', 'trust', 'perm")}
+  ~ tools/shell.md {'validated': ('2026-04-24', '2026-04-08')}
+  ~ tools/tool-search.md {'validated': ('2026-04-24', '2026-07-29'), 'keywords': ("['tool', 'search', 'mcp', 'discovery', 'load', 'bm25', 'deferred']", "['tool', 'search', 'mcp', 'discovery', 'load', 'context', 'bm25']")}
+  ~ tools/web-fetch.md {'validated': ('2026-01-27', '2026-06-09'), 'keywords': ("['web_fetch', 'fetch', 'url', 'web', 'content', 'extract', 'trusted', 'blocked', 'permissions', 'ent", "['web_fetch', 'fetch', 'url', 'web', 'content', 'extract', 'governance', 'enterprise']")}
+  ~ tools/web-search.md {'validated': ('2026-01-27', '2026-06-09'), 'keywords': ("['web_search', 'search', 'web', 'internet', 'research', 'enterprise']", "['web_search', 'search', 'web', 'internet', 'research', 'governance', 'enterprise']")}
+  ~ tools/write.md {'validated': ('2026-08-11', '2026-04-24'), 'description': ('Create and modify files with support for create, str_replace, insert, and append operations', 'Create and modify text files with create, strReplace, and insert operations'), 'keywords': ("['fs_write', 'write', 'create', 'edit', 'modify', 'file', 'str_replace', 'insert', 'append']", "['fs_write', 'write', 'create', 'edit', 'modify', 'file', 'strReplace', 'insert', 'append', 'replace")}
+===== 3.6.0 -> 3.6.2
+added 0
+removed 0
+changed 0
+===== 3.6.2 -> 3.7.1
+added 0
+removed 0
+changed 0
+===== 3.7.1 -> 3.8.0
+added 0
+removed 0
+changed 0
+===== 3.8.0 -> 3.8.1
+added 0
+removed 0
+changed 0
+===== 3.8.1 -> 3.8.2
+added 0
+removed 0
+changed 0
+===== 3.8.2 -> 3.9.0
+added 0
+removed 0
+changed 0
+===== 3.9.0 -> 3.10.0
+added 0
+removed 0
+changed 0
+===== 3.10.0 -> 3.10.1
+added 0
+removed 0
+changed 1
+  ~ commands/mcp.md {'keywords': ("['mcp', 'servers', 'protocol', 'manage', 'idp', 'organization sign-in', 'enterprise-managed authoriz", "['mcp', 'servers', 'protocol', 'manage', 'idp', 'organization sign-in', 'enterprise-managed authoriz")}
+===== 3.10.1 -> 3.10.2
+added 0
+removed 0
+changed 0
+===== 3.10.2 -> 3.10.3
+added 0
+removed 0
+changed 0
+===== 3.10.3 -> 3.11.0
+added 0
+removed 0
+changed 0
+===== 3.11.0 -> 3.11.1
+added 0
+removed 0
+changed 0
+===== 3.11.1 -> 3.12.0
+added 0
+removed 0
+changed 0

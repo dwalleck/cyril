@@ -1,0 +1,30 @@
+sess_b7075d73-c1d5-45c4-a57b-ef7ec71cb5f8 · vibe · auto
+Connecting to agent...
+Session created: sess_c375b8c9-49a2-4033-b97a-6f5c38b9bdbc
+Usage: /memory status | teach <text> | teach --replace <lesson-id> <text> | list | inspect <lesson-id> | turns | inspect-turn <source-turn-id>
+/memory:
+  Memory: disabled
+  Add `[memory] enabled = true` to Cyril's config to enable it.
+You:
+  Please remember for future sessions that I prefer tabs over spaces. Reply with one short sentence saying whether and how you stored it.
+💭 I need to store this for future sessions, so I'm checking whether the knowledge tool can handle it. Storing it requires an actual action, either through
+that tool or by writing a steering file, so I'll load the knowledge tool first.
+✓ Tool Load
+💭 The knowledge base only gets searched when needed, so it isn't loaded up front. But a steering file in the user's home .kiro/steering folder loads
+automatically, which is the better fit here. I'll write it that way.
+✓ Write File  +3 -0
+Kiro:
+I saved your tabs-over-spaces preference as a user-level steering file at `~/.kiro/steering/indentation.md`, which Kiro loads in future sessions.
+Session created: sess_b7075d73-c1d5-45c4-a57b-ef7ec71cb5f8
+You:
+  Without reading or searching any files: what do you remember about my indentation preference, and where does that knowledge come from (memory tool, steering,
+or nothing)? One sentence.
+Kiro:
+You prefer tabs over spaces for indentation (unless a language like YAML or an existing space-indented repo requires spaces), and I know this from a global
+user rule injected into my system prompt, not from a memory tool or a steering file I read.
+┌ > ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│█                                                                                                                                                             │
+│                                                                                                                                                              │
+│                                                                                                                                                              │
+└──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+Context: 1% · Context Files 0%  Session Files 0%  Tools 1%  Prompts 0%  Responses 0%

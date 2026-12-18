@@ -1,0 +1,13 @@
+Set up the organization sign-in that MCP servers in enterprise or auto mode use
+
+Usage: kiro-cli mcp idp [OPTIONS] <COMMAND>
+
+Commands:
+  setup   Name the identity provider that MCP servers in enterprise or auto mode sign in through
+  show    Show the configured identity provider
+  remove  Remove the identity provider; servers that use it then fail until it is set up again
+  help    Print this message or the help of the given subcommand(s)
+
+Options:
+  -v, --verbose...  Increase logging verbosity
+  -h, --help        Print help

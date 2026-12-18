@@ -1,0 +1,181 @@
+{
+ "$schema": "./feed-schema.json",
+ "entries": [
+  {
+   "type": "release",
+   "date": "2026-11-12",
+   "version": "3.3.0",
+   "title": "Version 3.3.0",
+   "changes": [
+    {
+     "type": "added",
+     "description": "`/copy last N` copies the latest N messages, prompts and replies alike, labeled You and Kiro"
+    },
+    {
+     "type": "added",
+     "description": "`/copy N` copies the Nth-latest response, so `/copy 2` copies the one before the latest"
+    },
+    {
+     "type": "added",
+     "description": "Configurable context usage threshold for automatic compaction in `/settings` \u2192 Compaction"
+    },
+    {
+     "type": "added",
+     "description": "Tasks delegated with `invoke_sub_agent` are readable inline and in the agent monitor"
+    },
+    {
+     "type": "changed",
+     "description": "`/model` sort and edit controls now open with Up from the top of the list, leaving Tab for model settings"
+    },
+    {
+     "type": "changed",
+     "description": "A stalled workflow session reloads after an agent restart without resending your message"
+    },
+    {
+     "type": "fixed",
+     "description": "`--no-interactive` runs apply the effort `chat.modelDefaults` saves for the model they select"
+    },
+    {
+     "type": "fixed",
+     "description": "`--resume` opens the last conversation instead of a newer empty local session"
+    },
+    {
+     "type": "fixed",
+     "description": "`--trust-tools` in a `--no-interactive` session accepts V2 tool names, `@server` and `*` patterns"
+    },
+    {
+     "type": "fixed",
+     "description": "`/memories` no longer shows a previous record's read error after you select another record"
+    },
+    {
+     "type": "fixed",
+     "description": "`/model` fallback and edit-models pages label their search line, keeping the cursor off the screen edge"
+    },
+    {
+     "type": "fixed",
+     "description": "A completed `/goal` no longer dismisses a replacement goal's status"
+    },
+    {
+     "type": "fixed",
+     "description": "Cancelling a voice recording no longer discards another recording's transcript"
+    },
+    {
+     "type": "fixed",
+     "description": "Drag-copy with mouse capture no longer reports \"Copied\" when the selection did not reach the system clipboard"
+    },
+    {
+     "type": "fixed",
+     "description": "Session switches keep the latest conversation connected with its own tool and context panels"
+    },
+    {
+     "type": "fixed",
+     "description": "The `Grep` tool row shows a cut-off search result as truncated instead of as an extra file"
+    },
+    {
+     "type": "removed",
+     "description": "The `/sessions` and `/copy` hints no longer appear under the prompt"
+    },
+    {
+     "type": "security",
+     "description": "Upgrading an agent no longer widens its `allowedCommands` or `web_fetch.trusted` allowlist"
+    }
+   ]
+  },
+  {
+   "type": "release",
+   "date": "2026-11-11",
+   "version": "3.2.1",
+   "title": "Version 3.2.1",
+   "changes": [
+    {
+     "type": "added",
+     "description": "Output details in `/settings` with collapsed, lean, default, and full presets and subagent sections"
+    },
+    {
+     "type": "changed",
+     "description": "File-write approvals show the complete diff instead of a capped preview"
+    },
+    {
+     "type": "changed",
+     "description": "Finished searches in scrollback keep their result count but no longer list the first file names"
+    },
+    {
+     "type": "changed",
+     "description": "`read` tool calls show the file lines they returned under the call"
+    },
+    {
+     "type": "changed",
+     "description": "Shell, search, and generic tool output now hangs off the tool call's corner"
+    },
+    {
+     "type": "changed",
+     "description": "Show thinking moved from `/settings` Display to Output details"
+    },
+    {
+     "type": "changed",
+     "description": "Two or more consecutive finished tool calls fold into one summary row, expandable with Ctrl+O"
+    },
+    {
+     "type": "changed",
+     "description": "Workspace trust and trust-all startup screens show the same full-size ghost as the chat home"
+    },
+    {
+     "type": "fixed",
+     "description": "`/model fallback` settings work with the current agent"
+    },
+    {
+     "type": "fixed",
+     "description": "`/tools` lists only the tools your MCP servers provide"
+    },
+    {
+     "type": "fixed",
+     "description": "A logged-out `kiro-cli chat` with no terminal prints the login hint instead of starting a sign-in"
+    },
+    {
+     "type": "fixed",
+     "description": "A rejected workflow plan stays visible in the main chat"
+    },
+    {
+     "type": "fixed",
+     "description": "Agent no longer pauses for seconds when a permissions file changes in a long-running session"
+    },
+    {
+     "type": "fixed",
+     "description": "Asking for a spec task by its number now finds the right task"
+    },
+    {
+     "type": "fixed",
+     "description": "Config files on Windows network drives keep live-reloading"
+    },
+    {
+     "type": "fixed",
+     "description": "Disabled workflow commands say how to re-enable them"
+    },
+    {
+     "type": "fixed",
+     "description": "File search keeps its results when ripgrep reports a partial error"
+    },
+    {
+     "type": "fixed",
+     "description": "First launch of a new version no longer leaves a stray \"Preparing V3...\" line above the welcome"
+    },
+    {
+     "type": "fixed",
+     "description": "`kiro-cli login` at a terminal on a Linux host with no graphical session uses the device flow"
+    },
+    {
+     "type": "fixed",
+     "description": "Login with `--license pro`, `--identity-provider` and `--region` no longer fails with \"No region was given\""
+    },
+    {
+     "type": "fixed",
+     "description": "Permission approval cards keep their full details when a session is reloaded"
+    },
+    {
+     "type": "fixed",
+     "description": "Skills loaded in a session stay available after the conversation is summarized"
+    }
+   ]
+  }
+ ]
+}

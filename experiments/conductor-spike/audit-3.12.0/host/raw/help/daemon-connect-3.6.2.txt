@@ -1,0 +1,10 @@
+What a TUI starts in place of its KAS: connects it to the daemon, or says why not
+
+Usage: kiro-cli daemon connect [OPTIONS] -- <COMMAND>...
+
+Arguments:
+  <COMMAND>...  The KAS command and its arguments, which the daemon runs for this TUI
+
+Options:
+  -v, --verbose...  Increase logging verbosity
+  -h, --help        Print help

@@ -1,0 +1,14 @@
+{"jsonrpc":"2.0","id":"ebda2307-7d91-4ece-8fe2-a4e2c930af3c","method":"initialize","params":{"protocolVersion":1,"clientCapabilities":{"fs":{"readTextFile":true,"writeTextFile":true,"_meta":{"kiro":{"readFile":true,"writeFile":true,"stat":true,"readDirectory":true,"delete":true}}},"terminal":true,"_meta":{"kiro":{"settings":{"codeIntelligence":{"enabled":true},"knowledge":{"enabled":true},"thinking":{"enabled":true},"subagentOrchestration":{"enabled":true},"workflows":{"enabled":false},"goal":{"enabled":false}},"openExternalUrl":true,"hooks":{"enabled":true}}}},"clientInfo":{"name":"kiro-cli","title":"Cyril","version":"0.2.0-alpha.1"}}}
+{"jsonrpc":"2.0","id":"52cadfcb-17a9-49d1-adbf-10f79eb192bf","method":"session/new","params":{"cwd":"/home/dwalleck/repos/cyril/experiments/conductor-spike/audit-3.12.0/cyril-on-kas/tmp/S4-ws","mcpServers":[],"_meta":{"kiro":{"settings":{"codeIntelligence":{"enabled":true},"knowledge":{"enabled":true},"thinking":{"enabled":true},"subagentOrchestration":{"enabled":true},"workflows":{"enabled":false},"goal":{"enabled":false}}}}}}
+{"jsonrpc":"2.0","id":1,"result":{"shellType":"fish"}}
+{"jsonrpc":"2.0","id":0,"result":{"accessToken":"<REDACTED>","expiresAt":"2026-12-18T04:01:40.671189535Z","profileArn":"<ARN-REDACTED>","provider":"Enterprise"}}
+{"jsonrpc":"2.0","id":"4389332c-d204-4d0c-b6df-9c898d8045d6","method":"session/prompt","params":{"sessionId":"sess_d0395633-a70c-4320-8c45-5c391f77a4e5","prompt":[{"type":"text","text":"/probe-skill hello"}]}}
+{"jsonrpc":"2.0","id":2,"result":{"results":[]}}
+{"jsonrpc":"2.0","id":3,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":4,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":5,"result":{"outcome":{"outcome":"selected","optionId":"accept"}}}
+{"jsonrpc":"2.0","id":6,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":7,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":"953141e4-cf16-4942-82bc-f204f9774ac4","method":"session/prompt","params":{"sessionId":"sess_d0395633-a70c-4320-8c45-5c391f77a4e5","prompt":[{"type":"text","text":"/probe-prompt world"}]}}
+{"jsonrpc":"2.0","id":8,"result":{"hooks":[]}}
+{"jsonrpc":"2.0","id":9,"result":{"hooks":[]}}
